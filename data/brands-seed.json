@@ -5321,6 +5321,16 @@
  },
  {
   "country": "PK",
+  "name": "BBQ Tonight",
+  "category": "Food",
+  "offersUrl": "https://bbqtonight.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Baskin Robbins Pakistan",
   "category": "Food",
   "offersUrl": "https://baskinrobbins.com.pk/",
@@ -5371,6 +5381,26 @@
  },
  {
   "country": "PK",
+  "name": "Burger O'Clock",
+  "category": "Food",
+  "offersUrl": "https://burgeroclock.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Cafe Aylanto",
+  "category": "Food",
+  "offersUrl": "https://cafeaylanto.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "California Pizza",
   "category": "Food",
   "offersUrl": "https://californiapizza.com.pk/",
@@ -5395,6 +5425,26 @@
   "category": "Food",
   "offersUrl": "https://cheezious.com/",
   "instagram": "cheezious.official",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Daily Deli Co",
+  "category": "Food",
+  "offersUrl": "https://dailydelico.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Del Frio",
+  "category": "Food",
+  "offersUrl": "https://delfrio.com.pk/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -5431,6 +5481,16 @@
  },
  {
   "country": "PK",
+  "name": "Espresso",
+  "category": "Food",
+  "offersUrl": "https://espresso.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Fri Chicks",
   "category": "Food",
   "offersUrl": "https://frichicks.com.pk/",
@@ -5461,10 +5521,30 @@
  },
  {
   "country": "PK",
+  "name": "Gourmet Bakers",
+  "category": "Food",
+  "offersUrl": "https://gourmetbakers.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Hardee's Pakistan",
   "category": "Food",
   "offersUrl": "https://hardees.com.pk/",
   "instagram": "hardeespakistan",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Hobnob",
+  "category": "Food",
+  "offersUrl": "https://hobnob.com.pk/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -5551,9 +5631,39 @@
  },
  {
   "country": "PK",
+  "name": "Kolachi",
+  "category": "Food",
+  "offersUrl": "https://kolachi.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Krispy2Go",
   "category": "Food",
   "offersUrl": "https://krispy2go.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Lal Qila",
+  "category": "Food",
+  "offersUrl": "https://lalqila.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Layers Bakeshop",
+  "category": "Food",
+  "offersUrl": "https://layers.pk/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -5565,6 +5675,26 @@
   "category": "Food",
   "offersUrl": "https://www.mcdonalds.com.pk/",
   "instagram": "mcdonaldspakistan",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Monal",
+  "category": "Food",
+  "offersUrl": "https://themonal.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Mr. Cod",
+  "category": "Food",
+  "offersUrl": "https://mrcod.pk/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -5591,6 +5721,16 @@
  },
  {
   "country": "PK",
+  "name": "Pie in the Sky",
+  "category": "Food",
+  "offersUrl": "https://pieinthesky.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Pizza Hut Pakistan",
   "category": "Food",
   "offersUrl": "https://www.pizzahutpakistan.com/",
@@ -5605,6 +5745,16 @@
   "category": "Food",
   "offersUrl": "https://www.pizzamax.com.pk/",
   "instagram": "pizzamaxpk",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Popeyes Pakistan",
+  "category": "Food",
+  "offersUrl": "https://www.popeyes.pk/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -5634,6 +5784,16 @@
   "name": "Savour Foods",
   "category": "Food",
   "offersUrl": "https://www.savourfoods.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Second Cup Pakistan",
+  "category": "Food",
+  "offersUrl": "https://secondcup.pk/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -5671,6 +5831,26 @@
  },
  {
   "country": "PK",
+  "name": "Texas Chicken Pakistan",
+  "category": "Food",
+  "offersUrl": "https://texaschicken.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Tim Hortons Pakistan",
+  "category": "Food",
+  "offersUrl": "https://timhortons.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Tooso",
   "category": "Food",
   "offersUrl": "https://tooso.pk/",
@@ -5684,6 +5864,26 @@
   "name": "Wild Wings",
   "category": "Food",
   "offersUrl": "https://wildwings.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Wingstop Pakistan",
+  "category": "Food",
+  "offersUrl": "https://wingstop.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Xander's",
+  "category": "Food",
+  "offersUrl": "https://xanders.pk/",
   "instagram": "",
   "cities": [
    "ALL"
