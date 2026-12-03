@@ -210,8 +210,13 @@ EVENT_RE = re.compile(r'black\s?friday|white\s?friday|yellow\s?friday|cyber\s?mo
 MIN_PCT, MAX_PCT = 5, 90
 
 
+LOYALTY = re.compile(r'\b(points?|loyalty|reward(s)?\sprogram|member(ship)?s?\b|every\spurchase|earn\s|miles|tier)\b', re.I)
+
+
 def summarize(text):
     """Turns a page/caption into ONE clean offer, e.g. Black Friday Sale - UP TO 70% OFF. None if no real offer."""
+    # always-on loyalty programmes ("10% cashback as points on every purchase") are not sales
+    text = '\n'.join(l for l in re.split(r'\n|(?<=[.!?])\s+', text) if not LOYALTY.search(l))
     pcts = [int(next(g for g in m.groups() if g)) for m in PCT_CTX.finditer(text)]
     pcts = [x for x in pcts if MIN_PCT <= x <= MAX_PCT]
     bogo, flat = BOGO_RE.search(text), FLAT_RE.search(text)
@@ -582,7 +587,8 @@ def find_offers_page(page_html, base):
         href, label = m.group(1), re.sub(r'<[^>]+>', ' ', m.group(2))
         url = urljoin(base, href)
         u = urlparse(url)
-        if u.scheme not in ('http', 'https') or u.netloc.replace('www.', '') != host or u.path in ('', '/'):
+        if u.scheme not in ('http', 'https') or u.netloc.replace('www.', '') != host or u.path in ('', '/') \
+                or re.search(r'\.(?!html?$|php$|aspx?$|jsp$)[a-z0-9]{2,4}$', u.path, re.I):  # files (offer.url, .pdf, .jpg) are not pages
             continue
         path_hit, label_hit = OFFER_LINK.search(u.path), OFFER_LINK.search(label)
         if path_hit or (label_hit and len(label.strip()) < 40):
