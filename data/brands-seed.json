@@ -1861,6 +1861,16 @@
  },
  {
   "country": "IN",
+  "name": "Bajaj Electronics",
+  "category": "Electronics",
+  "offersUrl": "https://www.bajajelectronics.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
   "name": "Boat",
   "category": "Electronics",
   "offersUrl": "https://www.boat-lifestyle.com/",
@@ -2001,6 +2011,16 @@
  },
  {
   "country": "IN",
+  "name": "Aurelia",
+  "category": "Fashion",
+  "offersUrl": "https://shopforaurelia.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
   "name": "Bata India",
   "category": "Fashion",
   "offersUrl": "https://www.bata.com/in/",
@@ -2024,6 +2044,16 @@
   "name": "Biba",
   "category": "Fashion",
   "offersUrl": "https://www.biba.in/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Bonkers Corner",
+  "category": "Fashion",
+  "offersUrl": "https://www.bonkerscorner.com/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -2074,6 +2104,16 @@
   "name": "FabIndia",
   "category": "Fashion",
   "offersUrl": "https://www.fabindia.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Global Desi",
+  "category": "Fashion",
+  "offersUrl": "https://www.globaldesi.in/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -2221,10 +2261,30 @@
  },
  {
   "country": "IN",
+  "name": "Nykaa Fashion",
+  "category": "Fashion",
+  "offersUrl": "https://www.nykaafashion.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
   "name": "Pantaloons",
   "category": "Fashion",
   "offersUrl": "https://www.pantaloons.com/",
   "instagram": "pantaloonsfashion",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Pepe Jeans India",
+  "category": "Fashion",
+  "offersUrl": "https://www.pepejeans.in/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -2491,6 +2551,16 @@
  },
  {
   "country": "IN",
+  "name": "La Pino'z Pizza",
+  "category": "Food",
+  "offersUrl": "https://www.lapinozpizza.in/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
   "name": "Mad Over Donuts",
   "category": "Food",
   "offersUrl": "https://www.madoverdonuts.com/",
@@ -2634,6 +2704,16 @@
   "name": "JioMart",
   "category": "Grocery",
   "offersUrl": "https://www.jiomart.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Licious",
+  "category": "Grocery",
+  "offersUrl": "https://www.licious.in/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -2791,6 +2871,16 @@
  },
  {
   "country": "IN",
+  "name": "Hamleys India",
+  "category": "Other",
+  "offersUrl": "https://www.hamleys.in/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
   "name": "Paytm",
   "category": "Other",
   "offersUrl": "https://paytm.com/offer",
@@ -2844,6 +2934,16 @@
   "name": "IndiGo",
   "category": "Travel",
   "offersUrl": "https://www.goindigo.in/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Ixigo",
+  "category": "Travel",
+  "offersUrl": "https://www.ixigo.com/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -3151,6 +3251,16 @@
  },
  {
   "country": "KW",
+  "name": "Boots Kuwait",
+  "category": "Beauty",
+  "offersUrl": "https://www.boots.com.kw/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
   "name": "Boutiqaat",
   "category": "Beauty",
   "offersUrl": "https://www.boutiqaat.com/",
@@ -3381,6 +3491,16 @@
  },
  {
   "country": "KW",
+  "name": "Gap Kuwait",
+  "category": "Fashion",
+  "offersUrl": "https://www.gap.com.kw/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
   "name": "H&M Kuwait",
   "category": "Fashion",
   "offersUrl": "https://kw.hm.com/",
@@ -3444,6 +3564,16 @@
   "name": "Namshi Kuwait",
   "category": "Fashion",
   "offersUrl": "https://www.namshi.com/kuwait-en/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Next Kuwait",
+  "category": "Fashion",
+  "offersUrl": "https://www.nextdirect.com/kw/en",
   "instagram": "",
   "cities": [
    "ALL"
@@ -3551,6 +3681,16 @@
  },
  {
   "country": "KW",
+  "name": "Al Rifai Kuwait",
+  "category": "Food",
+  "offersUrl": "https://alrifai.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
   "name": "Applebee's Kuwait",
   "category": "Food",
   "offersUrl": "https://www.applebees.com.kw/",
@@ -3631,6 +3771,16 @@
  },
  {
   "country": "KW",
+  "name": "Five Guys Kuwait",
+  "category": "Food",
+  "offersUrl": "https://fiveguys.com.kw/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
   "name": "Hardee's Kuwait",
   "category": "Food",
   "offersUrl": "https://www.hardees.com.kw/",
@@ -3675,6 +3825,26 @@
   "category": "Food",
   "offersUrl": "https://www.mcdonalds.com/kw/en-kw.html",
   "instagram": "mcdonaldskuwait",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Nando's Kuwait",
+  "category": "Food",
+  "offersUrl": "https://www.nandos.com.kw/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "P.F. Chang's Kuwait",
+  "category": "Food",
+  "offersUrl": "https://pfchangs.com.kw/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -3871,6 +4041,16 @@
  },
  {
   "country": "KW",
+  "name": "Ace Kuwait",
+  "category": "Home",
+  "offersUrl": "https://www.acekuwait.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
   "name": "H&M Home Kuwait",
   "category": "Home",
   "offersUrl": "https://kw.hm.com/en/home/",
@@ -3911,6 +4091,16 @@
  },
  {
   "country": "KW",
+  "name": "Muji Kuwait",
+  "category": "Home",
+  "offersUrl": "https://www.muji.com.kw/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
   "name": "Pottery Barn Kuwait",
   "category": "Home",
   "offersUrl": "https://www.potterybarn.com.kw/",
@@ -3924,6 +4114,16 @@
   "name": "Toys R Us Kuwait",
   "category": "Home",
   "offersUrl": "https://www.toysrus.com.kw/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Mumzworld Kuwait",
+  "category": "Other",
+  "offersUrl": "https://www.mumzworld.com/en-kw",
   "instagram": "",
   "cities": [
    "ALL"
@@ -4671,6 +4871,16 @@
  },
  {
   "country": "PK",
+  "name": "Masarrat Misbah",
+  "category": "Beauty",
+  "offersUrl": "https://masarratmisbah.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Medora",
   "category": "Beauty",
   "offersUrl": "https://medora.pk/",
@@ -4765,6 +4975,16 @@
   "category": "Electronics",
   "offersUrl": "https://www.haier.com/pk/",
   "instagram": "haierpakistan",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Hisense Pakistan",
+  "category": "Electronics",
+  "offersUrl": "https://hisense.pk/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -4875,6 +5095,16 @@
   "category": "Electronics",
   "offersUrl": "https://www.shophive.com/",
   "instagram": "shophive",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "TCL Pakistan",
+  "category": "Electronics",
+  "offersUrl": "https://www.tcl.com/pk/en",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -5161,6 +5391,16 @@
  },
  {
   "country": "PK",
+  "name": "Faiza Saqlain",
+  "category": "Fashion",
+  "offersUrl": "https://faizasaqlain.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Furor",
   "category": "Fashion",
   "offersUrl": "https://furorjeans.com/",
@@ -5235,6 +5475,16 @@
   "category": "Fashion",
   "offersUrl": "https://www.insignia.com.pk/",
   "instagram": "insigniapk",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Iznik",
+  "category": "Fashion",
+  "offersUrl": "https://iznik.pk/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -5391,6 +5641,16 @@
  },
  {
   "country": "PK",
+  "name": "Mushq",
+  "category": "Fashion",
+  "offersUrl": "https://mushq.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Ndure",
   "category": "Fashion",
   "offersUrl": "https://www.ndure.com/",
@@ -5431,6 +5691,26 @@
  },
  {
   "country": "PK",
+  "name": "Nureh",
+  "category": "Fashion",
+  "offersUrl": "https://nureh.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Origins",
+  "category": "Fashion",
+  "offersUrl": "https://origins.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Outfitters",
   "category": "Fashion",
   "offersUrl": "https://outfitters.com.pk/",
@@ -5444,6 +5724,16 @@
   "name": "Polo Republica",
   "category": "Fashion",
   "offersUrl": "https://polorepublica.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Qalamkar",
+  "category": "Fashion",
+  "offersUrl": "https://qalamkar.com.pk/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -6251,6 +6541,16 @@
  },
  {
   "country": "PK",
+  "name": "Krave Mart",
+  "category": "Grocery",
+  "offersUrl": "https://kravemart.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Metro Pakistan",
   "category": "Grocery",
   "offersUrl": "https://www.metro.pk/",
@@ -6961,6 +7261,16 @@
  },
  {
   "country": "TR",
+  "name": "Atasun Optik",
+  "category": "Beauty",
+  "offersUrl": "https://www.atasunoptik.com.tr/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
   "name": "Eveline Turkey",
   "category": "Beauty",
   "offersUrl": "https://www.evelinecosmetics.com.tr/",
@@ -7071,6 +7381,16 @@
  },
  {
   "country": "TR",
+  "name": "Bosch Home Turkey",
+  "category": "Electronics",
+  "offersUrl": "https://www.bosch-home.com.tr/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
   "name": "MediaMarkt TR Online",
   "category": "Electronics",
   "offersUrl": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar",
@@ -7144,6 +7464,16 @@
   "name": "Adidas Turkey",
   "category": "Fashion",
   "offersUrl": "https://www.adidas.com.tr/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Avva",
+  "category": "Fashion",
+  "offersUrl": "https://www.avva.com.tr/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -7251,6 +7581,16 @@
  },
  {
   "country": "TR",
+  "name": "Hotiç",
+  "category": "Fashion",
+  "offersUrl": "https://www.hotic.com.tr/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
   "name": "Kiğılı",
   "category": "Fashion",
   "offersUrl": "https://www.kigili.com/",
@@ -7285,6 +7625,16 @@
   "category": "Fashion",
   "offersUrl": "https://www.lcw.com/",
   "instagram": "lcwaikiki",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Lufian",
+  "category": "Fashion",
+  "offersUrl": "https://www.lufian.com/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -7381,6 +7731,16 @@
  },
  {
   "country": "TR",
+  "name": "Sarar",
+  "category": "Fashion",
+  "offersUrl": "https://www.sarar.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
   "name": "Skechers Turkey",
   "category": "Fashion",
   "offersUrl": "https://www.skechers.com.tr/",
@@ -7434,6 +7794,16 @@
   "name": "İpekyol",
   "category": "Fashion",
   "offersUrl": "https://www.ipekyol.com.tr/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Arby's Turkey",
+  "category": "Food",
+  "offersUrl": "https://www.arbys.com.tr/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -7551,6 +7921,16 @@
  },
  {
   "country": "TR",
+  "name": "Tavuk Dünyası",
+  "category": "Food",
+  "offersUrl": "https://www.tavukdunyasi.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
   "name": "Trendyol Yemek",
   "category": "Food",
   "offersUrl": "https://www.trendyol.com/yemek",
@@ -7574,6 +7954,16 @@
   "name": "A101",
   "category": "Grocery",
   "offersUrl": "https://www.a101.com.tr/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Bizim Toptan",
+  "category": "Grocery",
+  "offersUrl": "https://www.bizimtoptan.com.tr/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -7801,6 +8191,16 @@
  },
  {
   "country": "TR",
+  "name": "Enuygun",
+  "category": "Travel",
+  "offersUrl": "https://www.enuygun.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
   "name": "Obilet",
   "category": "Travel",
   "offersUrl": "https://www.obilet.com/",
@@ -7954,6 +8354,16 @@
   "name": "CVS",
   "category": "Beauty",
   "offersUrl": "https://www.cvs.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "MAC US",
+  "category": "Beauty",
+  "offersUrl": "https://www.maccosmetics.com/offers",
   "instagram": "",
   "cities": [
    "ALL"
@@ -8211,9 +8621,29 @@
  },
  {
   "country": "US",
+  "name": "Carter's",
+  "category": "Fashion",
+  "offersUrl": "https://www.carters.com/sale",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
   "name": "Coach Outlet",
   "category": "Fashion",
   "offersUrl": "https://www.coachoutlet.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Columbia",
+  "category": "Fashion",
+  "offersUrl": "https://www.columbia.com/sale/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -8314,6 +8744,16 @@
   "name": "J.Crew",
   "category": "Fashion",
   "offersUrl": "https://www.jcrew.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "JCPenney",
+  "category": "Fashion",
+  "offersUrl": "https://www.jcpenney.com/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -8491,9 +8931,29 @@
  },
  {
   "country": "US",
+  "name": "Vans",
+  "category": "Fashion",
+  "offersUrl": "https://www.vans.com/en-us/sale",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
   "name": "Zara US",
   "category": "Fashion",
   "offersUrl": "https://www.zara.com/us/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Applebee's",
+  "category": "Food",
+  "offersUrl": "https://www.applebees.com/en/deals",
   "instagram": "",
   "cities": [
    "ALL"
@@ -8625,6 +9085,16 @@
   "category": "Food",
   "offersUrl": "https://www.mcdonalds.com/us/en-us/deals.html",
   "instagram": "mcdonalds",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Olive Garden",
+  "category": "Food",
+  "offersUrl": "https://www.olivegarden.com/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -8974,6 +9444,36 @@
   "name": "Etsy",
   "category": "Other",
   "offersUrl": "https://www.etsy.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Five Below",
+  "category": "Other",
+  "offersUrl": "https://www.fivebelow.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Office Depot",
+  "category": "Other",
+  "offersUrl": "https://www.officedepot.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Staples",
+  "category": "Other",
+  "offersUrl": "https://www.staples.com/deals/",
   "instagram": "",
   "cities": [
    "ALL"
