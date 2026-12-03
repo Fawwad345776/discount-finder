@@ -1016,6 +1016,13 @@ def main():
                         items = [{'title': f"Deals - From {frm}", 'discount': f"FROM {frm}",
                                   'description': f"{pd[0]['name']} for {frm}" + (f" + {len(pd) - 1} more deals" if len(pd) > 1 else ''),
                                   'ends': _sm.get('ends'), 'products': [dict(x, currency=cur) for x in pd]}]
+                wkey = b['id'] + '|web'
+                if not items and wkey in SEEN and len(res[0]) > 600:
+                    # the site opened fine and shows no sale any more -> remove its deal now (no 2-day wait)
+                    try:
+                        db.delete('deals', SEEN.pop(wkey)); stats['deleted'] += 1
+                        log(f"   - sale over: {b['name']}")
+                    except Exception as e: log('   DEL:', e)
                 try: save(db, b, items, 'website', link, None, res[1], None, stats)
                 except Exception as e: stats['errors'] += 1; log('   SAVE:', e)
             else:
