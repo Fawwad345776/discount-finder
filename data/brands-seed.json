@@ -1291,6 +1291,26 @@
  },
  {
   "country": "GB",
+  "name": "Superdrug",
+  "category": "Beauty",
+  "offersUrl": "https://www.superdrug.com/offers",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "AO.com",
+  "category": "Electronics",
+  "offersUrl": "https://ao.com/deals",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
   "name": "Argos",
   "category": "Electronics",
   "offersUrl": "https://www.argos.co.uk/events/deals",
@@ -1321,6 +1341,16 @@
  },
  {
   "country": "GB",
+  "name": "Boohoo",
+  "category": "Fashion",
+  "offersUrl": "https://www.boohoo.com/sale",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
   "name": "JD Sports",
   "category": "Fashion",
   "offersUrl": "https://www.jdsports.co.uk/sale/",
@@ -1341,6 +1371,16 @@
  },
  {
   "country": "GB",
+  "name": "New Look",
+  "category": "Fashion",
+  "offersUrl": "https://www.newlook.com/uk/sale",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
   "name": "Next",
   "category": "Fashion",
   "offersUrl": "https://www.next.co.uk/sale",
@@ -1355,6 +1395,26 @@
   "category": "Fashion",
   "offersUrl": "https://www.primark.com/en-gb",
   "instagram": "primark",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "River Island",
+  "category": "Fashion",
+  "offersUrl": "https://www.riverisland.com/c/sale",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Sports Direct",
+  "category": "Fashion",
+  "offersUrl": "https://www.sportsdirect.com/sale",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -1391,6 +1451,16 @@
  },
  {
   "country": "GB",
+  "name": "KFC UK",
+  "category": "Food",
+  "offersUrl": "https://www.kfc.co.uk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
   "name": "McDonald's UK",
   "category": "Food",
   "offersUrl": "https://www.mcdonalds.com/gb/en-gb.html",
@@ -1411,10 +1481,30 @@
  },
  {
   "country": "GB",
+  "name": "Aldi UK",
+  "category": "Grocery",
+  "offersUrl": "https://www.aldi.co.uk/specialbuys",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
   "name": "Asda",
   "category": "Grocery",
   "offersUrl": "https://www.asda.com/",
   "instagram": "asda",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Morrisons",
+  "category": "Grocery",
+  "offersUrl": "https://groceries.morrisons.com/offers",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -1435,6 +1525,16 @@
   "category": "Grocery",
   "offersUrl": "https://www.tesco.com/groceries/en-GB/promotions",
   "instagram": "tescofood",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Dunelm",
+  "category": "Home",
+  "offersUrl": "https://www.dunelm.com/category/sale",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
