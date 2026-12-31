@@ -11938,5 +11938,605 @@
   "cities": [
    "ALL"
   ]
+ },
+ {
+  "country": "SA",
+  "name": "Centrepoint Saudi",
+  "category": "Fashion",
+  "offersUrl": "https://www.centrepointstores.com/sa/en/offers",
+  "instagram": "centrepointksa",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Home Centre Saudi",
+  "category": "Other",
+  "offersUrl": "https://www.homecentre.com/sa/en/offers",
+  "instagram": "homecentreksa",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Splash Saudi",
+  "category": "Fashion",
+  "offersUrl": "https://www.splashfashions.com/sa/en/offers",
+  "instagram": "splashfashions",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Al Dawaa Pharmacies",
+  "category": "Health",
+  "offersUrl": "https://www.al-dawaa.com/english/offers",
+  "instagram": "aldawaapharma",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Nice One",
+  "category": "Beauty",
+  "offersUrl": "https://niceonesa.com/en/offers",
+  "instagram": "niceonesa",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Domino's Saudi",
+  "category": "Food",
+  "offersUrl": "https://www.dominos.com.sa/en/deals",
+  "instagram": "dominos_ksa",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Herfy",
+  "category": "Food",
+  "offersUrl": "https://www.herfy.com/en/offers",
+  "instagram": "herfyfsc",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Lulu Hypermarket Saudi",
+  "category": "Grocery",
+  "offersUrl": "https://www.luluhypermarket.com/en-sa/offers",
+  "instagram": "luluksa",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Namshi Saudi",
+  "category": "Fashion",
+  "offersUrl": "https://www.namshi.com/saudi-en/sale/",
+  "instagram": "namshi",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "SACO",
+  "category": "Other",
+  "offersUrl": "https://www.saco.sa/en/offers",
+  "instagram": "sacostores",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Ounass",
+  "category": "Fashion",
+  "offersUrl": "https://www.ounass.ae/sale",
+  "instagram": "ounass",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Emax",
+  "category": "Electronics",
+  "offersUrl": "https://www.emaxme.com/offers",
+  "instagram": "emaxme",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Life Pharmacy",
+  "category": "Health",
+  "offersUrl": "https://www.lifepharmacy.com/offers",
+  "instagram": "lifepharmacyuae",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Splash UAE",
+  "category": "Fashion",
+  "offersUrl": "https://www.splashfashions.com/ae/en/offers",
+  "instagram": "splashfashions",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Babyshop UAE",
+  "category": "Fashion",
+  "offersUrl": "https://www.babyshopstores.com/ae/en/offers",
+  "instagram": "babyshopme",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Domino's UAE",
+  "category": "Food",
+  "offersUrl": "https://www.dominos.ae/en/deals",
+  "instagram": "dominosuae",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Union Coop",
+  "category": "Grocery",
+  "offersUrl": "https://www.unioncoop.ae/offers",
+  "instagram": "unioncoop",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Virgin Megastore UAE",
+  "category": "Electronics",
+  "offersUrl": "https://www.virginmegastore.ae/en/offers",
+  "instagram": "virginmegastoreme",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Dubai Duty Free",
+  "category": "Other",
+  "offersUrl": "https://www.dubaidutyfree.com/offers",
+  "instagram": "dubaidutyfree",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Danube Home UAE",
+  "category": "Other",
+  "offersUrl": "https://www.danubehome.com/ae/en/sale",
+  "instagram": "danubehome",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "The Iconic",
+  "category": "Fashion",
+  "offersUrl": "https://www.theiconic.com.au/sale/",
+  "instagram": "theiconic",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Big W",
+  "category": "Other",
+  "offersUrl": "https://www.bigw.com.au/deals",
+  "instagram": "bigwaustralia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Officeworks",
+  "category": "Electronics",
+  "offersUrl": "https://www.officeworks.com.au/shop/officeworks/c/catalogue",
+  "instagram": "officeworks",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Bunnings",
+  "category": "Other",
+  "offersUrl": "https://www.bunnings.com.au/our-range/sale",
+  "instagram": "bunnings",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Target Australia",
+  "category": "Fashion",
+  "offersUrl": "https://www.target.com.au/c/sale/W1342617",
+  "instagram": "targetaus",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Priceline Pharmacy",
+  "category": "Health",
+  "offersUrl": "https://www.priceline.com.au/sale",
+  "instagram": "priceline_pharmacy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Aldi Australia",
+  "category": "Grocery",
+  "offersUrl": "https://www.aldi.com.au/special-buys/",
+  "instagram": "aldiaustralia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "McDonald's Australia",
+  "category": "Food",
+  "offersUrl": "https://mcdonalds.com.au/deals",
+  "instagram": "maccas",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "KFC Australia",
+  "category": "Food",
+  "offersUrl": "https://www.kfc.com.au/deals",
+  "instagram": "kfcaustralia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Menulog",
+  "category": "Food",
+  "offersUrl": "https://www.menulog.com.au/deals",
+  "instagram": "menulog",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Sport Chek",
+  "category": "Fashion",
+  "offersUrl": "https://www.sportchek.ca/en/sale.html",
+  "instagram": "sportchek",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Winners",
+  "category": "Fashion",
+  "offersUrl": "https://www.winners.ca/en/deals",
+  "instagram": "winnersstores",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Indigo",
+  "category": "Other",
+  "offersUrl": "https://www.indigo.ca/en-ca/sale/",
+  "instagram": "chaptersindigo",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "No Frills",
+  "category": "Grocery",
+  "offersUrl": "https://www.nofrills.ca/flyer",
+  "instagram": "nofrills",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Real Canadian Superstore",
+  "category": "Grocery",
+  "offersUrl": "https://www.realcanadiansuperstore.ca/flyer",
+  "instagram": "realcdnsuperstore",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "The Source",
+  "category": "Electronics",
+  "offersUrl": "https://www.thesource.ca/en-ca/deals",
+  "instagram": "thesourcecanada",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Rexall",
+  "category": "Health",
+  "offersUrl": "https://www.rexall.ca/flyer",
+  "instagram": "rexalldrugstore",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "A&W Canada",
+  "category": "Food",
+  "offersUrl": "https://web.aw.ca/en/offers",
+  "instagram": "awcanada",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Pizza Pizza",
+  "category": "Food",
+  "offersUrl": "https://www.pizzapizza.ca/deals",
+  "instagram": "pizzapizzaltd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Mark's",
+  "category": "Fashion",
+  "offersUrl": "https://www.marks.com/en/sale.html",
+  "instagram": "marksca",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Guardian Malaysia",
+  "category": "Health",
+  "offersUrl": "https://www.guardian.com.my/promotions",
+  "instagram": "guardianmy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Zalora Malaysia",
+  "category": "Fashion",
+  "offersUrl": "https://www.zalora.com.my/c/sale",
+  "instagram": "zaloramy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Mr DIY Malaysia",
+  "category": "Other",
+  "offersUrl": "https://www.mrdiy.com/my/promotions",
+  "instagram": "mrdiyofficial",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "AEON Malaysia",
+  "category": "Grocery",
+  "offersUrl": "https://www.aeonretail.com.my/promotions/",
+  "instagram": "aeonmalaysia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Senheng",
+  "category": "Electronics",
+  "offersUrl": "https://www.senheng.com.my/promotions",
+  "instagram": "senhengmy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Harvey Norman Malaysia",
+  "category": "Electronics",
+  "offersUrl": "https://www.harveynorman.com.my/promotions/",
+  "instagram": "harveynormanmy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Domino's Malaysia",
+  "category": "Food",
+  "offersUrl": "https://www.dominos.com.my/deals",
+  "instagram": "dominosmy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Pizza Hut Malaysia",
+  "category": "Food",
+  "offersUrl": "https://www.pizzahut.com.my/deals",
+  "instagram": "pizzahutmalaysia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "foodpanda Malaysia",
+  "category": "Food",
+  "offersUrl": "https://www.foodpanda.my/deals",
+  "instagram": "foodpandamy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Padini",
+  "category": "Fashion",
+  "offersUrl": "https://www.padini.com/sale",
+  "instagram": "padini_concept_store",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Pickaboo",
+  "category": "Electronics",
+  "offersUrl": "https://www.pickaboo.com/offers",
+  "instagram": "pickaboo.com.bd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Ryans Computers",
+  "category": "Electronics",
+  "offersUrl": "https://www.ryans.com/offers",
+  "instagram": "ryanscomputers",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Rokomari",
+  "category": "Other",
+  "offersUrl": "https://www.rokomari.com/offer",
+  "instagram": "rokomari.com",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Bata Bangladesh",
+  "category": "Fashion",
+  "offersUrl": "https://www.batabd.com/collections/sale",
+  "instagram": "batabangladesh",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Apex Footlab",
+  "category": "Fashion",
+  "offersUrl": "https://apex4u.com/offers",
+  "instagram": "apexfootlab",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Lazz Pharma",
+  "category": "Health",
+  "offersUrl": "https://lazzpharma.com/offers",
+  "instagram": "lazzpharma",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Pizza Hut Bangladesh",
+  "category": "Food",
+  "offersUrl": "https://www.pizzahutbd.com/deals",
+  "instagram": "pizzahutbd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Domino's Bangladesh",
+  "category": "Food",
+  "offersUrl": "https://www.dominos.com.bd/deals",
+  "instagram": "dominosbd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Unimart",
+  "category": "Grocery",
+  "offersUrl": "https://unimart.online/offers",
+  "instagram": "unimartbd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Sailor",
+  "category": "Fashion",
+  "offersUrl": "https://www.sailor.clothing/sale",
+  "instagram": "sailor.clothing",
+  "cities": [
+   "ALL"
+  ]
  }
 ]
