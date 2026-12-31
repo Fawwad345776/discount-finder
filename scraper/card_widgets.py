@@ -16,6 +16,8 @@ BANKS = [  # subdomain, bank name
     ('alfalah', 'Bank Alfalah'), ('askari', 'Askari Bank'), ('bop', 'Bank of Punjab'),
 ]
 CITIES = ['Karachi', 'Lahore', 'Islamabad']
+import os
+if os.environ.get('CARD_CITIES'): CITIES = os.environ['CARD_CITIES'].split(',')
 SKIP_LINE = re.compile(r'^(\d+(\.\d+)?|[a-z_]+|open now|closed|up to|card deals|.*\bbranch(es)?\b.*|.*\boffers?$|\d+%|'
                        r'see more|back|terms applied|new|trending)$', re.I)
 
@@ -58,7 +60,13 @@ def card_names(pg):
 
 
 def choose(pg, name):
-    picker(pg)
+    pg.reload(wait_until='domcontentloaded'); settle(pg, 2500)
+    x = pg.get_by_text('close', exact=True)
+    if x.count():  # clear the card chosen before
+        try: x.first.click(timeout=3000); settle(pg, 1500)
+        except Exception: pass
+    try: picker(pg)
+    except Exception as e: raise RuntimeError('picker: ' + str(e)[:80])
     opt = pg.locator('[role=option], mat-option, .ng-option, .p-dropdown-item').filter(has_text=name)
     (opt.first if opt.count() else pg.get_by_text(name, exact=True).last).click(timeout=8000)
     settle(pg, 3000)
@@ -68,7 +76,7 @@ def see_all(pg):
     for _ in range(60):
         b = pg.get_by_text('See More', exact=True)
         if not b.count(): break
-        try: b.first.click(timeout=4000); pg.wait_for_timeout(1500)
+        try: b.first.click(timeout=4000); pg.wait_for_timeout(1100)
         except Exception: break
 
 

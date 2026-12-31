@@ -9,4 +9,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install playwright && python -m playwright install --with-deps chromium
-      - run: python scraper/card_widgets.py all 2
+      - run: python scraper/card_widgets.py meezan 3
+        env: { CARD_CITIES: Karachi }
+      - run: python scraper/card_widgets.py alfalah 2
+        env: { CARD_CITIES: Karachi }
