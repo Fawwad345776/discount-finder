@@ -7251,6 +7251,16 @@
  },
  {
   "country": "PK",
+  "name": "Butlers Chocolate Cafe",
+  "category": "Food",
+  "offersUrl": "https://butlerschocolates.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Cafe Aylanto",
   "category": "Food",
   "offersUrl": "https://cafeaylanto.com/",
@@ -7285,6 +7295,26 @@
   "category": "Food",
   "offersUrl": "https://cheezious.com/",
   "instagram": "cheezious.official",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Cinnabon Pakistan",
+  "category": "Food",
+  "offersUrl": "https://cinnabon.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Cosa Nostra",
+  "category": "Food",
+  "offersUrl": "https://cosanostra.com.pk/",
+  "instagram": "",
   "cities": [
    "ALL"
   ]
@@ -7361,9 +7391,29 @@
  },
  {
   "country": "PK",
+  "name": "Fatburger Pakistan",
+  "category": "Food",
+  "offersUrl": "https://fatburger.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Fri Chicks",
   "category": "Food",
   "offersUrl": "https://frichicks.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Gelato Affair",
+  "category": "Food",
+  "offersUrl": "https://gelatoaffair.com/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -7581,6 +7631,16 @@
  },
  {
   "country": "PK",
+  "name": "Nando's Pakistan",
+  "category": "Food",
+  "offersUrl": "https://www.nandos.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "OPTP",
   "category": "Food",
   "offersUrl": "https://www.optp.pk/",
@@ -7631,6 +7691,16 @@
  },
  {
   "country": "PK",
+  "name": "Pizza Online",
+  "category": "Food",
+  "offersUrl": "https://pizzaonline.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Popeyes Pakistan",
   "category": "Food",
   "offersUrl": "https://www.popeyes.pk/",
@@ -7651,6 +7721,16 @@
  },
  {
   "country": "PK",
+  "name": "Roasters",
+  "category": "Food",
+  "offersUrl": "https://roasters.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
   "name": "Salt'n Pepper",
   "category": "Food",
   "offersUrl": "https://saltnpepper.com.pk/",
@@ -7664,6 +7744,16 @@
   "name": "Savour Foods",
   "category": "Food",
   "offersUrl": "https://www.savourfoods.com.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Sbarro Pakistan",
+  "category": "Food",
+  "offersUrl": "https://sbarro.pk/",
   "instagram": "",
   "cities": [
    "ALL"
@@ -7774,6 +7864,16 @@
   "name": "Xander's",
   "category": "Food",
   "offersUrl": "https://xanders.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Yummy 36",
+  "category": "Food",
+  "offersUrl": "https://yummy36.com/",
   "instagram": "",
   "cities": [
    "ALL"
