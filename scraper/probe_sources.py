@@ -1,28 +1,36 @@
 import re, collections
+from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-show = lambda t, n: re.sub(r'\s*\n\s*', ' | ', t)[:n]
-def go(pg, u, w=4000):
+def go(pg, u, w=3500):
     pg.goto(u, wait_until='domcontentloaded', timeout=45000); pg.wait_for_timeout(w)
     return pg.eval_on_selector_all('a[href]', 'a=>a.map(x=>x.href)')
 with sync_playwright() as p:
     br = p.chromium.launch(args=['--no-sandbox'])
     pg = br.new_context(user_agent=UA, viewport={'width': 1280, 'height': 2000}).new_page()
-    hs = go(pg, 'https://takhfif-pk.vercel.app/')
-    pat = collections.Counter(re.sub(r'/[^/]+$', '/*', h) for h in hs)
-    print('TK-PATTERNS', pat.most_common(25))
-    place = [h for h in hs if re.search(r'/(place|places|venue|merchant)/', h)][:2]
-    for u in place:
-        ex = go(pg, u)
-        print('TK-PLACE', u, show(pg.inner_text('body'), 1500))
-        print('TK-EXT', [h for h in ex if 'takhfif' not in h][:30])
-    for u in ['https://takhfif-pk.vercel.app/sitemap.xml', 'https://takhfif-pk.vercel.app/robots.txt']:
-        try: go(pg, u, 1000); print('TK-FILE', u, show(pg.inner_text('body'), 1200))
-        except Exception as e: print('TK-FILE ERR', u)
-    for u in ['https://www.bankalfalah.com/conventional/discounts-privileges/', 'https://www.bankalfalah.com/islamic/discounts-privileges']:
+    B = 'https://takhfif-pk.vercel.app'
+    hosts = collections.defaultdict(set)   # bank-site host -> examples
+    places, cards = set(), set()
+    for u in [B + '/rankings', B + '/deals', B + '/find-card', B + '/']:
         try:
-            hs = go(pg, u, 6000); t = pg.inner_text('body')
-            print('ALF', u, len(t), show(t, 2000))
-            print('ALF-LINKS', sorted({h for h in hs if re.search(r'discount|deal|\.pdf', h, re.I)})[:50])
-        except Exception as e: print('ALF ERR', u, str(e)[:100])
+            for h in go(pg, u):
+                if '/place/' in h: places.add(h)
+                if '/card/' in h: cards.add(h)
+        except Exception as e: print('ERR', u)
+    print('CARDS', len(cards), sorted({re.sub(r'/[^/]+$', '', c) for c in cards}))
+    # one card page per bank -> its places -> source host
+    per_bank = {}
+    for c in sorted(cards):
+        b = c.split('/card/')[1].split('/')[0]
+        per_bank.setdefault(b, c)
+    for b, c in per_bank.items():
+        try:
+            pl = [h for h in go(pg, c) if '/place/' in h][:3]
+            for u in pl:
+                for h in go(pg, u, 2500):
+                    d = urlparse(h).netloc
+                    if re.search(r'peekaboo|bank|bl\.com|hbl|ubl|mcb|meezan|jsbl|faysal|sc\.com|dib|soneri|metro|alfalah|askari|abl|islami|baraka|easypaisa|jazzcash', d):
+                        hosts[d].add(b)
+        except Exception as e: print('ERR', b, str(e)[:80])
+    for d, s in sorted(hosts.items()): print('HOST', d, sorted(s))
     br.close()
