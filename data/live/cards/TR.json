@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T12:26:29.886055Z",
+"updatedAt": "2026-12-31T13:03:16.206832Z",
 "cards": [
 {
 "id": "tr-bonus",
@@ -1199,20 +1199,6 @@
 },
 {
 "card": "tr-world",
-"merchant": "Worldcard",
-"category": "Other",
-"discount": 0,
-"text": "Taksitlendirme",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniza-ozel-progo-travel-ile-istanbul-havalimani-and-sabiha-gokcen-havalimani"
-},
-{
-"card": "tr-world",
 "merchant": "Adidas’ta peşin fiyatına 6 taksit!",
 "category": "Other",
 "discount": 10,
@@ -1224,6 +1210,20 @@
 "days": "",
 "validTill": "2026-12-31",
 "url": "https://www.worldcard.com.tr/kampanyalar/adidasta-pesin-fiyatina-6-taksit-2026"
+},
+{
+"card": "tr-world",
+"merchant": "Silver logolu Mastercard’ınıza özel Galataport’ta otopark 1 TL!",
+"category": "Other",
+"discount": 50,
+"text": "Mastercard® sahiplerine özel %50 indirim kampanyası ve diğer kampanyalarla birleştirilemez.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniza-ozel-galataportta-otopark-1-tl"
 }
 ]
 }

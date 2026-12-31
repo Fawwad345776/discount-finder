@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T12:36:54.472409Z",
+"updatedAt": "2026-12-31T13:27:32.087153Z",
 "cards": [
 {
 "id": "in-hdfc-credit",
@@ -74,18 +74,6 @@
 "source": "https://www.rbl.bank.in/offers"
 },
 {
-"id": "in-visa-signature",
-"bank": "Visa (any bank)",
-"name": "Visa Signature Card (any bank)",
-"source": "https://www.visa.co.in/en_IN/visa-offers-and-perks/"
-},
-{
-"id": "in-visa-infinite",
-"bank": "Visa (any bank)",
-"name": "Visa Infinite Card (any bank)",
-"source": "https://www.visa.co.in/en_IN/visa-offers-and-perks/"
-},
-{
 "id": "in-visa-classic",
 "bank": "Visa (any bank)",
 "name": "Visa Classic Card (any bank)",
@@ -104,10 +92,34 @@
 "source": "https://www.visa.co.in/en_IN/visa-offers-and-perks/"
 },
 {
+"id": "in-visa-signature",
+"bank": "Visa (any bank)",
+"name": "Visa Signature Card (any bank)",
+"source": "https://www.visa.co.in/en_IN/visa-offers-and-perks/"
+},
+{
+"id": "in-visa-infinite",
+"bank": "Visa (any bank)",
+"name": "Visa Infinite Card (any bank)",
+"source": "https://www.visa.co.in/en_IN/visa-offers-and-perks/"
+},
+{
 "id": "in-au",
 "bank": "AU Small Finance Bank",
 "name": "AU Bank Cards",
 "source": "https://offers.au.bank.in/"
+},
+{
+"id": "in-indusind",
+"bank": "IndusInd Bank",
+"name": "IndusInd Bank Cards",
+"source": "https://www.indusind.bank.in/in/en/personal/offers.html"
+},
+{
+"id": "in-bob",
+"bank": "Bank of Baroda",
+"name": "Bank of Baroda Cards",
+"source": "https://www.bobcard.co.in/offers"
 }
 ],
 "deals": [
@@ -14616,1042 +14628,6 @@
 "url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004025"
 },
 {
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Sandro Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004068"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Subway",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/subway-1-cashback-on-e-voucher-purchase-1003879"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Subway",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/subway-15-cashback-on-e-voucher-purchase-1003900"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Subway",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/subway-4x-reward-points-on-e-voucher-purchase-1004786"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Subway",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/subway-5-cashback-on-e-voucher-purchase-1003963"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Subway",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/subway-5-cash-points-on-e-voucher-purchase-1003942"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Subway",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/subway-5-cash-points-on-e-voucher-purchase-1003942"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Sunglass Hut Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004829"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Sunglass Hut Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004198"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Sunglass Hut Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004069"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Sunglass Hut Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004155"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Sunglass Hut Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004026"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Superdry Sport Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004830"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Superdry Sport Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004070"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Superdry Sport Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004027"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Superdry Sport Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004156"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Superdry Sport Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004199"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Taj Hotels J Wellness Circle",
-"category": "Travel",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-4x-reward-points-on-e-voucher-purchase-1004787"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Taj Hotels J Wellness Circle",
-"category": "Travel",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-5-cash-points-on-e-voucher-purchase-1003943"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Taj Hotels J Wellness Circle",
-"category": "Travel",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-5-cash-points-on-e-voucher-purchase-1003943"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Taj Hotels J Wellness Circle",
-"category": "Travel",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-5-cashback-on-e-voucher-purchase-1003964"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Taj Hotels J Wellness Circle",
-"category": "Travel",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-1-cashback-on-e-voucher-purchase-1003880"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Taj Hotels J Wellness Circle",
-"category": "Travel",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-15-cashback-on-e-voucher-purchase-1003901"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "The White Crow Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004158"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "The White Crow Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004832"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "The White Crow Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004029"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "The White Crow Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004072"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "The White Crow Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004201"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Tim Hortons",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-15-cashback-on-e-voucher-purchase-1003902"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Tim Hortons",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-4x-reward-points-on-e-voucher-purchase-1004788"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Tim Hortons",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-5-cash-points-on-e-voucher-purchase-1003944"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Tim Hortons",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-5-cash-points-on-e-voucher-purchase-1003944"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Tim Hortons",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-1-cashback-on-e-voucher-purchase-1003881"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Tim Hortons",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-5-cashback-on-e-voucher-purchase-1003965"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Tods Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004833"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Tods Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004202"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Tods Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004159"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Tods Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004073"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Tods Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004030"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Tory Burch Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004031"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Tory Burch Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004834"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Tory Burch Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004074"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Tory Burch Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004160"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Tory Burch Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004203"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Tumi Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004161"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Tumi Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004032"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Tumi Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004075"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Tumi Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004835"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Tumi Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004204"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Valentino Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004076"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Valentino Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004836"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Valentino Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004205"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Valentino Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004033"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Valentino Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004162"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Versace Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004034"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Versace Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004837"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Versace Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004077"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Versace Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004206"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Versace Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004163"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Villeroy And Boch Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004838"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Villeroy And Boch Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-5x-reward-points-on-e-voucher-purchase-1004250"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Villeroy And Boch Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004207"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Villeroy And Boch Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004035"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Villeroy And Boch Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004078"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Villeroy And Boch Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004164"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "West Elm Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004839"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "West Elm Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004208"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "West Elm Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004079"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "West Elm Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004036"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "West Elm Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004165"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Make My Trip Train",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points + Rs 50 discount + Zero Service Fee on Train booking.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-train-3x-reward-points-rs-50-discount-zero-service-fee-on-train-booking-1004701"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Make My Trip Train",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points + Rs 50 discount + Zero Service Fee on Train booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-train-3x-reward-points-rs-50-discount-zero-service-fee-on-train-booking-1004699"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Make My Trip Train",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback + Rs 50 discount + Zero Service Fee on Train booking.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-train-1-cashback-rs-50-discount-zero-service-fee-on-train-booking-1004698"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Make My Trip Train",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback + Rs 50 discount + Zero Service Fee on Train booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-train-1-cashback-rs-50-discount-zero-service-fee-on-train-booking-1004697"
-},
-{
 "card": "in-icici",
 "merchant": "Nearby Offers",
 "category": "Other",
@@ -15960,6 +14936,48 @@
 "url": "https://www.rbl.bank.in/offers-and-promotions/croma"
 },
 {
+"card": "in-visa-classic",
+"merchant": "IHG Hotels & Resorts",
+"category": "Travel",
+"discount": 20,
+"text": "Enjoy 20% off stays at IHG properties across AP when you use your Visa card.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/ihg-hotels-resorts/150837"
+},
+{
+"card": "in-visa-gold",
+"merchant": "IHG Hotels & Resorts",
+"category": "Travel",
+"discount": 20,
+"text": "Enjoy 20% off stays at IHG properties across AP when you use your Visa card.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/ihg-hotels-resorts/150837"
+},
+{
+"card": "in-visa-platinum",
+"merchant": "IHG Hotels & Resorts",
+"category": "Travel",
+"discount": 20,
+"text": "Enjoy 20% off stays at IHG properties across AP when you use your Visa card.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/ihg-hotels-resorts/150837"
+},
+{
 "card": "in-visa-signature",
 "merchant": "IHG Hotels & Resorts",
 "category": "Travel",
@@ -15989,6 +15007,34 @@
 },
 {
 "card": "in-visa-classic",
+"merchant": "Qatar Airways",
+"category": "Other",
+"discount": 10,
+"text": "Enjoy up to 10% off flights when you pay with your Visa card with the code APVISA26",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/qatar-airways/153707"
+},
+{
+"card": "in-visa-signature",
+"merchant": "Qatar Airways",
+"category": "Other",
+"discount": 10,
+"text": "Enjoy up to 10% off flights when you pay with your Visa card with the code APVISA26",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/qatar-airways/153707"
+},
+{
+"card": "in-visa-infinite",
 "merchant": "Qatar Airways",
 "category": "Other",
 "discount": 10,
@@ -16072,20 +15118,6 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/kfc/174320"
 },
 {
-"card": "in-visa-signature",
-"merchant": "Royal Albatross",
-"category": "Food",
-"discount": 15,
-"text": "Enjoy 15% Off Dining & Sailing Experiences on Royal Albatross",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/royal-albatross/152230"
-},
-{
 "card": "in-visa-platinum",
 "merchant": "Centro",
 "category": "Other",
@@ -16142,48 +15174,6 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/intune/178898"
 },
 {
-"card": "in-visa-classic",
-"merchant": "Iocl",
-"category": "Other",
-"discount": 0,
-"text": "Instant discount on fuel",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/iocl/181718"
-},
-{
-"card": "in-visa-gold",
-"merchant": "Iocl",
-"category": "Other",
-"discount": 0,
-"text": "Instant discount on fuel",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/iocl/181718"
-},
-{
-"card": "in-visa-platinum",
-"merchant": "Iocl",
-"category": "Other",
-"discount": 0,
-"text": "Instant discount on fuel",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/iocl/181718"
-},
-{
 "card": "in-visa-signature",
 "merchant": "Iocl",
 "category": "Other",
@@ -16214,9 +15204,9 @@
 {
 "card": "in-visa-gold",
 "merchant": "Luxury Escapes",
-"category": "Travel",
-"discount": 40,
-"text": "40% discount on all tours booked online.",
+"category": "Other",
+"discount": 20,
+"text": "Save 20% on Osaka e-Pass when you purchase with your Visa card for a limited time.",
 "cities": [
 "All"
 ],
@@ -16228,9 +15218,9 @@
 {
 "card": "in-visa-infinite",
 "merchant": "Luxury Escapes",
-"category": "Travel",
-"discount": 40,
-"text": "40% discount on all tours booked online.",
+"category": "Other",
+"discount": 20,
+"text": "Save 20% on Osaka e-Pass when you purchase with your Visa card for a limited time.",
 "cities": [
 "All"
 ],
@@ -16240,7 +15230,63 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/luxury-escapes/181958"
 },
 {
+"card": "in-visa-classic",
+"merchant": "Uhomes.com",
+"category": "Other",
+"discount": 75,
+"text": "Receive up to GBP 110 cashback when you pay with Visa",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-09-30",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/uhomescom/180292"
+},
+{
+"card": "in-visa-gold",
+"merchant": "Uhomes.com",
+"category": "Other",
+"discount": 75,
+"text": "Receive up to GBP 110 cashback when you pay with Visa",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-09-30",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/uhomescom/180292"
+},
+{
 "card": "in-visa-platinum",
+"merchant": "Uhomes.com",
+"category": "Other",
+"discount": 75,
+"text": "Receive up to GBP 110 cashback when you pay with Visa",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-09-30",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/uhomescom/180292"
+},
+{
+"card": "in-visa-signature",
+"merchant": "Uhomes.com",
+"category": "Other",
+"discount": 75,
+"text": "Receive up to GBP 110 cashback when you pay with Visa",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-09-30",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/uhomescom/180292"
+},
+{
+"card": "in-visa-infinite",
 "merchant": "Uhomes.com",
 "category": "Other",
 "discount": 75,
@@ -16258,7 +15304,7 @@
 "merchant": "Luxury Escapes",
 "category": "Other",
 "discount": 10,
-"text": "Save 10% upto Rs.500 at Centro with Tap to Pay",
+"text": "Additional 10% off on minimum spends of ₹3,500.",
 "cities": [
 "All"
 ],
@@ -16268,48 +15314,6 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/luxury-escapes/181952"
 },
 {
-"card": "in-visa-classic",
-"merchant": "Lionsgate",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% off on Lionsgate Play Annual Subscription",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-08-11",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
-},
-{
-"card": "in-visa-gold",
-"merchant": "Lionsgate",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% off on Lionsgate Play Annual Subscription",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-08-11",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
-},
-{
-"card": "in-visa-platinum",
-"merchant": "Lionsgate",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% off on Lionsgate Play Annual Subscription",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-08-11",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
-},
-{
 "card": "in-visa-signature",
 "merchant": "Lionsgate",
 "category": "Other",
@@ -16324,88 +15328,74 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
 },
 {
-"card": "in-visa-infinite",
-"merchant": "Lionsgate",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% off on Lionsgate Play Annual Subscription",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-08-11",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
-},
-{
 "card": "in-visa-classic",
-"merchant": "November 9",
+"merchant": "November 23",
 "category": "Other",
-"discount": 50,
-"text": "50% off upto Rs. 300 on 1st 3 transactions on District Play",
+"discount": 15,
+"text": "15% discount on all products.",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
 "validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-spain/181530"
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
 },
 {
 "card": "in-visa-gold",
-"merchant": "November 9",
+"merchant": "November 23",
 "category": "Other",
-"discount": 50,
-"text": "50% off upto Rs. 300 on 1st 3 transactions on District Play",
+"discount": 15,
+"text": "15% discount on all products.",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
 "validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-spain/181530"
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
 },
 {
 "card": "in-visa-platinum",
-"merchant": "November 9",
+"merchant": "November 23",
 "category": "Other",
-"discount": 50,
-"text": "50% off upto Rs. 300 on 1st 3 transactions on District Play",
+"discount": 15,
+"text": "15% discount on all products.",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
 "validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-spain/181530"
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
 },
 {
 "card": "in-visa-signature",
-"merchant": "November 9",
+"merchant": "November 23",
 "category": "Other",
-"discount": 50,
-"text": "50% off upto Rs. 300 on 1st 3 transactions on District Play",
+"discount": 15,
+"text": "15% discount on all products.",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
 "validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-spain/181530"
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
 },
 {
 "card": "in-visa-infinite",
-"merchant": "November 9",
+"merchant": "November 23",
 "category": "Other",
-"discount": 50,
-"text": "50% off upto Rs. 300 on 1st 3 transactions on District Play",
+"discount": 15,
+"text": "15% discount on all products.",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
 "validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-spain/181530"
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
 },
 {
 "card": "in-visa-gold",
@@ -16882,6 +15872,482 @@
 "days": "",
 "validTill": "",
 "url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-indusind",
+"merchant": "Senior Citizen Drive Offer - Terms & Conditions",
+"category": "Other",
+"discount": 0,
+"text": "Terms & Conditions - BHIM Cashback Campaign",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.indusind.bank.in/in/en/personal/offers/tNc-bhim-payments.html"
+},
+{
+"card": "in-indusind",
+"merchant": "Hyrox Tnc",
+"category": "Other",
+"discount": 10,
+"text": "10% Cashback up to Rs.3,000 on purchasing Hyrox tickets with IndusInd Bank Credit cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-17",
+"url": "https://www.indusind.bank.in/in/en/personal/offer-tnc/Hyrox-Tnc.html"
+},
+{
+"card": "in-indusind",
+"merchant": "Latest Credit Card Offers and Deals",
+"category": "Other",
+"discount": 10,
+"text": "Get Up to 10% Instant Discount on Credit Card Emi & Non Emi transactions",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-31",
+"url": "https://www.indusind.bank.in/in/en/personal/offers/indusInd-bank-credit-card-offers.html"
+},
+{
+"card": "in-indusind",
+"merchant": "Terms & Conditions For Cash Management Services",
+"category": "Other",
+"discount": 0,
+"text": "11. right of set-off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.indusind.bank.in/in/en/personal/offer-tnc/cash-management-services-tnc.html"
+},
+{
+"card": "in-bob",
+"merchant": "Yatra Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 0,
+"text": "- Flat INR 4000 off with your eligible Visa Infinite Credit Card",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-14",
+"url": "https://www.bobcard.co.in/offers-info/travel/flat-4000-off-on-yatra"
+},
+{
+"card": "in-bob",
+"merchant": "Ajio Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "- 10% instant discount | Minimum Order Value: ₹3000",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/fashion-and-beauty/10-instant-discount-on-ajio"
+},
+{
+"card": "in-bob",
+"merchant": "Surat Diamonds Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "10% instant discount on Ajio",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/fashion-and-beauty/1000-off-on-surat-diamond"
+},
+{
+"card": "in-bob",
+"merchant": "Lifestyle Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "10% instant discount on Ajio",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/fashion-and-beauty/500-off-on-lifestyle"
+},
+{
+"card": "in-bob",
+"merchant": "Senco Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Fashion",
+"discount": 50,
+"text": "- 50% discount in making charge in diamond jewellery.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/fashion-and-beauty/50-discount-in-making-charge-in-diamond-jewellery"
+},
+{
+"card": "in-bob",
+"merchant": "Ferns and Petals Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 20,
+"text": "- Get Flat 20% off on a minimum transaction of Rs.1299 at Ferns and Petals online store.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.bobcard.co.in/offers-info/online-shopping/flat-20-off-on-fnp-visa"
+},
+{
+"card": "in-bob",
+"merchant": "Surat Diamonds Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 0,
+"text": "- ₹1000 Off | Minimum Order Value: ₹3000",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-29",
+"url": "https://www.bobcard.co.in/offers-info/lifestyle/1000-off-on-surat-diamond"
+},
+{
+"card": "in-bob",
+"merchant": "Godrej Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 20,
+"text": "- Avail 20% instant cashback up to ₹12,000 on eligible Godrej products.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-20-cashback-on-godrej"
+},
+{
+"card": "in-bob",
+"merchant": "Haier Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 25,
+"text": "-Up to 25% instant cashback up to ₹25,000 on Haier products",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-25-cashback-on-haier"
+},
+{
+"card": "in-bob",
+"merchant": "Panasonic Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 5,
+"text": "-Avail up to 22.5% instant cashback, maximum ₹15,000, on eligible Panasonic products.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-225-cashback-on-panasonic"
+},
+{
+"card": "in-bob",
+"merchant": "Oppo Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "- Avail 10% instant cashback up to ₹7,500 on eligible OPPO smartphones.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/10-cashback-on-oppo"
+},
+{
+"card": "in-bob",
+"merchant": "LG Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Health",
+"discount": 26,
+"text": "-Avail up to 26% instant cashback, maximum ₹50,000, on eligible LG products, subject to model and cashback slab.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-26-cashback-on-lg"
+},
+{
+"card": "in-bob",
+"merchant": "Nikon Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 5,
+"text": "- Avail up to 5% cashback, maximum ₹10,000, on eligible Nikon products.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-5-cashback-on-nikon"
+},
+{
+"card": "in-bob",
+"merchant": "Hitachi Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 5,
+"text": "- Avail up to 5% instant cashback, maximum ₹2,500, on eligible Hitachi products.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/5-instant-cashback-on-hitachi"
+},
+{
+"card": "in-bob",
+"merchant": "HP Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 20,
+"text": "Up to 20% Cashback on Godrej",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-18-000-cashback-on-hp"
+},
+{
+"card": "in-bob",
+"merchant": "Real Me Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "- Avail 10% instant cashback up to ₹6,000 on eligible realme smartphones.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/10-cashback-on-realme"
+},
+{
+"card": "in-bob",
+"merchant": "Vivo Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "- Avail cashback up to 10% or a fixed cashback amount on eligible Vivo smartphones, depending on model.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-10-cashback-on-vivo"
+},
+{
+"card": "in-bob",
+"merchant": "Bosch & Siemens Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 20,
+"text": "- Up to 20% Cashback on Bosch and Siemens enabled with Paytm",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-20-cashback-on-bosch-and-siemens"
+},
+{
+"card": "in-bob",
+"merchant": "Samsung Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 5,
+"text": "- Avail up to 27.5% cashback, maximum ₹25,000, on selected Samsung products.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-275-cashback-on-samsung"
+},
+{
+"card": "in-bob",
+"merchant": "TCL Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "10% instant cashback up to ₹15,000.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-10-instant-cashback-on-tcl"
+},
+{
+"card": "in-bob",
+"merchant": "Acer Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "- Avail 5% cashback up to ₹10,000 or 10% cashback up to ₹20,000 on eligible Acer laptops.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/10-cashback-on-acer"
+},
+{
+"card": "in-bob",
+"merchant": "JBL Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 15,
+"text": "- Get Flat 15% off on JBL bestsellers",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/flat-15-off-on-jbl-bestsellers"
+},
+{
+"card": "in-bob",
+"merchant": "Eureka Forbes Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 20,
+"text": "-Avail 10%, 15% or 20% cashback, up to ₹4,000, on eligible Eureka Forbes products.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/upto-20-cashback-on-eureka-forbes"
+},
+{
+"card": "in-bob",
+"merchant": "Sony Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "- New 115-inch BRAVIA: Avail 10% cashback up to ₹55,000 at Sony Brand Stores or up to ₹50,000 at other participating stores.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/cashback-up-to-55-000-on-sony"
+},
+{
+"card": "in-bob",
+"merchant": "Canon Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 5,
+"text": "- Avail 5% instant cashback up to ₹10,000 on eligible Canon products.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/5-instant-cashback-on-canon"
+},
+{
+"card": "in-bob",
+"merchant": "Voltas Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 5,
+"text": "- Avail up to 12.5% cashback, maximum ₹5,000, on eligible Voltas products.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/up-to-10-cashback-on-voltas-voltas-beko"
+},
+{
+"card": "in-bob",
+"merchant": "Livpure Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 20,
+"text": "Up to 20% Cashback on Godrej",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/instant-cashback-up-to-2-500-on-livpure"
+},
+{
+"card": "in-bob",
+"merchant": "Infinix Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 10,
+"text": "- Avail 10% instant Cashback | Maximum Cashback up to ₹5,000",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.bobcard.co.in/offers-info/electronics-and-others/10-instant-cashback-on-infinix"
+},
+{
+"card": "in-bob",
+"merchant": "THE GOOD BOWL Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 0,
+"text": "- Get Rs. 120 off on Minimum Orders Value of Rs. 249 & Above",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.bobcard.co.in/offers-info/food/flat-120-off-goodbowl"
+},
+{
+"card": "in-bob",
+"merchant": "Paytm Offers on Credit Card - Get Best Deals & Discounts with BOBCARD",
+"category": "Other",
+"discount": 5,
+"text": "- Get 5% off upto INR100 on minimum order value of INR299 on Platinum Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.bobcard.co.in/offers-info/recharge-and-bill-payment/save-upto-rs100-on-paytm-bill-payments"
 }
 ]
 }
