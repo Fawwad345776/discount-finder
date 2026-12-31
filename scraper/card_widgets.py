@@ -97,7 +97,7 @@ def items(pg):
 def parse_item(it):
     lines = [l.strip() for l in it['text'].split('\n') if l.strip()]
     pcts = [int(x) for x in re.findall(r'(\d{1,2})\s?%', it['text'])]
-    name = next((l for l in lines if not SKIP_LINE.match(l) and len(l) < 80), '')
+    name = next((l for l in lines if not SKIP_LINE.match(l) and len(l) < 80 and re.search(r'[^\W\d_]{2}', l)), '')  # a real name has letters ('--' = no rating)
     m = re.search(r'/detail/(\d+)/([^/?#]+)', it['href'])
     if not name and m: name = m.group(2).replace('-', ' ').title()
     upto = bool(re.search(r'up to', it['text'], re.I))
