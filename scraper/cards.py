@@ -125,7 +125,7 @@ def bahl_platinum(page, known):
         end = next((i for i, l in enumerate(lines) if l.lower().startswith(('terms', 'addresses'))), len(lines))
         body = lines[start + 1:end] if start is not None else []
         pcts = [int(x) for l in body for x in re.findall(r'(\d{1,2})\s?%', l)]
-        cap = next((re.sub(r'[()]', '', m.group(0)).strip() for l in body for m in [re.search(r'max(imum)?\.? discount capping[^)]*', l, re.I)] if m), '')
+        cap = next((re.sub(r'[()]', '', m.group(0)).strip() for l in body for m in [re.search(r'(max(imum)?\.?\s)?discount capping[^)]*', l, re.I)] if m), '')
         days = next((l for l in body if re.search(r'valid on|only on|every (mon|tue|wed|thu|fri|sat|sun)', l, re.I)), '')
         addr_i = next((i for i, l in enumerate(lines) if l.lower() == 'addresses'), None)
         cities = []

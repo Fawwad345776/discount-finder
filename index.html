@@ -52,6 +52,14 @@
   .acts .go{margin:0;flex:1}
   .share{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;font-weight:700;font-size:.9rem;cursor:pointer;font-family:inherit}
   .deal.hl{border:2px solid var(--red);box-shadow:0 0 0 4px #ffe1d6}
+  .tabs{display:flex;gap:8px;margin:14px 0 4px}
+  .tab{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px;font-weight:800;font-size:.95rem;cursor:pointer;font-family:inherit}
+  .tab.on{background:var(--red);border-color:var(--red);color:#fff}
+  .cardpick{margin:12px 0}.cardpick label{display:block;font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .cardpick select{width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--line);font:inherit;font-weight:700;background:#fff}
+  .cd .pic b{font-size:2rem}.cd .pct{position:absolute;right:10px;bottom:10px;background:var(--red);color:#fff;font-weight:900;border-radius:10px;padding:4px 9px;font-size:1rem}
+  .cd ul{list-style:none;padding:0;margin:6px 0 0;font-size:.85rem;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+  .note{font-size:.8rem;color:var(--muted);text-align:center;margin:16px 0}
   .more{font-size:.8rem;font-weight:700;color:var(--red);text-decoration:none}
   .pic b{font-size:2.6rem;font-weight:800;color:var(--red);opacity:.85}
   .off{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-weight:800;font-size:.85rem;padding:5px 10px;border-radius:10px}
@@ -81,9 +89,18 @@
     <div><label for="q">Search</label><input id="q" type="search" placeholder="Brand or product…"></div>
   </div>
   <div id="demo" class="demo" hidden>Demo mode — showing sample deals. Real deals appear once Firebase is connected.</div>
+  <div class="tabs" id="tabs" hidden><button class="tab on" data-v="deals">🛍️ Deals</button><button class="tab" data-v="cards">💳 Card Deals</button></div>
   <div class="chips" id="chips"></div>
-  <div class="bar"><span id="count">Loading…</span><span id="updated"></span></div>
-  <div class="grid" id="grid"></div>
+  <div id="dealsView">
+    <div class="bar"><span id="count">Loading…</span><span id="updated"></span></div>
+    <div class="grid" id="grid"></div>
+  </div>
+  <div id="cardsView" hidden>
+    <div class="cardpick"><label for="cardSel">Your bank card</label><select id="cardSel"></select></div>
+    <div class="bar"><span id="cardCount"></span><span id="cardUpdated"></span></div>
+    <div class="grid" id="cardGrid"></div>
+    <p class="note">Discounts are read every day from each bank's own website. Always check the terms on the bank's page before you pay.</p>
+  </div>
 </main>
 <footer>© <span id="yr"></span> Discount Finder · by MF Soft</footer>
 
@@ -187,11 +204,52 @@ function detail(d){ // when the brand's page gives no sentence about the offer
   if(off&&off!=='sale') return `${d.brand} has ${off} on selected items right now. Tap View offer to see what is on sale.`;
   return `${d.brand} has a sale on right now. Tap View offer to see the items.`;
 }
+// ---------- Card Deals (Pakistan bank cards) ----------
+let cardData=null, view='deals';
+async function loadCardData(){
+  const cc=$('country').value;
+  cardData=null;
+  if(cc==='PK'){ try{ const r=await fetch(`data/live/cards/${cc}.json?h=${Math.floor(Date.now()/36e5)}`); if(r.ok) cardData=await r.json(); }catch(e){} }
+  $('tabs').hidden=!(cardData&&cardData.deals&&cardData.deals.length);
+  if($('tabs').hidden) showView('deals');
+  if(cardData){
+    const saved=S.get('df-card');
+    $('cardSel').innerHTML=cardData.cards.map(c=>{const n=cardData.deals.filter(d=>d.card===c.id).length;return `<option value="${esc(c.id)}">${esc(c.name)} (${n})</option>`;}).join('');
+    if(saved&&cardData.cards.some(c=>c.id===saved)) $('cardSel').value=saved;
+    $('cardUpdated').textContent='Updated '+new Date(cardData.updatedAt).toLocaleDateString();
+    renderCards();
+  }
+}
+function showView(v){
+  view=v; document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+  $('dealsView').hidden=v!=='deals'; $('cardsView').hidden=v!=='cards'; S.set('df-view',v);
+}
+function renderCards(){
+  if(!cardData) return;
+  const id=$('cardSel').value, card=cardData.cards.find(c=>c.id===id)||{};
+  const city=$('city').value.trim().toLowerCase(), q=$('q').value.trim().toLowerCase();
+  const list=cardData.deals.filter(d=>d.card===id)
+    .filter(d=>!city||d.cities.includes('All')||d.cities.some(c=>c.toLowerCase()===city))
+    .filter(d=>cat==='All'||d.category===cat)
+    .filter(d=>!q||d.merchant.toLowerCase().includes(q));
+  $('cardCount').textContent=`${list.length} discount${list.length===1?'':'s'} with ${card.name||'this card'}${city?' in '+$('city').value:''}`;
+  $('cardGrid').innerHTML=list.length?list.map(d=>`
+    <article class="deal cd">
+      <div class="pic"><b>${esc(d.merchant[0]||'?')}</b>${d.discount?`<span class="pct">${d.discount}% OFF</span>`:''}</div>
+      <div class="body"><span class="brand">${esc(card.bank||'')}</span><h3>${esc(d.merchant)}</h3><p>${esc(d.text)}</p>
+        <ul>${d.cap?`<li>💰 ${esc(d.cap)}</li>`:''}${d.days?`<li>📅 ${esc(d.days)}</li>`:''}${d.validTill?`<li>⏳ Valid till ${esc(new Date(d.validTill).toLocaleDateString())}</li>`:''}
+          <li>📍 ${d.cities.includes('All')?'All of Pakistan':esc(d.cities.join(', '))}</li></ul>
+        <span class="src">💳 ${esc(card.name||'')} · ${esc(d.category)}</span></div>
+      <div class="acts"><a class="go" href="${esc(d.url)}" target="_blank" rel="noopener">See on bank website ↗</a></div>
+    </article>`).join(''):`<div class="empty"><b>💳</b>No discounts for this card${city?' in '+esc($('city').value):''} right now.</div>`;
+}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{showView(b.dataset.v); if(b.dataset.v==='cards') renderCards();});
+$('cardSel').onchange=()=>{S.set('df-card',$('cardSel').value);renderCards();};
 $('chips').innerHTML=CATS.map(c=>`<button class="chip${c==='All'?' on':''}" data-c="${c}">${c}</button>`).join('');
-$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));render();};
-$('country').onchange=async()=>{S.set('df-country',$('country').value);await loadCities();loadDeals();};
-$('city').oninput=()=>{S.set('df-city-'+$('country').value,$('city').value.trim());render();};
-$('q').oninput=render;
+$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));render();renderCards();};
+$('country').onchange=async()=>{S.set('df-country',$('country').value);await loadCities();loadDeals();loadCardData();};
+$('city').oninput=()=>{S.set('df-city-'+$('country').value,$('city').value.trim());render();renderCards();};
+$('q').oninput=()=>{render();renderCards();};
 // Share a deal (WhatsApp / any app). The link opens this site on that country with the deal highlighted.
 $('grid').addEventListener('click',async e=>{
   const b=e.target.closest('.share'); if(!b) return;
@@ -203,7 +261,8 @@ $('grid').addEventListener('click',async e=>{
 });
 $('yr').textContent=new Date().getFullYear();
 $('demo').hidden=!DF.DEMO;
-(async()=>{await loadCountries();await loadCities();await loadDeals();
+(async()=>{await loadCountries();await loadCities();await loadDeals();await loadCardData();
+  if(S.get('df-view')==='cards'&&!$('tabs').hidden) showView('cards');
   const id=LINK.get('deal'); const el=id&&document.getElementById('d-'+id);
   if(el) el.scrollIntoView({behavior:'smooth',block:'center'});
 })();

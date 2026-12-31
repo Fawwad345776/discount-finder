@@ -1037,6 +1037,12 @@ def main():
             db.local_update('brands', b['id'], {'lastRun': NOW})
 
     export_live(db)
+    try:  # bank card discounts (Pakistan): read from the banks' own pages once a day
+        import cards
+        if os.environ.get('ONLY_SOCIAL') != '1' and cards.due():
+            cards.update_cards()
+    except Exception as e:
+        log('card deals skipped:', str(e)[:200])
     if isinstance(db, CachedDB):
         db.save()
     if AI_FAILS: log('== AI failures:', json.dumps(AI_FAILS))
