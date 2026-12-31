@@ -14,6 +14,8 @@ log = lambda *a: print(*a, flush=True)
 BANKS = [  # subdomain, bank name
     ('meezan', 'Meezan Bank'), ('hbl', 'HBL'), ('ubl', 'UBL'), ('mcb', 'MCB'),
     ('alfalah', 'Bank Alfalah'), ('askari', 'Askari Bank'), ('bop', 'Bank of Punjab'),
+    ('allied', 'Allied Bank'), ('hbl-islamic', 'HBL Islamic'), ('faysalbank', 'Faysal Bank'), ('hmb', 'Habib Metro'),
+    ('albaraka', 'Al Baraka Bank'), ('easypaisa', 'Easypaisa'), ('bahl', 'Bank AL Habib'),
 ]
 CITIES = ['Karachi', 'Lahore', 'Islamabad']
 import os

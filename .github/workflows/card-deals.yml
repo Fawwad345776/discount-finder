@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        bank: [meezan, hbl, ubl, mcb, alfalah, askari, bop]
+        bank: [meezan, hbl, ubl, mcb, alfalah, askari, bop, allied, hbl-islamic, faysalbank, hmb, albaraka, easypaisa, bahl]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
