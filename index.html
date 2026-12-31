@@ -122,8 +122,11 @@ function guessCountry(){
 }
 async function loadCountries(){
   countries=await (await fetch('data/countries.json')).json();
+  // only countries that have deals right now
+  try{ const ix=await (await fetch(`data/live/index.json?h=${Math.floor(Date.now()/36e5)}`)).json();
+       const live=countries.filter(c=>(ix.counts||{})[c.code]>0); if(live.length) countries=live; }catch(e){}
   $('country').innerHTML=countries.map(c=>`<option value="${c.code}">${flag(c.code)} ${c.name}</option>`).join('');
-  const g=guessCountry(); $('country').value=countries.some(c=>c.code===g)?g:'AE';
+  const g=guessCountry(); $('country').value=countries.some(c=>c.code===g)?g:(countries.some(c=>c.code==='AE')?'AE':countries[0].code);
 }
 async function loadCities(){
   cities=[]; $('cityList').innerHTML='';
