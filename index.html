@@ -57,6 +57,7 @@
   .tab.on{background:var(--red);border-color:var(--red);color:#fff}
   .cardpick{margin:12px 0}.cardpick label{display:block;font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:4px}
   .cardpick label{margin-top:12px}
+  .cardpick select{width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--line);font:inherit;font-weight:700;background:#fff}
   .cardpick input{width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--line);font:inherit;background:#fff}
   .pills{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}.pills::-webkit-scrollbar{display:none}
   .pills.cards2{flex-wrap:wrap;overflow:visible}
@@ -105,7 +106,7 @@
     <div class="cardpick">
       <input id="cardFind" type="search" placeholder="🔎 Find your card — e.g. Meezan Platinum">
       <label>1. Your bank</label><div id="bankChips" class="pills"></div>
-      <label id="cardLbl">2. Your card</label><div id="cardChips" class="pills cards2"></div>
+      <label id="cardLbl" for="cardDrop">2. Your card</label><select id="cardDrop"></select>
     </div>
     <div class="bar"><span id="cardCount"></span><span id="cardUpdated"></span></div>
     <div class="grid" id="cardGrid"></div>
@@ -263,19 +264,21 @@ function shortCard(c){  // 'Meezan Bank Visa Platinum Debit Card' -> 'Visa Plati
 function drawPickers(){
   const f=($('cardFind').value||'').trim().toLowerCase();
   const words=f.split(/\s+/).filter(Boolean), hit=c=>words.every(w=>(c.bank+' '+c.name).toLowerCase().includes(w));
+  const opt=(id,t)=>`<option value="${esc(id)}"${id===selCard?' selected':''}>${esc(t)}</option>`;
+  const bankLbl=$('bankChips').previousElementSibling;
   if(words.length){  // search across every bank
-    const found=cardData.cards.filter(c=>cardCnt[c.id]&&hit(c));
-    $('bankChips').parentElement.querySelector('label').hidden=true; $('bankChips').hidden=true;
-    $('cardLbl').textContent=found.length?`Cards matching "${$('cardFind').value.trim()}"`:'No card found — try the bank name';
-    $('cardChips').innerHTML=found.slice(0,40).map(c=>`<button class="pill${c.id===selCard?' on':''}" data-c="${esc(c.id)}">${esc(c.bank.replace(/\s*\(.*\)/,''))} · ${esc(shortCard(c))}<small>${cardCnt[c.id]}</small></button>`).join('');
+    const found=cardData.cards.filter(c=>cardCnt[c.id]&&hit(c)).slice(0,60);
+    bankLbl.hidden=true; $('bankChips').hidden=true;
+    $('cardLbl').textContent=found.length?`${found.length} card${found.length>1?'s':''} found`:'No card found — try the bank name';
+    $('cardDrop').innerHTML=(found.length&&!found.some(c=>c.id===selCard)?'<option value="">— choose your card —</option>':'')+
+      found.map(c=>opt(c.id,`${c.bank.replace(/\s*\(.*\)/,'')} · ${shortCard(c)} (${cardCnt[c.id]})`)).join('');
     return;
   }
-  $('bankChips').parentElement.querySelector('label').hidden=false; $('bankChips').hidden=false;
+  bankLbl.hidden=false; $('bankChips').hidden=false;
   $('bankChips').innerHTML=cardBanks.map(b=>`<button class="pill${b===selBank?' on':''}" data-b="${esc(b)}">${esc(b)}</button>`).join('');
   const cs=(cardByBank[selBank]||[]).slice().sort((a,b)=>cardCnt[b.id]-cardCnt[a.id]);
   $('cardLbl').textContent='2. Your '+selBank+' card';
-  $('cardChips').innerHTML=(cs.length>1?`<button class="pill${selCard==='all:'+selBank?' on':''}" data-c="all:${esc(selBank)}">All ${esc(selBank)} cards</button>`:'')+
-    cs.map(c=>`<button class="pill${c.id===selCard?' on':''}" data-c="${esc(c.id)}">${esc(shortCard(c))}<small>${cardCnt[c.id]}</small></button>`).join('');
+  $('cardDrop').innerHTML=(cs.length>1?opt('all:'+selBank,`All ${selBank} cards`):'')+cs.map(c=>opt(c.id,`${shortCard(c)} (${cardCnt[c.id]})`)).join('');
   const on=$('bankChips').querySelector('.on'); if(on) on.scrollIntoView({block:'nearest',inline:'center'});
 }
 function pickCard(id){
@@ -308,7 +311,7 @@ function renderCards(){
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{showView(b.dataset.v); if(b.dataset.v==='cards') renderCards();});
 $('bankChips').onclick=e=>{const b=e.target.closest('[data-b]'); if(!b) return; selBank=b.dataset.b;
   pickCard((cardByBank[selBank]||[]).length>1?'all:'+selBank:cardByBank[selBank][0].id);};
-$('cardChips').onclick=e=>{const b=e.target.closest('[data-c]'); if(b) pickCard(b.dataset.c);};
+$('cardDrop').onchange=()=>{ if($('cardDrop').value) pickCard($('cardDrop').value); };
 $('cardFind').oninput=()=>cardData&&drawPickers();
 $('chips').innerHTML=CATS.map(c=>`<button class="chip${c==='All'?' on':''}" data-c="${c}">${c}</button>`).join('');
 $('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));render();renderCards();};
