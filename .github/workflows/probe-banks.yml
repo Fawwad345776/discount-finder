@@ -1,4 +1,4 @@
-name: Probe bank discount pages (one-off test)
+name: Test card deals scraper
 on: { workflow_dispatch: {} }
 jobs:
   probe:
@@ -9,4 +9,5 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install requests playwright && python -m playwright install --with-deps chromium
-      - run: python scraper/probe_banks.py
+      - run: python scraper/cards.py
+      - run: python -c "import json,collections;d=json.load(open('data/live/cards/PK.json'));print(collections.Counter(x['card'] for x in d['deals']));[print(x) for x in d['deals'][:8]];[print(x) for x in [y for y in d['deals'] if y['card']=='bahl-platinum'][:6]]"
