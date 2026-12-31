@@ -1,0 +1,83 @@
+{
+"updatedAt": "2026-12-31T09:58:20.679762Z",
+"cards": [
+{
+"id": "in-icici",
+"bank": "ICICI Bank",
+"name": "ICICI Bank Cards",
+"source": "https://www.icici.bank.in/offers"
+}
+],
+"deals": [
+{
+"card": "in-icici",
+"merchant": "Nearby Offers",
+"category": "Other",
+"discount": 20,
+"text": "Up to 20% off on all treatments and free first consultation",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-10-31",
+"url": "https://www.icici.bank.in/offers/nearby-offers"
+},
+{
+"card": "in-icici",
+"merchant": "Taxbuddy Exclusive Offer On ICICI Bank Net Banking!",
+"category": "Other",
+"discount": 20,
+"text": "Flat 20% off on all Tax related services (ITR Filing, Tax planning, Notice Management, GST, etc.)",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-04-30",
+"url": "https://www.icici.bank.in/offers/tax-buddy-discount-offer"
+},
+{
+"card": "in-icici",
+"merchant": "Travel In Style With Insight Vacations",
+"category": "Travel",
+"discount": 10,
+"text": "Get 10% instant discount on Insight Vacations. Click here to avail the offer",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-12-31",
+"url": "https://www.icici.bank.in/offers/insigh-vacation"
+},
+{
+"card": "in-icici",
+"merchant": "Get 20% Instant Discount At Surat Diamond",
+"category": "Other",
+"discount": 20,
+"text": "Get 20% instant discount at Surat Diamond",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-31",
+"url": "https://www.icici.bank.in/offers/get-20-percent-instant-discount-at-surat-diamond"
+},
+{
+"card": "in-icici",
+"merchant": "Up To 75% Off On Tax Filing Plans And Services.",
+"category": "Other",
+"discount": 75,
+"text": "ClearTax Offer by ICICI Bank | Up to 75% Discount on Tax Filing",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-31",
+"url": "https://www.icici.bank.in/offers/cleartax"
+}
+]
+}

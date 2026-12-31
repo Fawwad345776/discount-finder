@@ -1,0 +1,131 @@
+{
+"updatedAt": "2026-12-31T09:56:54.510771Z",
+"cards": [
+{
+"id": "kw-cbk",
+"bank": "CBK",
+"name": "CBK Cards",
+"source": "https://www.cbk.com/Promotions/Credit-Cards-Offers"
+},
+{
+"id": "kw-kfh",
+"bank": "KFH",
+"name": "KFH Cards",
+"source": "https://www.kfh.com/en/home/Personal/Cards/Offers-Promotions.html"
+}
+],
+"deals": [
+{
+"card": "kw-cbk",
+"merchant": "All Cbk Cards",
+"category": "Other",
+"discount": 15,
+"text": "15% Discount.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.cbk.com/Promotions/All-CBK-Cards"
+},
+{
+"card": "kw-cbk",
+"merchant": "Al-Tijari Bank",
+"category": "Other",
+"discount": 0,
+"text": "Enjoy a complimentary Al-Tijari credit card of your choice for 2 years.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.cbk.com/Promotions/Salary-Packages"
+},
+{
+"card": "kw-cbk",
+"merchant": "Visa  Mastercard Offers",
+"category": "Other",
+"discount": 10,
+"text": "10% off the VIP Pass, granting entry to exclusive experiences",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.cbk.com/Promotions/Visa--Mastercard-Offers"
+},
+{
+"card": "kw-cbk",
+"merchant": "Mastercard",
+"category": "Other",
+"discount": 40,
+"text": "Unlock up to 40% extra UC points",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.cbk.com/Promotions/YOU-Offer"
+},
+{
+"card": "kw-cbk",
+"merchant": "Tj Offers",
+"category": "Other",
+"discount": 10,
+"text": "10% discount for in-studio workshops.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.cbk.com/Promotions/TJ-Offers"
+},
+{
+"card": "kw-kfh",
+"merchant": "Offer from Avis with KFH Visa Cards",
+"category": "Other",
+"discount": 35,
+"text": "Enjoy up to 35% from avis with kfh visa cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.kfh.com/en/home/Personal/Cards/Offers-Promotions/Avis-with-KFH-Visa-Cards.html"
+},
+{
+"card": "kw-kfh",
+"merchant": "Regency Hotel",
+"category": "Travel",
+"discount": 50,
+"text": "The 50% discount is applicable on the Best Available Rate (BAR) for the day.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.kfh.com/en/home/Personal/Cards/Offers-Promotions/Regency-Hotel.html"
+},
+{
+"card": "kw-kfh",
+"merchant": "Regency Hotel Restaurant",
+"category": "Food",
+"discount": 20,
+"text": "Customers are entitled to a 20% discount on Food & Beverage outlets (Silk Road Restaurant and Liwan Lounge).",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.kfh.com/en/home/Personal/Cards/Offers-Promotions/Regency-Hotel-Resturants.html"
+}
+]
+}

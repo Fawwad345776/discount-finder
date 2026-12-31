@@ -1,0 +1,139 @@
+{
+"updatedAt": "2026-12-31T09:56:12.605277Z",
+"cards": [
+{
+"id": "bd-brac",
+"bank": "BRAC Bank",
+"name": "BRAC Bank Cards",
+"source": "https://www.bracbank.com/en/offers"
+}
+],
+"deals": [
+{
+"card": "bd-brac",
+"merchant": "Saffron Dine",
+"category": "Other",
+"discount": 15,
+"text": "Offer: Enjoy 15% Flat Discount on full menu at Saffron Dine only with your BRAC Bank Cards!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.bracbank.com/offers/flat-discount-saffron-dine"
+},
+{
+"card": "bd-brac",
+"merchant": "Raw Nation",
+"category": "Other",
+"discount": 15,
+"text": "Offer: Enjoy 15% Discount at Raw Nation with BRAC Bank Cards!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-08-03",
+"url": "https://www.bracbank.com/offers/raw-nation-offer"
+},
+{
+"card": "bd-brac",
+"merchant": "Complete Wellness health checkup Package",
+"category": "Health",
+"discount": 50,
+"text": "Offer: Enjoy Exclusively 50% off on Complete Wellness health checkup Package for BRAC Bank Cards.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.bracbank.com/offers/ascent-health-offer"
+},
+{
+"card": "bd-brac",
+"merchant": "Jawed Habib",
+"category": "Other",
+"discount": 20,
+"text": "Offer: Enjoy 20% off at Jawed Habib with your BRAC Bank Cards.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.bracbank.com/offers/jawed-habib-offer"
+},
+{
+"card": "bd-brac",
+"merchant": "Cafe Colombia Offer",
+"category": "Food",
+"discount": 0,
+"text": "Flat Discount Saffron Dine",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.bracbank.com/offers/cafe-colombia-offer"
+},
+{
+"card": "bd-brac",
+"merchant": "Regular Menu",
+"category": "Other",
+"discount": 15,
+"text": "Offer : 15% Discount on Regular Menu.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.bracbank.com/offers/delifrance-offer"
+},
+{
+"card": "bd-brac",
+"merchant": "Cinnabon",
+"category": "Other",
+"discount": 15,
+"text": "Offer: Enjoy Up to 15% Discount at Cinnabon with your BRAC Bank Cards!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.bracbank.com/offers/cinnabon-offer"
+},
+{
+"card": "bd-brac",
+"merchant": "Saffron Jolshiri",
+"category": "Other",
+"discount": 15,
+"text": "Offer: Enjoy Up to 15% off at Saffron Jolshiri with your BRAC Bank Cards.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.bracbank.com/offers/saffron-jolshiri-offer"
+},
+{
+"card": "bd-brac",
+"merchant": "Saffron Dine",
+"category": "Food",
+"discount": 12,
+"text": "Offer: Enjoy Up to 12% discount at Mövenpick Ice Cream Parlor at Saffron Dine outlet with your BRAC Bank Cards.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.bracbank.com/offers/movenpick-ice-cream-parlor-at-saffron-dine-offer"
+}
+]
+}

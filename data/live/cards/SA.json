@@ -1,0 +1,223 @@
+{
+"updatedAt": "2026-12-31T09:56:38.380185Z",
+"cards": [
+{
+"id": "sa-alrajhi",
+"bank": "Al Rajhi Bank",
+"name": "Al Rajhi Bank Cards",
+"source": "https://www.alrajhibank.com.sa/en/Personal/Discounts"
+}
+],
+"deals": [
+{
+"card": "sa-alrajhi",
+"merchant": "Whites",
+"category": "Other",
+"discount": 10,
+"text": "Get Extra 10% OFF at Whites",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-09",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Whites"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "iN2 Fitness",
+"category": "Other",
+"discount": 48,
+"text": "Get Up to 48% OFF at iN2 Fitness",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/iN2-Fitness"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Columbia",
+"category": "Other",
+"discount": 10,
+"text": "Get 10% OFF at Columbia",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Columbia"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Under Armour",
+"category": "Other",
+"discount": 25,
+"text": "Get up to 25% OFF at Under Armour",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Under-Armour"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Sun & Sand Sports",
+"category": "Other",
+"discount": 20,
+"text": "Get up to 20% OFF at Sun & Sand Sports",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Sun-and-Sand-Sports"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Innova Pharmacy",
+"category": "Health",
+"discount": 15,
+"text": "Get 15% OFF at Innova Pharmacy",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Innova-Pharmacy"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Flex Studio",
+"category": "Other",
+"discount": 15,
+"text": "Get 15% OFF at Flex Studio",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Flex-Studio"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Alqudra",
+"category": "Other",
+"discount": 10,
+"text": "Get extra 10% OFF at Alqudra",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Alqudra"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Green Food",
+"category": "Food",
+"discount": 10,
+"text": "Get extra 10% OFF at Green Food",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Green-Food"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Delta Lab",
+"category": "Health",
+"discount": 10,
+"text": "Get 10% off on all individual and genetic tests at Delta Lab stores.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Delta-Lab"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Jo Spa",
+"category": "Beauty",
+"discount": 35,
+"text": "Get 35% OFF at Jo Spa",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Jo-Spa"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Him Spa",
+"category": "Beauty",
+"discount": 35,
+"text": "Get 35% OFF at Him Spa",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Him-Spa"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Feed",
+"category": "Other",
+"discount": 30,
+"text": "Get 30% OFF at Feed",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Feed"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Champ Kit",
+"category": "Other",
+"discount": 13,
+"text": "Get 13% OFF at Champkit",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Champ-Kit"
+},
+{
+"card": "sa-alrajhi",
+"merchant": "Antifat+",
+"category": "Other",
+"discount": 40,
+"text": "Get 40% OFF at Antifat+",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-10",
+"url": "https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Start-Right/Antifat-Plus"
+}
+]
+}
