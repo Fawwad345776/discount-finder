@@ -15,20 +15,17 @@ log = lambda *a: print(*a, flush=True)
 
 # country -> sources: id, bank, card (what the user picks), listing page, regex for offer-page links
 SOURCES = {
-    'AE': [dict(id='enbd', bank='Emirates NBD', card='Emirates NBD Cards', url='https://lifestyle.emiratesnbd.com/en/deals',
-                link=r'lifestyle\.emiratesnbd\.com/en/deals?/[^/?#]+/?[^/?#]*$', more='See all|Load more|View more')],
     'TR': [dict(id='bonus', bank='Garanti BBVA', card='Bonus Card', url='https://www.bonus.com.tr/kampanyalar', link=r'bonus\.com\.tr/kampanyalar/[a-z0-9-]+$'),
-           dict(id='maximum', bank='İşbank', card='Maximum Card', url='https://www.maximum.com.tr/kampanyalar', link=r'maximum\.com\.tr/kampanyalar/[a-z0-9-]+$'),
+           dict(id='maximum', bank='İşbank', card='Maximum Card', url='https://www.maximum.com.tr/kampanyalar', link=r'maximum\.com\.tr/kampanyalar/(?![a-z-]*-kampanyalari$)[a-z0-9-]+$', wait=5000),
            dict(id='world', bank='Yapı Kredi', card='World Card', url='https://www.worldcard.com.tr/kampanyalar', link=r'worldcard\.com\.tr/kampanyalar/[a-z0-9-]+$')],
     'IN': [dict(id='icici', bank='ICICI Bank', card='ICICI Bank Cards', url='https://www.icici.bank.in/offers', link=r'icici\.bank\.in/offers/(?!categories)[a-z0-9-]+/?[a-z0-9-]*$'),
            dict(id='sbi', bank='SBI Card', card='SBI Credit Card', url='https://www.sbicard.com/en/personal/offers.page', link=r'sbicard\.com/en/personal/offers/[^#]+'),
            dict(id='axis', bank='Axis Bank', card='Axis Bank Cards', url='https://www.axis.bank.in/offers', link=r'axis\.bank\.in/(grab-deals|offers)/[a-z0-9-]+/?[a-z0-9-]*$', wait=4000),
            dict(id='kotak', bank='Kotak Bank', card='Kotak Bank Cards', url='https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/credit-card-offers.html', link=r'kotak\.bank\.in/en/offers/[^#]+\.html')],
-    'SA': [dict(id='alrajhi', bank='Al Rajhi Bank', card='Al Rajhi Bank Cards', url='https://www.alrajhibank.com.sa/en/Personal/Discounts', link=r'alrajhibank\.com\.sa/en/Personal/(Discounts|Offers)/[^#]+')],
+    'SA': [dict(id='alrajhi', bank='Al Rajhi Bank', card='Al Rajhi Bank Cards', url='https://www.alrajhibank.com.sa/en/Personal/Discounts', link=r'alrajhibank\.com\.sa/en/Personal/Offers/(CardsOffers/Start-Right|mokafaaOffers)/[^#]+')],
     'KW': [dict(id='cbk', bank='CBK', card='CBK Cards', url='https://www.cbk.com/Promotions/Credit-Cards-Offers', link=r'cbk\.com/Promotions/[^#]+'),
            dict(id='kfh', bank='KFH', card='KFH Cards', url='https://www.kfh.com/en/home/Personal/Cards/Offers-Promotions.html', link=r'kfh\.com/en/home/Personal/Cards/(Offers-Promotions|Promotions)/[^#]+\.html')],
     'BD': [dict(id='brac', bank='BRAC Bank', card='BRAC Bank Cards', url='https://www.bracbank.com/en/offers', link=r'bracbank\.com/(en/)?offers/[a-z0-9-]+$')],
-    'MY': [dict(id='cimb', bank='CIMB', card='CIMB Cards', url='https://www.cimb.com.my/en/personal/cimb-deals.html', link=r'cimb\.com\.my/en/personal/(cimb-deals|promotions)/[^#]+\.html')],
 }
 MAX_PER_SOURCE = 80
 
@@ -79,6 +76,8 @@ def read_offer(pg, url, src):
     if re.search(r'access denied|forbidden|just a moment|attention required', title + body[:300], re.I):
         raise RuntimeError('blocked')
     title = merchant_name(title, best + ' ' + ' '.join(lines[:30]), url, src)
+    if title.isupper(): title = title.title()
+    if best.isupper(): best = best.capitalize()
     return title[:120], best[:200], (max(pcts) if pcts else 0), (max(ds).isoformat() if ds else '')
 
 
@@ -131,7 +130,7 @@ def read_source(ctx, cc, src):
             try:
                 title, text, pct, valid = read_offer(pg, u, src)
             except Exception as e:
-                blocked += 'blocked' in str(e)
+                blocked += bool(re.search(r'blocked|CONNECTION_RESET|ERR_HTTP2|Timeout', str(e)))
                 log('     skip', u, str(e)[:80]); continue
             if not title or not text or (valid and valid < today):
                 continue
