@@ -1,0 +1,2226 @@
+{
+"updatedAt": "2026-12-31T07:42:20.621675Z",
+"cards": [
+{
+"id": "hbl-konnect",
+"bank": "HBL",
+"name": "HBL Konnect Debit Card",
+"source": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"id": "bahl-platinum",
+"bank": "Bank AL Habib",
+"name": "AL Habib Platinum Debit Card",
+"source": "https://www.bankalhabib.com/platinum-discounts"
+}
+],
+"deals": [
+{
+"card": "bahl-platinum",
+"merchant": "The Poet Mughlai Restaurant",
+"category": "Food",
+"discount": 35,
+"text": "35% discount (Max Discount Capping PKR 3,500 per card per day)",
+"cities": [
+"Lahore",
+"Karachi"
+],
+"cap": "Max Discount Capping PKR 3,500 per card per day",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.bankalhabib.com/discounts-platinum/the_poet_mughlai_restaurant"
+},
+{
+"card": "bahl-platinum",
+"merchant": "2nd Wife Restaurant",
+"category": "Food",
+"discount": 30,
+"text": "30% discount (Max Discount Capping PKR 3,000)/- per card per transaction per day",
+"cities": [
+"New Mirpur City",
+"Jhelum",
+"Mandi Bahauddin",
+"Karachi"
+],
+"cap": "Max Discount Capping PKR 3,000",
+"days": "",
+"validTill": "2027-11-30",
+"url": "https://www.bankalhabib.com/discounts-platinum/2nd_wife_restaurant"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Ala Rahi",
+"category": "Food",
+"discount": 30,
+"text": "30% discount (Max Discount Capping PKR 3,000)",
+"cities": [
+"Karachi",
+"Lahore"
+],
+"cap": "Max Discount Capping PKR 3,000",
+"days": "",
+"validTill": "2027-12-31",
+"url": "https://www.bankalhabib.com/discounts-platinum/ala_rahi"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Centerpoint Courts",
+"category": "Other",
+"discount": 30,
+"text": "30% discount (Max Discount Capping PKR 2,000 per card per day)",
+"cities": [
+"Karachi"
+],
+"cap": "Max Discount Capping PKR 2,000 per card per day",
+"days": "",
+"validTill": "2027-05-31",
+"url": "https://www.bankalhabib.com/discounts-platinum/centerpoint_courts"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Nando's",
+"category": "Food",
+"discount": 25,
+"text": "25% discount (Max Discount Capping PKR 2,500)/- per card per transaction per day",
+"cities": [
+"Karachi",
+"Islamabad",
+"Lahore",
+"Rawalpindi",
+"Faisalabad",
+"Multan"
+],
+"cap": "Max Discount Capping PKR 2,500",
+"days": "",
+"validTill": "2028-06-30",
+"url": "https://www.bankalhabib.com/discounts-platinum/nandos"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Tayto Café",
+"category": "Food",
+"discount": 25,
+"text": "25% Discount (Discount Capping PKR 2,500 per card per transaction per day)",
+"cities": [
+"Islamabad",
+"Lahore",
+"Karachi"
+],
+"cap": "Discount Capping PKR 2,500 per card per transaction per day",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.bankalhabib.com/discounts-platinum/tayto_cafe"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Collectibles",
+"category": "Fashion",
+"discount": 20,
+"text": "20% discount (Max Discount Capping PKR 120,000)",
+"cities": [
+"Karachi",
+"Lahore",
+"Islamabad",
+"Faisalabad",
+"Quetta"
+],
+"cap": "Max Discount Capping PKR 120,000",
+"days": "",
+"validTill": "2027-09-30",
+"url": "https://www.bankalhabib.com/discounts-platinum/collectibles"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Costa Coffee",
+"category": "Food",
+"discount": 20,
+"text": "20% discount (Max Discount Capping PKR 1,000/-)",
+"cities": [
+"Karachi",
+"Lahore",
+"Islamabad"
+],
+"cap": "Max Discount Capping PKR 1,000/-",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.bankalhabib.com/discounts-platinum/costa_coffee"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Eggspectation",
+"category": "Food",
+"discount": 20,
+"text": "20% discount (Max Discount Capping PKR 2,000/-)",
+"cities": [
+"Lahore",
+"Islamabad",
+"Faisalabad",
+"Karachi"
+],
+"cap": "Max Discount Capping PKR 2,000/-",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.bankalhabib.com/discounts-platinum/eggspectation"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Islamabad Club",
+"category": "Other",
+"discount": 20,
+"text": "20% discount on all restaurants and cafes (Max Discount Capping PKR 3,000/-)",
+"cities": [
+"Islamabad",
+"Karachi",
+"Multan"
+],
+"cap": "Max Discount Capping PKR 3,000/-",
+"days": "",
+"validTill": "2027-05-31",
+"url": "https://www.bankalhabib.com/discounts-platinum/islamabad_club"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Jhang Gymkhana Club",
+"category": "Other",
+"discount": 20,
+"text": "20% discount (Max Discount Capping PKR 2,000 per card per day)",
+"cities": [
+"Karachi"
+],
+"cap": "Max Discount Capping PKR 2,000 per card per day",
+"days": "",
+"validTill": "2027-12-31",
+"url": "https://www.bankalhabib.com/discounts-platinum/jhang_gymkhana_club"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Karachi Golf Club (KGC)",
+"category": "Other",
+"discount": 20,
+"text": "20% discount on monthly membership bills for Karachi Golf Club members, capped at PKR 5,000. One discounted transaction applicable per card in a calendar month.",
+"cities": [
+"Karachi",
+"Islamabad",
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-05-31",
+"url": "https://www.bankalhabib.com/discounts-platinum/karachi_golf_club_kgc_platinum"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Maison Sonraj",
+"category": "Fashion",
+"discount": 20,
+"text": "20% discount (Max Discount Capping PKR 120,000)",
+"cities": [
+"Karachi"
+],
+"cap": "Max Discount Capping PKR 120,000",
+"days": "",
+"validTill": "2027-09-30",
+"url": "https://www.bankalhabib.com/discounts-platinum/maison_sonraj"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Toni & Guy - South",
+"category": "Beauty",
+"discount": 20,
+"text": "20% discount (Max Discount Capping PKR 2,000)",
+"cities": [
+"Karachi"
+],
+"cap": "Max Discount Capping PKR 2,000",
+"days": "",
+"validTill": "2027-05-31",
+"url": "https://www.bankalhabib.com/discounts-platinum/toni_and_guy_south"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Memon Medical Institute",
+"category": "Health",
+"discount": 10,
+"text": "10% discount (Max Discount Capping PKR 1,000/-)",
+"cities": [
+"Karachi"
+],
+"cap": "Max Discount Capping PKR 1,000/-",
+"days": "",
+"validTill": "2027-12-31",
+"url": "https://www.bankalhabib.com/discounts-platinum/memon_medical_institute"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Kababjees Restaurant",
+"category": "Food",
+"discount": 0,
+"text": "Applicable on Bank AL Habib Visa Debit Platinum Card only",
+"cities": [
+"Karachi",
+"Hyderabad",
+"Lahore",
+"Multan",
+"Murree",
+"Islamabad"
+],
+"cap": "Discount Capping 1,500 Rs Per Card, Per Day",
+"days": "",
+"validTill": "2027-03-31",
+"url": "https://www.bankalhabib.com/discounts-platinum/kababjees_restaurant"
+},
+{
+"card": "bahl-platinum",
+"merchant": "Sialkot Airport Lounge",
+"category": "Travel",
+"discount": 0,
+"text": "Card Holder can avail Sialkot Aiport Lounge at International Departure",
+"cities": [
+"Sialkot",
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-05-31",
+"url": "https://www.bankalhabib.com/discounts-platinum/sialkot_airport_lounge"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Surmawala Furniture",
+"category": "Other",
+"discount": 50,
+"text": "50% off",
+"cities": [
+"Karachi",
+"Hyderabad",
+"Khanpur",
+"Sadiqbad",
+"Mirpurkhas"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Domino’s",
+"category": "Other",
+"discount": 30,
+"text": "30% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "14th Street Pizza",
+"category": "Food",
+"discount": 25,
+"text": "25% off",
+"cities": [
+"Karachi",
+"Lahore",
+"Islamabad",
+"Faisalabad",
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Damas",
+"category": "Other",
+"discount": 25,
+"text": "25% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Fun city",
+"category": "Other",
+"discount": 25,
+"text": "25% off",
+"cities": [
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "The Dental Consultants",
+"category": "Health",
+"discount": 25,
+"text": "25% off",
+"cities": [
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Accessories Inn",
+"category": "Travel",
+"discount": 20,
+"text": "20% off",
+"cities": [
+"Sahiwal"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Al Habib Restaurant",
+"category": "Food",
+"discount": 20,
+"text": "20% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Fun Zone",
+"category": "Other",
+"discount": 20,
+"text": "20% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Juices Island",
+"category": "Food",
+"discount": 20,
+"text": "20% off",
+"cities": [
+"Karachi",
+"Lahore",
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Pizza 20",
+"category": "Food",
+"discount": 20,
+"text": "20% off",
+"cities": [
+"Hyderabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Pizza Max",
+"category": "Food",
+"discount": 20,
+"text": "20% off",
+"cities": [
+"Karachi",
+"Hyderabad",
+"Lahore",
+"Faisalabad",
+"Multan",
+"Rawalpindi",
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Urbanity Beauty Salon",
+"category": "Beauty",
+"discount": 20,
+"text": "20% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Akbari Nihari",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Al Baghdadi",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Almas Collection Jewelers",
+"category": "Fashion",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Angelini’s",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Avalon",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Babujees",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Belmorris Hotel & Resorts",
+"category": "Travel",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Bistro 201",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Brand Collection",
+"category": "Fashion",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Butt Karahi Royal Cuisine",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Hyderabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Butter Cakes Lounge",
+"category": "Travel",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Cake Company",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Chopper",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Chow Wow",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "City Bistro",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Coffee Planet",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Cross Stitch",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi",
+"Lahore",
+"Islamabad",
+"Gujranwala",
+"Sargodha",
+"Faisalabad",
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Dhanak",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Dhanak",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi",
+"Lahore",
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Dunkin Donuts",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Essentia",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore",
+"Sialkot",
+"Gujranwala",
+"Sahiwal",
+"Faisalabad",
+"Hafizabad",
+"Sargodha"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Hardee’s",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Ilyas Salon",
+"category": "Beauty",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Juicy Lucy",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Kaisz",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Khas Store",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Khiva",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Khiva Revolving & Express",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Latte e te",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Meeshan Home",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Metro Shoes",
+"category": "Fashion",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "New Little China",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Options An exotic Restaurant",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Options Bakers & Delights",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Options Coffee & more",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Pataka Boti",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Rafia",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Gujranwala",
+"Sialkot",
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Simple Dimple",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Steamin Coffee",
+"category": "Food",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Sultan Basha",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "The Blush Hair & Nair Bar",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Threads & Motifs",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Tiffany",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Wasabi",
+"category": "Other",
+"discount": 15,
+"text": "15% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "A Bread & Butter Bakers",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Hyderabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Akbari Nihari , Port Grand",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Al Maida Pizza Garden",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore",
+"Faisalabad",
+"Multan",
+"Bahawalpur"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Art Lane",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Atrium Lounge",
+"category": "Travel",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "B.STRO by Bakecarry",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Baba Tikkah",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Baithak Khaas",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Boissons Bakery",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Boissons Cafe",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Bombay Chowpatty",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Brumano",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Hyderabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Café Éclair",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Chicken Sport",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "China Kitchen",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "China Town",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore",
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Cinnabon",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Islamabad",
+"Karachi",
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Coffee, Tea & Company",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Cross Stitch",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Dellish",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Des Pardes",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Dilli Darwaza , The Nihari Shop",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "FHS",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi",
+"Lahore",
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Fantasia Theme Park",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Flora",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sahiwal"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Forest Café",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Geneva Café",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Gloria Jeans",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "HFC",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Heritage Club",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Hot N Spicy",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Hotpot Tonight",
+"category": "Beauty",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Hush Cart",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Faisalabad",
+"Sargodha",
+"Bahawalpur"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "IHOP",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi",
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "JB Saeed Studio",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Jade Café",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore",
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Karachi Hot n Spicy",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Kopi",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Kurtos Bistro",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Hyderabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "La Farine",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "La Serre",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Bahawalpur"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "MR COD",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Maatam Shinwari",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Hyderabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Manhattan Bites",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Gujranwala"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Manhattan Grill",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Gujranwala"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Markhor Smoked Meat",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Mazzeo Pizza",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Gujranwala",
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Meat N Cuts",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Meerab",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sahiwal"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Mei Kong",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore",
+"Sialkot"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Melting Swan",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Memon Medical Institute Hospital",
+"category": "Health",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Mirrors",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Multan"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Moon Fabric",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Gujranwala"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Mouthful",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Islamabad",
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Muffin Café",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Bahawalpur"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "New Yorker Pizza",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore",
+"Islamabad",
+"Rawalpindi",
+"Quetta",
+"Gujranwala",
+"Peshawar"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "O Donuts",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Oregano Pizza",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Multan",
+"Faisalabad",
+"Sahiwal"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Papa’s Kitchen",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Bahawalpur"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Pappasallis",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Islamabad",
+"Rawalpindi"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Profine Furniture",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Raib Meat",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Rumba Café",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Rumba Meat Factory",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "SHE/SHE",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Hyderabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "SKOR",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi",
+"Lahore",
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Salt n Pepper",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore",
+"Faisalabad",
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Salt’n Pepper Village",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Gujranwala"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Seven Spices",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Shalimar Restaurant",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Hyderabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Sputnik Foot Wear",
+"category": "Fashion",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Karachi",
+"Lahore",
+"Islamabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "The Brasserie",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "The Cakery",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore",
+"Faisalabad"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "The Grillerz",
+"category": "Food",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Mirpur"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "The Rice Bowl",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Lahore"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+},
+{
+"card": "hbl-konnect",
+"merchant": "Top Spot",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"Sahiwal"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package"
+}
+]
+}
