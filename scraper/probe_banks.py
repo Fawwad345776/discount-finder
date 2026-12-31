@@ -1,58 +1,44 @@
-"""One-off probe #2: how do the deals load (Peekaboo widget API, Alfalah, UBL)?"""
+"""One-off probe #3: Peekaboo Guru deal widgets used by Pakistani banks. What API calls give the deals?"""
 from playwright.sync_api import sync_playwright
 
-PAGES = [
-    ('HBL', 'https://www.hbl.com/personal/cards/hbl-deals-and-discounts'),
-    ('Alfalah', 'https://www.bankalfalah.com/conventional/discounts-privileges/'),
-    ('UBL', 'https://www.ubldigital.com/discounts'),
-    ('UBL2', 'https://www.ubldigital.com/Loans/Cards-Products/Discount-Alliance'),
-]
+WIDGETS = ['https://hbl-web.peekaboo.guru/', 'https://alfalah-web-deals.peekaboo.guru/', 'https://ubl-web.peekaboo.guru/',
+           'https://mcb-web.peekaboo.guru/', 'https://meezan-web.peekaboo.guru/']
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 with sync_playwright() as p:
     br = p.chromium.launch(args=['--no-sandbox'])
-    ctx = br.new_context(user_agent=UA, viewport={'width': 1280, 'height': 2000})
-    for bank, u in PAGES:
-        print('\n######', bank, u, flush=True)
+    ctx = br.new_context(user_agent=UA, viewport={'width': 1280, 'height': 2200})
+    for u in WIDGETS:
+        print('\n######', u, flush=True)
         seen = []
-
-        def on_req(r):
-            if r.resource_type in ('xhr', 'fetch') or 'peekaboo' in r.url:
-                seen.append(r)
-
         pg = ctx.new_page()
-        pg.on('request', on_req)
+        pg.on('request', lambda r: seen.append(r) if 'secure-sdk' in r.url or (r.resource_type in ('xhr', 'fetch') and 'peekaboo' in r.url) else None)
         try:
-            pg.goto(u, wait_until='domcontentloaded', timeout=45000)
+            resp = pg.goto(u, wait_until='domcontentloaded', timeout=45000)
+            print('  STATUS', resp.status if resp else None)
             try: pg.wait_for_load_state('networkidle', timeout=15000)
             except Exception: pass
-            for _ in range(5):
-                pg.mouse.wheel(0, 2500); pg.wait_for_timeout(800)
-            # try clicking a city / first deal tile so the widget loads deals
-            for sel in ['text=Karachi', '[class*=city] >> nth=0', '[class*=deal] >> nth=0', '[class*=card] >> nth=0']:
+            for step in ['text=Karachi', 'text=Food', 'text=Restaurants', 'text=Dining']:
                 try:
-                    pg.locator(sel).first.click(timeout=3000); pg.wait_for_timeout(4000)
-                    print('  clicked', sel)
-                    break
+                    pg.locator(step).first.click(timeout=4000); pg.wait_for_timeout(5000); print('  clicked', step)
                 except Exception:
                     pass
-            for fr in pg.frames:
-                if fr != pg.main_frame:
-                    print('  FRAME', fr.url[:200])
+            for _ in range(4):
+                pg.mouse.wheel(0, 2500); pg.wait_for_timeout(1200)
             txt = pg.inner_text('body')
             print('  TEXTLEN', len(txt))
-            print('  TEXT', txt[:3000].replace('\n', ' | '))
+            print('  TEXT', txt[:2500].replace('\n', ' | '))
         except Exception as e:
             print('  ERROR', str(e)[:300])
-        for r in seen[:60]:
+        for r in seen[:40]:
             try:
-                resp = r.response()
-                body = resp.text() if resp else ''
+                rs = r.response(); body = rs.text() if rs else ''
             except Exception:
                 body = ''
-            print('  REQ', r.method, r.url[:220])
+            hdr = {k: v for k, v in r.headers.items() if k.lower() not in ('user-agent', 'accept', 'accept-language', 'sec-ch-ua', 'sec-ch-ua-mobile', 'sec-ch-ua-platform', 'referer')}
+            print('  REQ', r.method, r.url[:200])
+            print('    HDR', str(hdr)[:500])
             if r.post_data:
-                print('    POST', r.post_data[:600])
-            if body:
-                print('    RESP', len(body), body[:900].replace('\n', ' '))
+                print('    POST', r.post_data[:700])
+            print('    RESP', len(body), body[:1800].replace('\n', ' '))
         pg.close()
     br.close()
