@@ -2,12 +2,6 @@
 "updatedAt": "2026-12-31T09:22:09.333413Z",
 "cards": [
 {
-"id": "bahl-platinum",
-"bank": "Bank AL Habib",
-"name": "AL Habib Platinum Debit Card",
-"source": "https://www.bankalhabib.com/platinum-discounts"
-},
-{
 "id": "w-albaraka-mastercard-platinum-debit-card",
 "bank": "Al Baraka Bank",
 "name": "Al Baraka Bank Mastercard Platinum Debit Card",
@@ -304,85 +298,85 @@
 {
 "id": "w-bahl-al-habib-gold-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Gold Debit Card",
+"name": "AL Habib Gold Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-silver-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Silver Debit Card",
+"name": "AL Habib Silver Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-unionpay-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib UnionPay Debit Card",
+"name": "AL Habib UnionPay Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-classic-credit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Classic Credit Card",
+"name": "AL Habib Classic Credit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-digital-gold-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Digital Gold Debit Card",
+"name": "AL Habib Digital Gold Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-digital-visa-silver-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Digital Visa Silver Debit Card",
+"name": "AL Habib Digital Visa Silver Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-gold-credit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Gold Credit Card",
+"name": "AL Habib Gold Credit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-paypak-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib PayPak Debit Card",
+"name": "AL Habib PayPak Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-platinum-credit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Platinum Credit Card",
+"name": "AL Habib Platinum Credit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-platinum-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Platinum Debit Card",
+"name": "AL Habib Platinum Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-remit-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Remit Debit Card",
+"name": "AL Habib Remit Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-signature-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Signature Debit Card",
+"name": "AL Habib Signature Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-unionpay-apna-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib UnionPay Apna Debit Card",
+"name": "AL Habib UnionPay Apna Debit Card",
 "source": ""
 },
 {
 "id": "w-bahl-al-habib-woman-debit-card",
 "bank": "Bank AL Habib",
-"name": "Bank AL Habib AL Habib Woman Debit Card",
+"name": "AL Habib Woman Debit Card",
 "source": ""
 },
 {
@@ -1125,275 +1119,6 @@
 }
 ],
 "deals": [
-{
-"card": "bahl-platinum",
-"merchant": "The Poet Mughlai Restaurant",
-"category": "Food",
-"discount": 35,
-"text": "35% discount (Max Discount Capping PKR 3,500 per card per day)",
-"cities": [
-"Lahore",
-"Karachi"
-],
-"cap": "Max Discount Capping PKR 3,500 per card per day",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.bankalhabib.com/discounts-platinum/the_poet_mughlai_restaurant"
-},
-{
-"card": "bahl-platinum",
-"merchant": "2nd Wife Restaurant",
-"category": "Food",
-"discount": 30,
-"text": "30% discount (Max Discount Capping PKR 3,000)/- per card per transaction per day",
-"cities": [
-"New Mirpur City",
-"Jhelum",
-"Mandi Bahauddin",
-"Karachi"
-],
-"cap": "Max Discount Capping PKR 3,000",
-"days": "",
-"validTill": "2027-11-30",
-"url": "https://www.bankalhabib.com/discounts-platinum/2nd_wife_restaurant"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Ala Rahi",
-"category": "Food",
-"discount": 30,
-"text": "30% discount (Max Discount Capping PKR 3,000)",
-"cities": [
-"Karachi",
-"Lahore"
-],
-"cap": "Max Discount Capping PKR 3,000",
-"days": "",
-"validTill": "2027-12-31",
-"url": "https://www.bankalhabib.com/discounts-platinum/ala_rahi"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Centerpoint Courts",
-"category": "Other",
-"discount": 30,
-"text": "30% discount (Max Discount Capping PKR 2,000 per card per day)",
-"cities": [
-"Karachi"
-],
-"cap": "Max Discount Capping PKR 2,000 per card per day",
-"days": "",
-"validTill": "2027-05-31",
-"url": "https://www.bankalhabib.com/discounts-platinum/centerpoint_courts"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Nando's",
-"category": "Food",
-"discount": 25,
-"text": "25% discount (Max Discount Capping PKR 2,500)/- per card per transaction per day",
-"cities": [
-"Karachi",
-"Islamabad",
-"Lahore",
-"Rawalpindi",
-"Faisalabad",
-"Multan"
-],
-"cap": "Max Discount Capping PKR 2,500",
-"days": "",
-"validTill": "2028-06-30",
-"url": "https://www.bankalhabib.com/discounts-platinum/nandos"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Tayto Café",
-"category": "Food",
-"discount": 25,
-"text": "25% Discount (Discount Capping PKR 2,500 per card per transaction per day)",
-"cities": [
-"Islamabad",
-"Lahore",
-"Karachi"
-],
-"cap": "Discount Capping PKR 2,500 per card per transaction per day",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.bankalhabib.com/discounts-platinum/tayto_cafe"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Collectibles",
-"category": "Fashion",
-"discount": 20,
-"text": "20% discount (Max Discount Capping PKR 120,000)",
-"cities": [
-"Karachi",
-"Lahore",
-"Islamabad",
-"Faisalabad",
-"Quetta"
-],
-"cap": "Max Discount Capping PKR 120,000",
-"days": "",
-"validTill": "2027-09-30",
-"url": "https://www.bankalhabib.com/discounts-platinum/collectibles"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Costa Coffee",
-"category": "Food",
-"discount": 20,
-"text": "20% discount (Max Discount Capping PKR 1,000/-)",
-"cities": [
-"Karachi",
-"Lahore",
-"Islamabad"
-],
-"cap": "Max Discount Capping PKR 1,000/-",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.bankalhabib.com/discounts-platinum/costa_coffee"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Eggspectation",
-"category": "Food",
-"discount": 20,
-"text": "20% discount (Max Discount Capping PKR 2,000/-)",
-"cities": [
-"Lahore",
-"Islamabad",
-"Faisalabad",
-"Karachi"
-],
-"cap": "Max Discount Capping PKR 2,000/-",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.bankalhabib.com/discounts-platinum/eggspectation"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Islamabad Club",
-"category": "Other",
-"discount": 20,
-"text": "20% discount on all restaurants and cafes (Max Discount Capping PKR 3,000/-)",
-"cities": [
-"Islamabad",
-"Karachi",
-"Multan"
-],
-"cap": "Max Discount Capping PKR 3,000/-",
-"days": "",
-"validTill": "2027-05-31",
-"url": "https://www.bankalhabib.com/discounts-platinum/islamabad_club"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Jhang Gymkhana Club",
-"category": "Other",
-"discount": 20,
-"text": "20% discount (Max Discount Capping PKR 2,000 per card per day)",
-"cities": [
-"Karachi"
-],
-"cap": "Max Discount Capping PKR 2,000 per card per day",
-"days": "",
-"validTill": "2027-12-31",
-"url": "https://www.bankalhabib.com/discounts-platinum/jhang_gymkhana_club"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Karachi Golf Club (KGC)",
-"category": "Other",
-"discount": 20,
-"text": "20% discount on monthly membership bills for Karachi Golf Club members, capped at PKR 5,000. One discounted transaction applicable per card in a calendar month.",
-"cities": [
-"Karachi",
-"Islamabad",
-"Multan"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-05-31",
-"url": "https://www.bankalhabib.com/discounts-platinum/karachi_golf_club_kgc_platinum"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Maison Sonraj",
-"category": "Fashion",
-"discount": 20,
-"text": "20% discount (Max Discount Capping PKR 120,000)",
-"cities": [
-"Karachi"
-],
-"cap": "Max Discount Capping PKR 120,000",
-"days": "",
-"validTill": "2027-09-30",
-"url": "https://www.bankalhabib.com/discounts-platinum/maison_sonraj"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Toni & Guy - South",
-"category": "Beauty",
-"discount": 20,
-"text": "20% discount (Max Discount Capping PKR 2,000)",
-"cities": [
-"Karachi"
-],
-"cap": "Max Discount Capping PKR 2,000",
-"days": "",
-"validTill": "2027-05-31",
-"url": "https://www.bankalhabib.com/discounts-platinum/toni_and_guy_south"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Memon Medical Institute",
-"category": "Health",
-"discount": 10,
-"text": "10% discount (Max Discount Capping PKR 1,000/-)",
-"cities": [
-"Karachi"
-],
-"cap": "Max Discount Capping PKR 1,000/-",
-"days": "",
-"validTill": "2027-12-31",
-"url": "https://www.bankalhabib.com/discounts-platinum/memon_medical_institute"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Kababjees Restaurant",
-"category": "Food",
-"discount": 0,
-"text": "Applicable on Bank AL Habib Visa Debit Platinum Card only",
-"cities": [
-"Karachi",
-"Hyderabad",
-"Lahore",
-"Multan",
-"Murree",
-"Islamabad"
-],
-"cap": "Discount Capping 1,500 Rs Per Card, Per Day",
-"days": "",
-"validTill": "2027-03-31",
-"url": "https://www.bankalhabib.com/discounts-platinum/kababjees_restaurant"
-},
-{
-"card": "bahl-platinum",
-"merchant": "Sialkot Airport Lounge",
-"category": "Travel",
-"discount": 0,
-"text": "Card Holder can avail Sialkot Aiport Lounge at International Departure",
-"cities": [
-"Sialkot",
-"Karachi"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-05-31",
-"url": "https://www.bankalhabib.com/discounts-platinum/sialkot_airport_lounge"
-},
 {
 "card": "w-albaraka-mastercard-gold-debit-card",
 "merchant": "Odontoz Dental Clinic",

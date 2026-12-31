@@ -156,8 +156,11 @@ def widget_parts(folder):
 
 
 def update_cards(parts=None):
-    from card_widgets import BANKS
+    from card_widgets import BANKS, card_name
     w_cards, w_deals, w_ok = widget_parts(parts)
+    for x in w_cards:  # 'Bank AL Habib AL Habib Gold ...' -> 'AL Habib Gold ...'
+        raw = x['name'][len(x['bank']) + 1:] if x['name'].startswith(x['bank'] + ' ') else x['name']
+        x['name'] = card_name(x['bank'], raw)
     from playwright.sync_api import sync_playwright
     known = pk_cities()
     deals, ok_cards = [], []

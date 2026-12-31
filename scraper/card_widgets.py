@@ -26,6 +26,12 @@ SKIP_LINE = re.compile(r'^(\d+(\.\d+)?|[a-z_]+|open now|closed|up to|card deals|
 slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 
+def card_name(bank, n):
+    """'Platinum Debit Card' -> 'Meezan Bank Platinum Debit Card'; keeps names that already say the bank."""
+    words = [w for w in re.findall(r'[a-z]+', bank.lower()) if w not in ('bank', 'of', 'al')]
+    return n if any(w in n.lower() for w in words) else f'{bank} {n}'
+
+
 def settle(pg, ms=2500):
     try: pg.wait_for_load_state('networkidle', timeout=8000)
     except Exception: pass
@@ -113,7 +119,7 @@ def read_bank(br, sub, bank, max_cards=99):
                 for n in names:
                     cid = f'w-{sub}-{slug(n)}'
                     if not any(c['id'] == cid for c in cards):
-                        cards.append({'id': cid, 'bank': bank, 'name': n if bank.split()[0].lower() in n.lower() else f'{bank} {n}', 'source': ''})
+                        cards.append({'id': cid, 'bank': bank, 'name': card_name(bank, n), 'source': ''})
                     try:
                         choose(pg, n); see_all(pg)
                     except Exception as e:
