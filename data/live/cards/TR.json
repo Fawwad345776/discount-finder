@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T13:03:16.206832Z",
+"updatedAt": "2026-12-31T15:55:58.521433Z",
 "cards": [
 {
 "id": "tr-bonus",
@@ -849,17 +849,31 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Starbucks®'Ta Garanti̇pay İle 200 Tl’Ye Varan Bonus Ve 150 Yildiz'A Varan Firsat!",
+"merchant": "Mastercard Logolu Kredi̇ Kartlarnda Özel Trendyol'Da 3.000 Tl'Ye Varan İndi̇ri̇m Firsati!",
 "category": "Other",
 "discount": 0,
-"text": "Starbucks®'ta garanti̇pay i̇le 200 tl’ye varan bonus ve 150 yildiz'a varan firsat!",
+"text": "Mastercard logolu kredi̇ kartlarnda özel trendyol'da 3.000 tl'ye varan i̇ndi̇ri̇m firsati!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-03",
-"url": "https://www.bonus.com.tr/kampanyalar/starbucks-restoran-bonus-kampanyasi"
+"validTill": "2026-12-31",
+"url": "https://www.bonus.com.tr/kampanyalar/mastercard-trendyol-indirim-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "Mi̇gros'Ta 1.000 Tl Bonus Firsati!",
+"category": "Other",
+"discount": 0,
+"text": "Mi̇gros'ta 1.000 tl bonus firsati!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-02-16",
+"url": "https://www.bonus.com.tr/kampanyalar/migros-market-bonus-kampanyasi"
 },
 {
 "card": "tr-bonus",
@@ -877,17 +891,17 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Mi̇gros'Ta 1.000 Tl Bonus Firsati!",
+"merchant": "Starbucks®'Ta Garanti̇pay İle 200 Tl’Ye Varan Bonus Ve 150 Yildiz'A Varan Firsat!",
 "category": "Other",
 "discount": 0,
-"text": "Mi̇gros'ta 1.000 tl bonus firsati!",
+"text": "Starbucks®'ta garanti̇pay i̇le 200 tl’ye varan bonus ve 150 yildiz'a varan firsat!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-16",
-"url": "https://www.bonus.com.tr/kampanyalar/migros-market-bonus-kampanyasi"
+"validTill": "2027-02-03",
+"url": "https://www.bonus.com.tr/kampanyalar/starbucks-restoran-bonus-kampanyasi"
 },
 {
 "card": "tr-bonus",
@@ -933,20 +947,6 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "N11'De 500 Tl'Ye Varan N11 Bonus!",
-"category": "Other",
-"discount": 0,
-"text": "N11'de 500 tl'ye varan n11 bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.bonus.com.tr/kampanyalar/n11-eticaret-bonus-kampanyasi"
-},
-{
-"card": "tr-bonus",
 "merchant": "Garanti Bbva Egitim Kampanyasi",
 "category": "Other",
 "discount": 0,
@@ -958,6 +958,20 @@
 "days": "",
 "validTill": "2026-12-31",
 "url": "https://www.bonus.com.tr/kampanyalar/garanti-bbva-egitim-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "N11'De 500 Tl'Ye Varan N11 Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "N11'de 500 tl'ye varan n11 bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.bonus.com.tr/kampanyalar/n11-eticaret-bonus-kampanyasi"
 },
 {
 "card": "tr-bonus",
@@ -1003,17 +1017,17 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Beymen Beauty Studio'Da 5.000 Tl Ve Üzeri̇ Alişveri̇şe 750 Tl Bonus!",
-"category": "Beauty",
+"merchant": "Boyner'De 7.500 Tl Ve Üzeri̇ Alişveri̇şe 1.000 Tl Boyner Bonus!",
+"category": "Other",
 "discount": 0,
-"text": "Beymen beauty studio'da 5.000 tl ve üzeri̇ alişveri̇şe 750 tl bonus!",
+"text": "Boyner'de 7.500 tl ve üzeri̇ alişveri̇şe 1.000 tl boyner bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-24",
-"url": "https://www.bonus.com.tr/kampanyalar/beymen-beauty-studio-kampanyasi"
+"validTill": "2027-01-15",
+"url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-bf-kampanyalari"
 },
 {
 "card": "tr-bonus",
@@ -1045,17 +1059,17 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Boyner'De 7.500 Tl Ve Üzeri̇ Alişveri̇şe 1.000 Tl Boyner Bonus!",
-"category": "Other",
+"merchant": "Beymen Beauty Studio'Da 5.000 Tl Ve Üzeri̇ Alişveri̇şe 750 Tl Bonus!",
+"category": "Beauty",
 "discount": 0,
-"text": "Boyner'de 7.500 tl ve üzeri̇ alişveri̇şe 1.000 tl boyner bonus!",
+"text": "Beymen beauty studio'da 5.000 tl ve üzeri̇ alişveri̇şe 750 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-01-15",
-"url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-bf-kampanyalari"
+"validTill": "2027-02-24",
+"url": "https://www.bonus.com.tr/kampanyalar/beymen-beauty-studio-kampanyasi"
 },
 {
 "card": "tr-bonus",
@@ -1068,7 +1082,7 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
+"validTill": "2027-01-31",
 "url": "https://www.bonus.com.tr/kampanyalar/lazzoni-mobilya-taksit-kampanyasi"
 },
 {
@@ -1101,31 +1115,17 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus'Tan Gençlere Özel Bonus Çarşi Pazarama'Da 250 Tl Bonus!",
+"merchant": "Converse'Te 5.000 Tl Ve Üzeri̇ Alişveri̇şe 500 Tl Converse Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus'tan gençlere özel bonus çarşi pazarama'da 250 tl bonus!",
+"text": "Converse'te 5.000 tl ve üzeri̇ alişveri̇şe 500 tl converse bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-06",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-pazarama-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Converse'Te 5.000 Tl Ve Üzeri̇ Alişveri̇şe 600 Tl Bonus!",
-"category": "Other",
-"discount": 0,
-"text": "Converse'te 5.000 tl ve üzeri̇ alişveri̇şe 600 tl bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-16",
-"url": "https://www.bonus.com.tr/kampanyalar/converse-gp-giyim-kampanyasi"
+"validTill": "2027-01-16",
+"url": "https://www.bonus.com.tr/kampanyalar/converse-bf-giyim-kampanyalari"
 },
 {
 "card": "tr-maximum",

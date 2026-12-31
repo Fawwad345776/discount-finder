@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T13:27:32.087153Z",
+"updatedAt": "2026-12-31T16:19:27.151683Z",
 "cards": [
 {
 "id": "in-hdfc-credit",
@@ -119,7 +119,7 @@
 "id": "in-bob",
 "bank": "Bank of Baroda",
 "name": "Bank of Baroda Cards",
-"source": "https://www.bobcard.co.in/offers"
+"source": "https://www.bankofbaroda.bank.in/offers"
 }
 ],
 "deals": [
@@ -980,7 +980,7 @@
 {
 "card": "in-hdfc-credit",
 "merchant": "Bagatt",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "1000 off on Fresh Merchandise",
 "cities": [
@@ -994,7 +994,7 @@
 {
 "card": "in-hdfc-debit",
 "merchant": "Bagatt",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "1000 off on Fresh Merchandise",
 "cities": [
@@ -1974,7 +1974,7 @@
 {
 "card": "in-hdfc-credit",
 "merchant": "Just watches",
-"category": "Other",
+"category": "Fashion",
 "discount": 20,
 "text": "Get Flat 20% off on non discounted products",
 "cities": [
@@ -1988,7 +1988,7 @@
 {
 "card": "in-hdfc-debit",
 "merchant": "Just watches",
-"category": "Other",
+"category": "Fashion",
 "discount": 20,
 "text": "Get Flat 20% off on non discounted products",
 "cities": [
@@ -2674,7 +2674,7 @@
 {
 "card": "in-hdfc-credit",
 "merchant": "Zouk",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "Get Flat Rs 400 off on Zouk Bags, Wallet & Luggage",
 "cities": [
@@ -2688,7 +2688,7 @@
 {
 "card": "in-hdfc-debit",
 "merchant": "Zouk",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "Get Flat Rs 400 off on Zouk Bags, Wallet & Luggage",
 "cities": [
@@ -2702,7 +2702,7 @@
 {
 "card": "in-hdfc-credit",
 "merchant": "Zouk",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "Get Flat Rs 500 off on Zouk Bags & Wallet Combos, Luggage & Backpacks",
 "cities": [
@@ -2716,7 +2716,7 @@
 {
 "card": "in-hdfc-debit",
 "merchant": "Zouk",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "Get Flat Rs 500 off on Zouk Bags & Wallet Combos, Luggage & Backpacks",
 "cities": [
@@ -2730,7 +2730,7 @@
 {
 "card": "in-hdfc-credit",
 "merchant": "Zouk",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "Get Flat Rs 400 off on Zouk Sling Bags",
 "cities": [
@@ -2744,7 +2744,7 @@
 {
 "card": "in-hdfc-debit",
 "merchant": "Zouk",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "Get Flat Rs 400 off on Zouk Sling Bags",
 "cities": [
@@ -7588,7 +7588,7 @@
 {
 "card": "in-hdfc-credit",
 "merchant": "Xiaomi",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "Get a flat Rs 300 off on the Xiaomi Watch 5 Lite",
 "cities": [
@@ -7602,7 +7602,7 @@
 {
 "card": "in-hdfc-debit",
 "merchant": "Xiaomi",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "Get a flat Rs 300 off on the Xiaomi Watch 5 Lite",
 "cities": [
@@ -11816,7 +11816,7 @@
 {
 "card": "in-hdfc-tata-neu-plus",
 "merchant": "Citizen Watches",
-"category": "Other",
+"category": "Fashion",
 "discount": 1,
 "text": "1% Cashback on e-voucher purchase",
 "cities": [
@@ -11830,7 +11830,7 @@
 {
 "card": "in-hdfc-debit",
 "merchant": "Citizen Watches",
-"category": "Other",
+"category": "Fashion",
 "discount": 5,
 "text": "5% Cashback on e-voucher purchase",
 "cities": [
@@ -11844,7 +11844,7 @@
 {
 "card": "in-hdfc-regalia",
 "merchant": "Citizen Watches",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "4X Reward points on e-voucher purchase",
 "cities": [
@@ -11858,7 +11858,7 @@
 {
 "card": "in-hdfc-credit",
 "merchant": "Citizen Watches",
-"category": "Other",
+"category": "Fashion",
 "discount": 5,
 "text": "5% Cash points on e-voucher purchase",
 "cities": [
@@ -11872,7 +11872,7 @@
 {
 "card": "in-hdfc-debit",
 "merchant": "Citizen Watches",
-"category": "Other",
+"category": "Fashion",
 "discount": 5,
 "text": "5% Cash points on e-voucher purchase",
 "cities": [
@@ -11886,7 +11886,7 @@
 {
 "card": "in-hdfc-tata-neu-infinity",
 "merchant": "Citizen Watches",
-"category": "Other",
+"category": "Fashion",
 "discount": 5,
 "text": "1.5% Cashback on e-voucher purchase",
 "cities": [
@@ -14266,7 +14266,7 @@
 {
 "card": "in-hdfc-regalia",
 "merchant": "Pret A Manger Luxe Gift Card",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "4X Reward points on e-voucher purchase",
 "cities": [
@@ -14280,7 +14280,7 @@
 {
 "card": "in-hdfc-debit",
 "merchant": "Pret A Manger Luxe Gift Card",
-"category": "Other",
+"category": "Fashion",
 "discount": 5,
 "text": "5% Cashback on e-voucher purchase",
 "cities": [
@@ -14294,7 +14294,7 @@
 {
 "card": "in-hdfc-tata-neu-infinity",
 "merchant": "Pret A Manger Luxe Gift Card",
-"category": "Other",
+"category": "Fashion",
 "discount": 5,
 "text": "1.5% Cashback on e-voucher purchase",
 "cities": [
@@ -14308,7 +14308,7 @@
 {
 "card": "in-hdfc-infinia",
 "merchant": "Pret A Manger Luxe Gift Card",
-"category": "Other",
+"category": "Fashion",
 "discount": 0,
 "text": "5X Reward points on e-voucher purchase",
 "cities": [
@@ -14322,7 +14322,7 @@
 {
 "card": "in-hdfc-tata-neu-plus",
 "merchant": "Pret A Manger Luxe Gift Card",
-"category": "Other",
+"category": "Fashion",
 "discount": 1,
 "text": "1% Cashback on e-voucher purchase",
 "cities": [
@@ -14336,7 +14336,7 @@
 {
 "card": "in-hdfc-credit",
 "merchant": "Pret A Manger Luxe Gift Card",
-"category": "Other",
+"category": "Fashion",
 "discount": 5,
 "text": "5% Cash points on e-voucher purchase",
 "cities": [
@@ -14460,174 +14460,6 @@
 "url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004023"
 },
 {
-"card": "in-hdfc-credit",
-"merchant": "Ritu Kumar Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004152"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Ritu Kumar Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004066"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Ritu Kumar Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004195"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Rowan Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004153"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Rowan Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004024"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Rowan Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004827"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Rowan Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004196"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Rowan Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004067"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Sandro Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004154"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Sandro Luxe Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "4X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004828"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Sandro Luxe Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004197"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Sandro Luxe Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004025"
-},
-{
 "card": "in-icici",
 "merchant": "Nearby Offers",
 "category": "Other",
@@ -14696,20 +14528,6 @@
 "days": "",
 "validTill": "2027-03-31",
 "url": "https://www.icici.bank.in/offers/cleartax"
-},
-{
-"card": "in-rbl",
-"merchant": "Ospree",
-"category": "Other",
-"discount": 15,
-"text": "Flat 15% off up to INR 7,500* on Duty Free Shopping",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.rbl.bank.in/offers-and-promotions/ospree"
 },
 {
 "card": "in-rbl",
@@ -14880,62 +14698,6 @@
 "url": "https://www.rbl.bank.in/offers-and-promotions/lg"
 },
 {
-"card": "in-rbl",
-"merchant": "Samsung",
-"category": "Other",
-"discount": 5,
-"text": "Get Up to 22.5% Instant Discount* on select Samsung products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.rbl.bank.in/offers-and-promotions/samsung"
-},
-{
-"card": "in-rbl",
-"merchant": "Apply Spend To Earn Amazon Vouchers On Your Enterprise Debit Card",
-"category": "Other",
-"discount": 0,
-"text": "Apply for a new Visa Enterprise Debit Card & get INR 1,000 Amazon Shopping Voucher",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.rbl.bank.in/offers-and-promotions/apply-spend-to-earn-amazon-vouchers-on-your-enterprise-debit-card"
-},
-{
-"card": "in-rbl",
-"merchant": "Eazydiner",
-"category": "Other",
-"discount": 10,
-"text": "10% Instant Discount up to INR 500 on a minimum spend of INR 3,500",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.rbl.bank.in/offers-and-promotions/eazydiner"
-},
-{
-"card": "in-rbl",
-"merchant": "Croma",
-"category": "Other",
-"discount": 0,
-"text": "Get Up to INR 4,000 Instant Discount* on iPhone 17 Pro & 17 Pro Max models",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.rbl.bank.in/offers-and-promotions/croma"
-},
-{
 "card": "in-visa-classic",
 "merchant": "IHG Hotels & Resorts",
 "category": "Travel",
@@ -15007,34 +14769,6 @@
 },
 {
 "card": "in-visa-classic",
-"merchant": "Qatar Airways",
-"category": "Other",
-"discount": 10,
-"text": "Enjoy up to 10% off flights when you pay with your Visa card with the code APVISA26",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/qatar-airways/153707"
-},
-{
-"card": "in-visa-signature",
-"merchant": "Qatar Airways",
-"category": "Other",
-"discount": 10,
-"text": "Enjoy up to 10% off flights when you pay with your Visa card with the code APVISA26",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/qatar-airways/153707"
-},
-{
-"card": "in-visa-infinite",
 "merchant": "Qatar Airways",
 "category": "Other",
 "discount": 10,
@@ -15146,6 +14880,34 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/reliance-trends/179562"
 },
 {
+"card": "in-visa-classic",
+"merchant": "Paytm Bill Payment",
+"category": "Other",
+"discount": 10,
+"text": "Get 10% off upto INR100 on minimum order value of INR299  on Visa Classic & Platinum Debit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-31",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/paytm-bill-payment/180324"
+},
+{
+"card": "in-visa-platinum",
+"merchant": "Paytm Bill Payment",
+"category": "Other",
+"discount": 10,
+"text": "Get 10% off upto INR100 on minimum order value of INR299  on Visa Classic & Platinum Debit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-31",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/paytm-bill-payment/180324"
+},
+{
 "card": "in-visa-platinum",
 "merchant": "Metro Cash & Carry",
 "category": "Other",
@@ -15174,6 +14936,62 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/intune/178898"
 },
 {
+"card": "in-visa-infinite",
+"merchant": "Intune",
+"category": "Other",
+"discount": 5,
+"text": "Save 5% upto Rs.500 at Intune with Tap to Pay",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/intune/178898"
+},
+{
+"card": "in-visa-classic",
+"merchant": "Iocl",
+"category": "Other",
+"discount": 0,
+"text": "Instant discount on fuel",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/iocl/181718"
+},
+{
+"card": "in-visa-gold",
+"merchant": "Iocl",
+"category": "Other",
+"discount": 0,
+"text": "Instant discount on fuel",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/iocl/181718"
+},
+{
+"card": "in-visa-platinum",
+"merchant": "Iocl",
+"category": "Other",
+"discount": 0,
+"text": "Instant discount on fuel",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/iocl/181718"
+},
+{
 "card": "in-visa-signature",
 "merchant": "Iocl",
 "category": "Other",
@@ -15205,8 +15023,8 @@
 "card": "in-visa-gold",
 "merchant": "Luxury Escapes",
 "category": "Other",
-"discount": 20,
-"text": "Save 20% on Osaka e-Pass when you purchase with your Visa card for a limited time.",
+"discount": 40,
+"text": "Get 40% off up to Rs.110 on orders above Rs.199",
 "cities": [
 "All"
 ],
@@ -15219,8 +15037,8 @@
 "card": "in-visa-infinite",
 "merchant": "Luxury Escapes",
 "category": "Other",
-"discount": 20,
-"text": "Save 20% on Osaka e-Pass when you purchase with your Visa card for a limited time.",
+"discount": 40,
+"text": "Get 40% off up to Rs.110 on orders above Rs.199",
 "cities": [
 "All"
 ],
@@ -15303,8 +15121,8 @@
 "card": "in-visa-infinite",
 "merchant": "Luxury Escapes",
 "category": "Other",
-"discount": 10,
-"text": "Additional 10% off on minimum spends of ₹3,500.",
+"discount": 0,
+"text": "100% off Atlys Service Charge (up to ₹2,000) on your first visa",
 "cities": [
 "All"
 ],
@@ -15312,6 +15130,48 @@
 "days": "",
 "validTill": "2027-12-14",
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/luxury-escapes/181952"
+},
+{
+"card": "in-visa-classic",
+"merchant": "Lionsgate",
+"category": "Other",
+"discount": 20,
+"text": "Get 20% off on Lionsgate Play Annual Subscription",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-08-11",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
+},
+{
+"card": "in-visa-gold",
+"merchant": "Lionsgate",
+"category": "Other",
+"discount": 20,
+"text": "Get 20% off on Lionsgate Play Annual Subscription",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-08-11",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
+},
+{
+"card": "in-visa-platinum",
+"merchant": "Lionsgate",
+"category": "Other",
+"discount": 20,
+"text": "Get 20% off on Lionsgate Play Annual Subscription",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-08-11",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
 },
 {
 "card": "in-visa-signature",
@@ -15328,74 +15188,88 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
 },
 {
-"card": "in-visa-classic",
-"merchant": "November 23",
+"card": "in-visa-infinite",
+"merchant": "Lionsgate",
 "category": "Other",
-"discount": 15,
-"text": "15% discount on all products.",
+"discount": 20,
+"text": "Get 20% off on Lionsgate Play Annual Subscription",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
+"validTill": "2027-08-11",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
+},
+{
+"card": "in-visa-classic",
+"merchant": "Salty",
+"category": "Other",
+"discount": 30,
+"text": "Extra 30% off on all products",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-09-27",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
 },
 {
 "card": "in-visa-gold",
-"merchant": "November 23",
+"merchant": "Salty",
 "category": "Other",
-"discount": 15,
-"text": "15% discount on all products.",
+"discount": 30,
+"text": "Extra 30% off on all products",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
+"validTill": "2027-09-27",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
 },
 {
 "card": "in-visa-platinum",
-"merchant": "November 23",
+"merchant": "Salty",
 "category": "Other",
-"discount": 15,
-"text": "15% discount on all products.",
+"discount": 30,
+"text": "Extra 30% off on all products",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
+"validTill": "2027-09-27",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
 },
 {
 "card": "in-visa-signature",
-"merchant": "November 23",
+"merchant": "Salty",
 "category": "Other",
-"discount": 15,
-"text": "15% discount on all products.",
+"discount": 30,
+"text": "Extra 30% off on all products",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
+"validTill": "2027-09-27",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
 },
 {
 "card": "in-visa-infinite",
-"merchant": "November 23",
+"merchant": "Salty",
 "category": "Other",
-"discount": 15,
-"text": "15% discount on all products.",
+"discount": 30,
+"text": "Extra 30% off on all products",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2029-07-16",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/visa-destinations-caribbean/181654"
+"validTill": "2027-09-27",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
 },
 {
 "card": "in-visa-gold",
