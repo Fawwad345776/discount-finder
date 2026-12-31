@@ -20,9 +20,10 @@ SOURCES = {
            dict(id='world', bank='Yapı Kredi', card='World Card', url='https://www.worldcard.com.tr/kampanyalar', link=r'worldcard\.com\.tr/kampanyalar/[a-z0-9-]+$')],
     'IN': [dict(id='hdfc', bank='HDFC Bank', card='HDFC Bank Cards', url='https://www.hdfc.bank.in/ps/offers/all', kind='hdfc'),
            dict(id='icici', bank='ICICI Bank', card='ICICI Bank Cards', url='https://www.icici.bank.in/offers', link=r'icici\.bank\.in/offers/(?!categories)[a-z0-9-]+/?[a-z0-9-]*$'),
-           dict(id='sbi', bank='SBI Card', card='SBI Credit Card', url='https://www.sbicard.com/en/personal/offers.page', link=r'sbicard\.com/en/personal/offers/[^#]+'),
-           dict(id='axis', bank='Axis Bank', card='Axis Bank Cards', url='https://www.axis.bank.in/offers', link=r'axis\.bank\.in/(grab-deals|offers)/[a-z0-9-]+/?[a-z0-9-]*$', wait=4000),
-           dict(id='kotak', bank='Kotak Bank', card='Kotak Bank Cards', url='https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/credit-card-offers.html', link=r'kotak\.bank\.in/en/offers/[^#]+\.html')],
+           dict(id='axis', bank='Axis Bank', card='Axis Bank Cards', url='https://grabdeals.axis.bank.in/allbrands', link=r'grabdeals\.axis\.bank\.in/brand/[a-z0-9-]+$', wait=2000),
+           dict(id='rbl', bank='RBL Bank', card='RBL Bank Cards', url='https://www.rbl.bank.in/offers', link=r'rbl\.bank\.in/offers-and-promotions/[a-z0-9-]+$', wait=1500),
+           dict(id='indusind', bank='IndusInd Bank', card='IndusInd Bank Cards', url='https://www.indusmoments.com/offers/search', link=r'indusmoments\.com/offers/(?!search)[^?#]+$', wait=1500),
+           dict(id='au', bank='AU Small Finance Bank', card='AU Bank Cards', url='https://offers.au.bank.in/', kind='textcards', marker='Claim Offer'),
     'SA': [dict(id='alrajhi', bank='Al Rajhi Bank', card='Al Rajhi Bank Cards', url='https://www.alrajhibank.com.sa/en/Personal/Discounts', link=r'alrajhibank\.com\.sa/en/Personal/Offers/(CardsOffers/Start-Right|mokafaaOffers)/[^#]+')],
     'KW': [dict(id='cbk', bank='CBK', card='CBK Cards', url='https://www.cbk.com/Promotions/Credit-Cards-Offers', link=r'cbk\.com/Promotions/[^#]+'),
            dict(id='kfh', bank='KFH', card='KFH Cards', url='https://www.kfh.com/en/home/Personal/Cards/Offers-Promotions.html', link=r'kfh\.com/en/home/Personal/Cards/(Offers-Promotions|Promotions)/[^#]+\.html')],
@@ -183,10 +184,50 @@ def read_hdfc(ctx, cc, src):
 HDFC_NAMES = {'credit': 'HDFC Bank Credit Card', 'debit': 'HDFC Bank Debit Card'}
 
 
+def read_textcards(ctx, cc, src):
+    """Listing pages where each offer shows as: Brand / Offer / <marker button>."""
+    from cards import category
+    pg = ctx.new_page(); deals = []
+    try:
+        pg.goto(src['url'], wait_until='domcontentloaded', timeout=60000)
+        try: pg.wait_for_load_state('networkidle', timeout=15000)
+        except Exception: pass
+        last = 0
+        for _ in range(40):  # endless scroll / load more
+            pg.mouse.wheel(0, 8000); pg.wait_for_timeout(1200)
+            for lab in ('Load More', 'View More', 'Show More'):
+                b = pg.get_by_text(lab, exact=True)
+                if b.count():
+                    try: b.first.click(timeout=2500); pg.wait_for_timeout(1500)
+                    except Exception: pass
+            n = pg.inner_text('body').count(src['marker'])
+            if n == last: break
+            last = n
+        lines = [l.strip() for l in pg.inner_text('body').split('\n') if l.strip()]
+        seen = set()
+        for i, l in enumerate(lines):
+            if l != src['marker'] or i < 2: continue
+            name, off = lines[i - 2], lines[i - 1]
+            if (name, off) in seen or len(name) > 60: continue
+            seen.add((name, off))
+            pcts = [int(x) for x in re.findall(r'(\d{1,2}(?:\.\d)?)\s?%', off) for x in [float(x)]]
+            deals.append({'card': f'{cc.lower()}-{src["id"]}', 'merchant': name, 'category': category(name, off),
+                          'discount': max(pcts) if pcts else 0, 'text': off[:200], 'cities': ['All'], 'cap': '', 'days': '',
+                          'validTill': '', 'url': src['url']})
+    except Exception as e:
+        log(f'   {src["card"]} FAILED', str(e)[:150])
+    finally:
+        pg.close()
+    log(f'== {src["card"]} ({cc}): {len(deals)} offers')
+    return deals
+
+
 def read_source(ctx, cc, src):
     from cards import category
     if src.get('kind') == 'hdfc':
         return read_hdfc(ctx, cc, src)
+    if src.get('kind') == 'textcards':
+        return read_textcards(ctx, cc, src)
     pg = ctx.new_page()
     deals = []
     try:
