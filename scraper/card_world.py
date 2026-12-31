@@ -21,6 +21,8 @@ SOURCES = {
     'IN': [dict(id='hdfc', bank='HDFC Bank', card='HDFC Bank Cards', url='https://www.hdfc.bank.in/ps/offers/all', kind='hdfc'),
            dict(id='icici', bank='ICICI Bank', card='ICICI Bank Cards', url='https://www.icici.bank.in/offers', link=r'icici\.bank\.in/offers/(?!categories)[a-z0-9-]+/?[a-z0-9-]*$'),
            dict(id='rbl', bank='RBL Bank', card='RBL Bank Cards', url='https://www.rbl.bank.in/offers', link=r'rbl\.bank\.in/offers-and-promotions/[a-z0-9-]+$', wait=1500, name='slug'),
+           dict(id='visa', bank='Visa (any bank)', card='Visa Cards', url='https://www.visa.co.in/en_IN/visa-offers-and-perks/',
+                link=r'visa\.co\.in/en_IN/visa-offers-and-perks/[a-z0-9-]+/\d+$', kind='visa', more='^more$|Load more|Show more'),
            dict(id='au', bank='AU Small Finance Bank', card='AU Bank Cards', url='https://offers.au.bank.in/', kind='textcards', marker='Claim Offer')],
     'SA': [dict(id='alrajhi', bank='Al Rajhi Bank', card='Al Rajhi Bank Cards', url='https://www.alrajhibank.com.sa/en/Personal/Discounts', link=r'alrajhibank\.com\.sa/en/Personal/Offers/(CardsOffers/Start-Right|mokafaaOffers)/[^#]+')],
     'KW': [dict(id='cbk', bank='CBK', card='CBK Cards', url='https://www.cbk.com/Promotions/Credit-Cards-Offers', link=r'cbk\.com/Promotions/[^#]+'),
@@ -223,8 +225,45 @@ def read_textcards(ctx, cc, src):
     return deals
 
 
+VISA_TIERS = ['Classic', 'Gold', 'Platinum', 'Signature', 'Infinite']
+
+
+def read_visa(ctx, cc, src):
+    """Visa's offers page: offers for every bank's Visa card, split by card level."""
+    from cards import category
+    pg = ctx.new_page(); deals = []; today = date.today().isoformat()
+    try:
+        links = listing_links(pg, dict(src, more=src['more']))
+        log(f'   Visa: {len(links)} offer pages')
+        for u in links[:200]:
+            pg.wait_for_timeout(500)
+            try:
+                title, text, pct, valid = read_offer(pg, u, src)
+                body = pg.inner_text('body')
+            except Exception as e:
+                log('     skip', u, str(e)[:60]); continue
+            # only offers you can use in this country
+            m = re.search(r'Redeem(?:able)? in[:\s]+([^\n]+)', body, re.I)
+            where = (m.group(1) if m else body[:3000])
+            if 'india' not in where.lower() and 'all countries' not in where.lower(): continue
+            if not title or not text or (valid and valid < today): continue
+            tiers = [t for t in VISA_TIERS if re.search(r'\bVisa ' + t + r'\b|\b' + t + r'\b', body)] or VISA_TIERS
+            for t in tiers:
+                deals.append({'card': f'{cc.lower()}-visa-{t.lower()}', 'merchant': title, 'category': category(title, text),
+                              'discount': pct if pct <= 90 else 0, 'text': text, 'cities': ['All'], 'cap': '', 'days': '',
+                              'validTill': valid, 'url': u})
+    except Exception as e:
+        log('   Visa FAILED', str(e)[:150])
+    finally:
+        pg.close()
+    log(f'== Visa ({cc}): {len(deals)} card offers')
+    return deals
+
+
 def read_source(ctx, cc, src):
     from cards import category
+    if src.get('kind') == 'visa':
+        return read_visa(ctx, cc, src)
     if src.get('kind') == 'hdfc':
         return read_hdfc(ctx, cc, src)
     if src.get('kind') == 'textcards':
@@ -278,7 +317,10 @@ def update(countries=None, out_dir=None):
                     got = [d for d in old.get('deals', []) if d.get('card') == cid or d.get('card', '').startswith(cid + '-')]
                 for c in dict.fromkeys(d['card'] for d in got):
                     k = c[len(cid) + 1:]
-                    name = src['card'] if c == cid else HDFC_NAMES.get(k, 'HDFC ' + k.replace('-', ' ').title() + ' Credit Card')
+                    if src.get('kind') == 'visa':
+                        name = f'Visa {k.title()} Card (any bank)'
+                    else:
+                        name = src['card'] if c == cid else HDFC_NAMES.get(k, 'HDFC ' + k.replace('-', ' ').title() + ' Credit Card')
                     card = {'id': c, 'bank': src['bank'], 'name': name, 'source': src['url']}
                     if src.get('kind') == 'hdfc' and k not in ('credit', 'debit') and k not in HDFC_COBRANDED:
                         card['also'] = [f'{cid}-credit']  # a premium card also gets every "all credit cards" offer
