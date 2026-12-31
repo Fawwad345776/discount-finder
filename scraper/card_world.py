@@ -162,7 +162,8 @@ def read_hdfc(ctx, cc, src):
         seen = set()
         for r in rows:
             off = re.sub(r'\s+', ' ', r['offer']).strip()
-            if not off or (r['merchant'], off) in seen: continue
+            if not off or not r['merchant'].strip() or re.search(r'^unlock exciting|^explore loan', off + ' ' + r['merchant'], re.I) \
+                    or (r['merchant'], off) in seen: continue
             seen.add((r['merchant'], off))
             ds = dates_in(r['valid']); valid = ds[0].isoformat() if ds else ''
             if valid and valid < today: continue
