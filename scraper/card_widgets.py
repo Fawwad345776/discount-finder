@@ -111,7 +111,7 @@ def read_bank(br, sub, bank, max_cards=99):
                 for n in names:
                     cid = f'w-{sub}-{slug(n)}'
                     if not any(c['id'] == cid for c in cards):
-                        cards.append({'id': cid, 'bank': bank, 'name': n if bank.split()[0].lower() in n.lower() else f'{bank} {n}', 'source': base})
+                        cards.append({'id': cid, 'bank': bank, 'name': n if bank.split()[0].lower() in n.lower() else f'{bank} {n}', 'source': ''})
                     try:
                         choose(pg, n); see_all(pg)
                     except Exception as e:
@@ -123,7 +123,7 @@ def read_bank(br, sub, bank, max_cards=99):
                         d = deals.setdefault((cid, key), {
                             'card': cid, 'merchant': name, 'category': category(name), 'discount': pct,
                             'text': f"{'Up to ' if upto else ''}{pct}% off with this card", 'cities': [],
-                            'cap': '', 'days': '', 'validTill': '', 'url': it['href'].split('?')[0]})
+                            'cap': '', 'days': '', 'validTill': '', 'url': ''})
                         if city not in d['cities']: d['cities'].append(city)
                     log(f'     {n}: {len(got)} places')
             except Exception as e:

@@ -243,7 +243,7 @@ function renderCards(){
         <ul>${d.cap?`<li>💰 ${esc(d.cap)}</li>`:''}${d.days?`<li>📅 ${esc(d.days)}</li>`:''}${d.validTill?`<li>⏳ Valid till ${esc(new Date(d.validTill).toLocaleDateString())}</li>`:''}
           <li>📍 ${d.cities.includes('All')?'All of Pakistan':esc(d.cities.join(', '))}</li></ul>
         <span class="src">💳 ${esc(card.name||'')} · ${esc(d.category)}</span></div>
-      <div class="acts"><a class="go" href="${esc(d.url)}" target="_blank" rel="noopener">${d.card.startsWith('w-')?'See deal details ↗':'See on bank website ↗'}</a></div>
+      ${d.card.startsWith('w-')?'<div class="acts"><span class="src">Bank terms apply · show your card at payment</span></div>':`<div class="acts"><a class="go" href="${esc(d.url)}" target="_blank" rel="noopener">See on bank website ↗</a></div>`}
     </article>`).join(''):`<div class="empty"><b>💳</b>No discounts for this card${city?' in '+esc($('city').value):''} right now.</div>`;
 }
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{showView(b.dataset.v); if(b.dataset.v==='cards') renderCards();});
