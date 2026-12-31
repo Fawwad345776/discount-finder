@@ -217,7 +217,8 @@ async function loadCardData(){
   if($('tabs').hidden) showView('deals');
   if(cardData){
     const saved=S.get('df-card');
-    const cnt={}; cardData.deals.forEach(d=>cnt[d.card]=(cnt[d.card]||0)+1);
+    const own={}; cardData.deals.forEach(d=>own[d.card]=(own[d.card]||0)+1);
+    const cnt={}; cardData.cards.forEach(c=>cnt[c.id]=(own[c.id]||0)+(c.also||[]).reduce((s,x)=>s+(own[x]||0),0));
     const banks=[...new Set(cardData.cards.map(c=>c.bank))].sort();
     $('cardSel').innerHTML=banks.map(b=>`<optgroup label="${esc(b)}">`+cardData.cards.filter(c=>c.bank===b&&cnt[c.id])
       .sort((x,y)=>x.name.localeCompare(y.name)).map(c=>`<option value="${esc(c.id)}">${esc(c.name)} (${cnt[c.id]})</option>`).join('')+'</optgroup>').join('');
@@ -234,7 +235,8 @@ function renderCards(){
   if(!cardData) return;
   const id=$('cardSel').value, card=cardData.cards.find(c=>c.id===id)||{};
   const city=$('city').value.trim().toLowerCase(), q=$('q').value.trim().toLowerCase();
-  const list=cardData.deals.filter(d=>d.card===id)
+  const ids=[id,...(card.also||[])];
+  const list=cardData.deals.filter(d=>ids.includes(d.card))
     .filter(d=>!city||d.cities.includes('All')||d.cities.some(c=>c.toLowerCase()===city))
     .filter(d=>cat==='All'||d.category===cat)
     .filter(d=>!q||d.merchant.toLowerCase().includes(q));

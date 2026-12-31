@@ -18,7 +18,8 @@ SOURCES = {
     'TR': [dict(id='bonus', bank='Garanti BBVA', card='Bonus Card', url='https://www.bonus.com.tr/kampanyalar', link=r'bonus\.com\.tr/kampanyalar/[a-z0-9-]+$'),
            dict(id='maximum', bank='İşbank', card='Maximum Card', url='https://www.maximum.com.tr/kampanyalar', link=r'maximum\.com\.tr/kampanyalar/(?![a-z-]*-kampanyalari$)[a-z0-9-]+$', wait=5000),
            dict(id='world', bank='Yapı Kredi', card='World Card', url='https://www.worldcard.com.tr/kampanyalar', link=r'worldcard\.com\.tr/kampanyalar/[a-z0-9-]+$')],
-    'IN': [dict(id='icici', bank='ICICI Bank', card='ICICI Bank Cards', url='https://www.icici.bank.in/offers', link=r'icici\.bank\.in/offers/(?!categories)[a-z0-9-]+/?[a-z0-9-]*$'),
+    'IN': [dict(id='hdfc', bank='HDFC Bank', card='HDFC Bank Cards', url='https://www.hdfc.bank.in/ps/offers/all', kind='hdfc'),
+           dict(id='icici', bank='ICICI Bank', card='ICICI Bank Cards', url='https://www.icici.bank.in/offers', link=r'icici\.bank\.in/offers/(?!categories)[a-z0-9-]+/?[a-z0-9-]*$'),
            dict(id='sbi', bank='SBI Card', card='SBI Credit Card', url='https://www.sbicard.com/en/personal/offers.page', link=r'sbicard\.com/en/personal/offers/[^#]+'),
            dict(id='axis', bank='Axis Bank', card='Axis Bank Cards', url='https://www.axis.bank.in/offers', link=r'axis\.bank\.in/(grab-deals|offers)/[a-z0-9-]+/?[a-z0-9-]*$', wait=4000),
            dict(id='kotak', bank='Kotak Bank', card='Kotak Bank Cards', url='https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/credit-card-offers.html', link=r'kotak\.bank\.in/en/offers/[^#]+\.html')],
@@ -114,8 +115,77 @@ def listing_links(pg, src):
     return [h for h in dict.fromkeys(links) if rx.search(h) and h.rstrip('/') != src['url'].rstrip('/')]
 
 
+HDFC_JS = '''() => [...document.querySelectorAll('h3')].map(h => {
+  let c = h; while (c.parentElement && !/Valid till/.test(c.innerText)) c = c.parentElement;
+  if (!/Valid till/.test(c.innerText)) return null;
+  const a = c.querySelector('a[href*="/ps/offers/"]'), m = c.querySelector('a[href*="/ps/offers/"][href*="-1"], a[href*="/ps/offers/"][href*="-9"]');
+  return {merchant: h.innerText.trim(), offer: (c.querySelector('h2')||{}).innerText || '',
+          cards: (c.querySelector('h2 ~ p, p.line-clamp-2')||{}).innerText || '',
+          valid: ((c.innerText.match(/Valid till:\\s*([^\\n]+)/)||[])[1]||''), url: (m||a||{}).href || ''};
+}).filter(Boolean)'''
+
+HDFC_VARIANTS = ['INFINIA', 'DINERS BLACK', 'REGALIA GOLD', 'REGALIA', 'MILLENNIA', 'TATA NEU INFINITY', 'TATA NEU PLUS', 'SWIGGY', 'MARRIOTT', 'IRCTC', 'PIXEL']
+
+
+def hdfc_cards(elig):
+    """'ALL CREDIT/DEBIT CARDS (EXCEPT CO-BRANDED) REGALIA INFINIA' -> card ids"""
+    e = elig.upper(); ids = set()
+    if re.search(r'ALL CREDIT/DEBIT|ALL CREDIT CARDS|OTHER CREDIT CARDS', e): ids.add('credit')
+    if re.search(r'ALL CREDIT/DEBIT|ALL DEBIT CARDS|DEBIT', e): ids.add('debit')
+    for v in HDFC_VARIANTS:
+        if v in e: ids.add(v.lower().replace(' ', '-')); e = e.replace(v, '')
+    return ids or {'credit'}
+
+
+HDFC_COBRANDED = {'tata-neu-infinity', 'tata-neu-plus', 'swiggy', 'marriott', 'irctc'}
+
+
+def read_hdfc(ctx, cc, src):
+    from cards import category
+    pg = ctx.new_page(); deals = []; today = date.today().isoformat()
+    try:
+        pg.goto(src['url'], wait_until='domcontentloaded', timeout=60000)
+        try: pg.wait_for_load_state('networkidle', timeout=15000)
+        except Exception: pass
+        n, same = 0, 0
+        for _ in range(250):  # press "View More" until every offer is on the page
+            items = pg.evaluate('() => document.querySelectorAll("h3").length')
+            same = same + 1 if items == n else 0
+            if same >= 3 or items > 2500: break
+            n = items
+            b = pg.get_by_role('button', name='View More').first
+            try: b.scroll_into_view_if_needed(timeout=3000); b.click(timeout=4000)
+            except Exception: same += 1
+            pg.wait_for_timeout(1500)
+        rows = pg.evaluate(HDFC_JS)
+        log(f'   HDFC: {len(rows)} offers on the page')
+        seen = set()
+        for r in rows:
+            off = re.sub(r'\s+', ' ', r['offer']).strip()
+            if not off or (r['merchant'], off) in seen: continue
+            seen.add((r['merchant'], off))
+            ds = dates_in(r['valid']); valid = ds[0].isoformat() if ds else ''
+            if valid and valid < today: continue
+            pcts = [int(x) for x in re.findall(r'(\d{1,2})\s?%', off)]
+            for k in sorted(hdfc_cards(r['cards'])):
+                deals.append({'card': f'in-hdfc-{k}', 'merchant': r['merchant'][:80], 'category': category(r['merchant'], off),
+                              'discount': max(pcts) if pcts else 0, 'text': off[:200], 'cities': ['All'], 'cap': '',
+                              'days': '', 'validTill': valid, 'url': r['url']})
+    except Exception as e:
+        log('   HDFC FAILED', str(e)[:150])
+    finally:
+        pg.close()
+    log(f'== HDFC: {len(deals)} card offers')
+    return deals
+
+
+HDFC_NAMES = {'credit': 'HDFC Bank Credit Card', 'debit': 'HDFC Bank Debit Card'}
+
+
 def read_source(ctx, cc, src):
     from cards import category
+    if src.get('kind') == 'hdfc':
+        return read_hdfc(ctx, cc, src)
     pg = ctx.new_page()
     deals = []
     try:
@@ -162,10 +232,15 @@ def update(countries=None, out_dir=None):
                 cid = f'{cc.lower()}-{src["id"]}'
                 got = read_source(ctx, cc, src)
                 if not got:  # keep yesterday's offers of a page that failed today
-                    got = [d for d in old.get('deals', []) if d.get('card') == cid]
-                if got:
-                    cards.append({'id': cid, 'bank': src['bank'], 'name': src['card'], 'source': src['url']})
-                    deals += got
+                    got = [d for d in old.get('deals', []) if d.get('card') == cid or d.get('card', '').startswith(cid + '-')]
+                for c in dict.fromkeys(d['card'] for d in got):
+                    k = c[len(cid) + 1:]
+                    name = src['card'] if c == cid else HDFC_NAMES.get(k, 'HDFC ' + k.replace('-', ' ').title() + ' Credit Card')
+                    card = {'id': c, 'bank': src['bank'], 'name': name, 'source': src['url']}
+                    if src.get('kind') == 'hdfc' and k not in ('credit', 'debit') and k not in HDFC_COBRANDED:
+                        card['also'] = [f'{cid}-credit']  # a premium card also gets every "all credit cards" offer
+                    cards.append(card)
+                deals += got
             if deals:
                 f.write_text(json.dumps({'updatedAt': datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z'),
                                          'cards': cards, 'deals': deals}, ensure_ascii=False, indent=0))
