@@ -1,0 +1,15 @@
+name: Probe world card offers (one-off)
+on: { workflow_dispatch: {} }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: { cc: [IN, AE, KW, SA, TR, MY, BD, GB, US, CA, AU] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium > /dev/null
+      - run: python scraper/probe_banks_world.py ${{ matrix.cc }}
