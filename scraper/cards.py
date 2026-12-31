@@ -28,7 +28,7 @@ CAT_RULES = [
     ('Health', r'pharma|medical|hospital|clinic|lab\b|laborator|dental|health|optic'),
     ('Travel', r'hotel|resort|airport|lounge|travel|tour|inn\b|guest ?house'),
     ('Beauty', r'salon|spa|beauty|toni|makeup|cosmetic|barber|parlou?r'),
-    ('Fashion', r'jewel|fashion|collection|cloth|apparel|shoe|wear|boutique|accessor|suit|lawn|kurta|kurti|shalwar|unstitched|stitched|pret|textile|tailor|abaya|saree|sari|denim|jeans|bag|watch'),
+    ('Fashion', r'jewel|fashion|collection|cloth|apparel|shoe|wear|boutique|accessor|\bsuits?\b|lawn|kurta|kurti|shalwar|unstitched|stitched|pret|textile|tailor|abaya|saree|sari|denim|jeans|bag|watch'),
     ('Other', r'.'),
 ]
 
