@@ -99,7 +99,7 @@
     <div class="cardpick"><label for="cardSel">Your bank card</label><select id="cardSel"></select></div>
     <div class="bar"><span id="cardCount"></span><span id="cardUpdated"></span></div>
     <div class="grid" id="cardGrid"></div>
-    <p class="note">Discounts are read every day from each bank's own website. Always check the terms on the bank's page before you pay.</p>
+    <p class="note">Card discounts are updated every day. Bank terms apply — check with the bank or the shop before you pay.</p>
   </div>
 </main>
 <footer>© <span id="yr"></span> Discount Finder · by MF Soft</footer>
@@ -207,12 +207,12 @@ function detail(d){ // when the brand's page gives no sentence about the offer
   if(off&&off!=='sale') return `${d.brand} has ${off} on selected items right now. Tap View offer to see what is on sale.`;
   return `${d.brand} has a sale on right now. Tap View offer to see the items.`;
 }
-// ---------- Card Deals (Pakistan bank cards) ----------
+// ---------- Card Deals (bank card discounts, per country) ----------
 let cardData=null, view='deals';
 async function loadCardData(){
   const cc=$('country').value;
   cardData=null;
-  if(cc==='PK'){ try{ const r=await fetch(`data/live/cards/${cc}.json?h=${Math.floor(Date.now()/36e5)}`); if(r.ok) cardData=await r.json(); }catch(e){} }
+  try{ const r=await fetch(`data/live/cards/${cc}.json?h=${Math.floor(Date.now()/36e5)}`); if(r.ok) cardData=await r.json(); }catch(e){}
   $('tabs').hidden=!(cardData&&cardData.deals&&cardData.deals.length);
   if($('tabs').hidden) showView('deals');
   if(cardData){
@@ -244,7 +244,7 @@ function renderCards(){
       <div class="pic"><b>${esc(d.merchant[0]||'?')}</b>${d.discount?`<span class="pct">${d.discount}% OFF</span>`:''}</div>
       <div class="body"><span class="brand">${esc(card.bank||'')}</span><h3>${esc(d.merchant)}</h3><p>${esc(d.text)}</p>
         <ul>${d.cap?`<li>💰 ${esc(d.cap)}</li>`:''}${d.days?`<li>📅 ${esc(d.days)}</li>`:''}${d.validTill?`<li>⏳ Valid till ${esc(new Date(d.validTill).toLocaleDateString())}</li>`:''}
-          <li>📍 ${d.cities.includes('All')?'All of Pakistan':esc(d.cities.join(', '))}</li></ul>
+          <li>📍 ${d.cities.includes('All')?'All cities':esc(d.cities.join(', '))}</li></ul>
         <span class="src">💳 ${esc(card.name||'')} · ${esc(d.category)}</span></div>
       ${d.card.startsWith('w-')?'<div class="acts"><span class="src">Bank terms apply · show your card at payment</span></div>':`<div class="acts"><a class="go" href="${esc(d.url)}" target="_blank" rel="noopener">See on bank website ↗</a></div>`}
     </article>`).join(''):`<div class="empty"><b>💳</b>No discounts for this card${city?' in '+esc($('city').value):''} right now.</div>`;

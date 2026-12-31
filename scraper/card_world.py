@@ -22,7 +22,7 @@ SOURCES = {
            dict(id='world', bank='Yapı Kredi', card='World Card', url='https://www.worldcard.com.tr/kampanyalar', link=r'worldcard\.com\.tr/kampanyalar/[a-z0-9-]+$')],
     'IN': [dict(id='icici', bank='ICICI Bank', card='ICICI Bank Cards', url='https://www.icici.bank.in/offers', link=r'icici\.bank\.in/offers/(?!categories)[a-z0-9-]+/?[a-z0-9-]*$'),
            dict(id='sbi', bank='SBI Card', card='SBI Credit Card', url='https://www.sbicard.com/en/personal/offers.page', link=r'sbicard\.com/en/personal/offers/[^#]+'),
-           dict(id='axis', bank='Axis Bank', card='Axis Bank Cards', url='https://www.axis.bank.in/offers', link=r'axis\.bank\.in/(grab-deals|offers)/[a-z0-9-]+/?[a-z0-9-]*$'),
+           dict(id='axis', bank='Axis Bank', card='Axis Bank Cards', url='https://www.axis.bank.in/offers', link=r'axis\.bank\.in/(grab-deals|offers)/[a-z0-9-]+/?[a-z0-9-]*$', wait=4000),
            dict(id='kotak', bank='Kotak Bank', card='Kotak Bank Cards', url='https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/credit-card-offers.html', link=r'kotak\.bank\.in/en/offers/[^#]+\.html')],
     'SA': [dict(id='alrajhi', bank='Al Rajhi Bank', card='Al Rajhi Bank Cards', url='https://www.alrajhibank.com.sa/en/Personal/Discounts', link=r'alrajhibank\.com\.sa/en/Personal/(Discounts|Offers)/[^#]+')],
     'KW': [dict(id='cbk', bank='CBK', card='CBK Cards', url='https://www.cbk.com/Promotions/Credit-Cards-Offers', link=r'cbk\.com/Promotions/[^#]+'),
@@ -76,7 +76,25 @@ def read_offer(pg, url, src):
            next((l for l in lines if OFFER_RX.search(l)), '')
     pcts = [int(x) for x in re.findall(r'(?:(\d{1,2})\s?%|%\s?(\d{1,2}))', (title + ' ' + best)) for x in x if x]
     ds = [d for d in dates_in(body) if d.year >= 2025]
+    if re.search(r'access denied|forbidden|just a moment|attention required', title + body[:300], re.I):
+        raise RuntimeError('blocked')
+    title = merchant_name(title, best + ' ' + ' '.join(lines[:30]), url, src)
     return title[:120], best[:200], (max(pcts) if pcts else 0), (max(ds).isoformat() if ds else '')
+
+
+GENERIC = re.compile(r'^(promotions?|offers?|deals?( & offers)?|discounts?|undefined|home|campaigns?|kampanyalar|'
+                     r'deals & offers, discount coupons & vouchers|.*\bbank\b.*\|.*)$', re.I)
+
+
+def merchant_name(title, text, url, src):
+    t = re.sub(r'\s*\|\s*undefined', '', title or '').strip()
+    if t and not GENERIC.match(t) and src['bank'].split()[0].lower() not in t.lower()[:len(src['bank']) + 2]:
+        return t
+    m = re.search(r"\b(?:at|on|from|with)\s+([A-Z][\w'&.\- ]{1,40}?)(?:\s+(?:with|using|on|for|only|outlet|in)\b|[.,!|]|$)", text)
+    if m and src['bank'].split()[0].lower() not in m.group(1).lower():
+        return m.group(1).strip()
+    slug = urlparse(url).path.rstrip('/').split('/')[-1]
+    return re.sub(r'\.(html?|page)$', '', slug).replace('-', ' ').replace('_', ' ').title()
 
 
 def listing_links(pg, src):
@@ -105,10 +123,15 @@ def read_source(ctx, cc, src):
         links = listing_links(pg, src)
         log(f'   {src["card"]} ({cc}): {len(links)} offer pages')
         today = date.today().isoformat()
+        blocked = 0
         for u in links[:MAX_PER_SOURCE]:
+            if blocked >= 3:
+                log('     site is blocking, stop'); break
+            pg.wait_for_timeout(src.get('wait', 600))
             try:
                 title, text, pct, valid = read_offer(pg, u, src)
             except Exception as e:
+                blocked += 'blocked' in str(e)
                 log('     skip', u, str(e)[:80]); continue
             if not title or not text or (valid and valid < today):
                 continue
