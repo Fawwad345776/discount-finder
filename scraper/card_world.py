@@ -20,9 +20,7 @@ SOURCES = {
            dict(id='world', bank='Yapı Kredi', card='World Card', url='https://www.worldcard.com.tr/kampanyalar', link=r'worldcard\.com\.tr/kampanyalar/[a-z0-9-]+$')],
     'IN': [dict(id='hdfc', bank='HDFC Bank', card='HDFC Bank Cards', url='https://www.hdfc.bank.in/ps/offers/all', kind='hdfc'),
            dict(id='icici', bank='ICICI Bank', card='ICICI Bank Cards', url='https://www.icici.bank.in/offers', link=r'icici\.bank\.in/offers/(?!categories)[a-z0-9-]+/?[a-z0-9-]*$'),
-           dict(id='axis', bank='Axis Bank', card='Axis Bank Cards', url='https://grabdeals.axis.bank.in/allbrands', link=r'grabdeals\.axis\.bank\.in/brand/[a-z0-9-]+$', wait=2000),
-           dict(id='rbl', bank='RBL Bank', card='RBL Bank Cards', url='https://www.rbl.bank.in/offers', link=r'rbl\.bank\.in/offers-and-promotions/[a-z0-9-]+$', wait=1500),
-           dict(id='indusind', bank='IndusInd Bank', card='IndusInd Bank Cards', url='https://www.indusmoments.com/offers/search', link=r'indusmoments\.com/offers/(?!search)[^?#]+$', wait=1500),
+           dict(id='rbl', bank='RBL Bank', card='RBL Bank Cards', url='https://www.rbl.bank.in/offers', link=r'rbl\.bank\.in/offers-and-promotions/[a-z0-9-]+$', wait=1500, name='slug'),
            dict(id='au', bank='AU Small Finance Bank', card='AU Bank Cards', url='https://offers.au.bank.in/', kind='textcards', marker='Claim Offer')],
     'SA': [dict(id='alrajhi', bank='Al Rajhi Bank', card='Al Rajhi Bank Cards', url='https://www.alrajhibank.com.sa/en/Personal/Discounts', link=r'alrajhibank\.com\.sa/en/Personal/Offers/(CardsOffers/Start-Right|mokafaaOffers)/[^#]+')],
     'KW': [dict(id='cbk', bank='CBK', card='CBK Cards', url='https://www.cbk.com/Promotions/Credit-Cards-Offers', link=r'cbk\.com/Promotions/[^#]+'),
@@ -78,6 +76,9 @@ def read_offer(pg, url, src):
     if re.search(r'access denied|forbidden|just a moment|attention required', title + body[:300], re.I):
         raise RuntimeError('blocked')
     title = merchant_name(title, best + ' ' + ' '.join(lines[:30]), url, src)
+    if src.get('name') == 'slug':  # page title is the offer; the address names the shop
+        best = best or title
+        title = urlparse(url).path.rstrip('/').split('/')[-1].replace('-', ' ').title()
     if title.isupper(): title = title.title()
     if best.isupper(): best = best.capitalize()
     return title[:120], best[:200], (max(pcts) if pcts else 0), (max(ds).isoformat() if ds else '')
