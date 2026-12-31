@@ -117,8 +117,18 @@ const LINK=new URLSearchParams(location.search); // shared link: ?c=PK&deal=<id>
 function guessCountry(){
   if(/^[A-Z]{2}$/.test(LINK.get('c')||'')) return LINK.get('c');
   const saved=S.get('df-country'); if(saved) return saved;
-  const reg=(navigator.languages||[navigator.language]).map(l=>(l.split('-')[1]||'').toUpperCase()).find(r=>r.length===2);
-  return reg||'AE';
+  // the phone's time zone says where the user is (language often says en-US even in Pakistan)
+  const tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||'');
+  const TZ={'Asia/Karachi':'PK','Asia/Kolkata':'IN','Asia/Calcutta':'IN','Europe/London':'GB','Europe/Istanbul':'TR','Asia/Istanbul':'TR',
+    'Asia/Kuwait':'KW','Asia/Riyadh':'SA','Asia/Dubai':'AE','Asia/Kuala_Lumpur':'MY','Asia/Kuching':'MY','Asia/Dhaka':'BD','Asia/Qatar':'QA',
+    'Asia/Bahrain':'BH','Asia/Muscat':'OM','Asia/Singapore':'SG','Asia/Jakarta':'ID','Asia/Manila':'PH','Asia/Bangkok':'TH','Asia/Tokyo':'JP',
+    'Africa/Cairo':'EG','Africa/Lagos':'NG','Africa/Nairobi':'KE','Africa/Johannesburg':'ZA','Europe/Paris':'FR','Europe/Berlin':'DE',
+    'Europe/Madrid':'ES','Europe/Rome':'IT','Asia/Colombo':'LK','Asia/Kathmandu':'NP','Asia/Amman':'JO','Asia/Beirut':'LB'};
+  if(TZ[tz]) return TZ[tz];
+  if(/^Australia\//.test(tz)) return 'AU';
+  if(/^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Regina|St_Johns|Montreal|Moncton|Whitehorse)/.test(tz)) return 'CA';
+  if(/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Indiana|Kentucky|Boise)|^Pacific\/Honolulu/.test(tz)) return 'US';
+  return 'PK';
 }
 async function loadCountries(){
   countries=await (await fetch('data/countries.json')).json();
@@ -126,13 +136,14 @@ async function loadCountries(){
   try{ const ix=await (await fetch(`data/live/index.json?h=${Math.floor(Date.now()/36e5)}`)).json();
        const live=countries.filter(c=>(ix.counts||{})[c.code]>0); if(live.length) countries=live; }catch(e){}
   $('country').innerHTML=countries.map(c=>`<option value="${c.code}">${flag(c.code)} ${c.name}</option>`).join('');
-  const g=guessCountry(); $('country').value=countries.some(c=>c.code===g)?g:(countries.some(c=>c.code==='AE')?'AE':countries[0].code);
+  const g=guessCountry(); $('country').value=countries.some(c=>c.code===g)?g:(countries.some(c=>c.code==='PK')?'PK':countries[0].code);
 }
 async function loadCities(){
   cities=[]; $('cityList').innerHTML='';
   try{ const r=await fetch(`data/cities/${$('country').value}.json`); if(r.ok) cities=await r.json(); }catch(e){}
   $('cityList').innerHTML=cities.slice(0,3000).map(c=>`<option value="${c[0]}">`).join('');
-  const saved=S.get('df-city-'+$('country').value); $('city').value=saved||'';
+  const cc=$('country').value, saved=S.get('df-city-'+cc);
+  $('city').value=saved!=null?saved:(cc==='PK'?'Karachi':'');  // first visit: Karachi for Pakistan
 }
 function demoDeals(cc){
   const now=Date.now(), H=3600e3, city=(cities[0]||['Capital'])[0], tz=(cities[0]||[,'UTC'])[1];
