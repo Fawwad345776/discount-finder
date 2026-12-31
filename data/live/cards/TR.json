@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T11:18:08.355346Z",
+"updatedAt": "2026-12-31T11:51:49.429834Z",
 "cards": [
 {
 "id": "tr-bonus",
@@ -849,20 +849,6 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Starbucks®'Ta Garanti̇pay İle 200 Tl’Ye Varan Bonus Ve 150 Yildiz'A Varan Firsat!",
-"category": "Other",
-"discount": 0,
-"text": "Starbucks®'ta garanti̇pay i̇le 200 tl’ye varan bonus ve 150 yildiz'a varan firsat!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-03",
-"url": "https://www.bonus.com.tr/kampanyalar/starbucks-restoran-bonus-kampanyasi"
-},
-{
-"card": "tr-bonus",
 "merchant": "Yil Sonuna Kadar Troy Logolu Bonus İle Market Alişveri̇şleri̇nde 400 Tl Bonus!",
 "category": "Other",
 "discount": 0,
@@ -874,6 +860,20 @@
 "days": "",
 "validTill": "2027-02-04",
 "url": "https://www.bonus.com.tr/kampanyalar/troy-market-bf-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "Starbucks®'Ta Garanti̇pay İle 200 Tl’Ye Varan Bonus Ve 150 Yildiz'A Varan Firsat!",
+"category": "Other",
+"discount": 0,
+"text": "Starbucks®'ta garanti̇pay i̇le 200 tl’ye varan bonus ve 150 yildiz'a varan firsat!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-02-03",
+"url": "https://www.bonus.com.tr/kampanyalar/starbucks-restoran-bonus-kampanyasi"
 },
 {
 "card": "tr-bonus",
@@ -905,20 +905,6 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Lee & Wrangler & Dockers'Ta 7.500 Tl Ve Üzeri̇ Alişveri̇şe 500 Tl Bonus!",
-"category": "Other",
-"discount": 0,
-"text": "Lee & wrangler & dockers'ta 7.500 tl ve üzeri̇ alişveri̇şe 500 tl bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-19",
-"url": "https://www.bonus.com.tr/kampanyalar/lee-wrangler-dockers-kampanyalari"
-},
-{
-"card": "tr-bonus",
 "merchant": "Lee & Wrangler & Dockers'Ta 3.500 Tl Ve Üzeri̇ne Tüm İndi̇ri̇mlere Ek +%15 İndi̇ri̇m!",
 "category": "Other",
 "discount": 15,
@@ -933,31 +919,17 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "N11'De 500 Tl'Ye Varan N11 Bonus!",
+"merchant": "Lee & Wrangler & Dockers'Ta 7.500 Tl Ve Üzeri̇ Alişveri̇şe 500 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "N11'de 500 tl'ye varan n11 bonus!",
+"text": "Lee & wrangler & dockers'ta 7.500 tl ve üzeri̇ alişveri̇şe 500 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-28",
-"url": "https://www.bonus.com.tr/kampanyalar/n11-eticaret-bonus-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Garanti Bbva Egitim Kampanyasi",
-"category": "Other",
-"discount": 0,
-"text": "Garanti̇ bbva pos'u olan okullarda peşi̇n ödemeleri̇ni̇ze fai̇zsi̇z 3 taksi̇t!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/garanti-bbva-egitim-kampanyasi"
+"validTill": "2027-02-19",
+"url": "https://www.bonus.com.tr/kampanyalar/lee-wrangler-dockers-kampanyalari"
 },
 {
 "card": "tr-bonus",
@@ -989,6 +961,34 @@
 },
 {
 "card": "tr-bonus",
+"merchant": "Garanti Bbva Egitim Kampanyasi",
+"category": "Other",
+"discount": 0,
+"text": "Garanti̇ bbva pos'u olan okullarda peşi̇n ödemeleri̇ni̇ze fai̇zsi̇z 3 taksi̇t!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.bonus.com.tr/kampanyalar/garanti-bbva-egitim-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "N11'De 500 Tl'Ye Varan N11 Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "N11'de 500 tl'ye varan n11 bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.bonus.com.tr/kampanyalar/n11-eticaret-bonus-kampanyasi"
+},
+{
+"card": "tr-bonus",
 "merchant": "Bonus Çarşi Hizli Çi̇çek'Te 1.500 Tl Ve Üzeri̇ Alişveri̇şe 250 Tl Bonus Firsati!",
 "category": "Other",
 "discount": 0,
@@ -1000,6 +1000,20 @@
 "days": "",
 "validTill": "2027-02-06",
 "url": "https://www.bonus.com.tr/kampanyalar/hizli-cicek-bonus-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "Boyner'De 7.500 Tl Ve Üzeri̇ Alişveri̇şe 1.000 Tl Boyner Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Boyner'de 7.500 tl ve üzeri̇ alişveri̇şe 1.000 tl boyner bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-15",
+"url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-bf-kampanyalari"
 },
 {
 "card": "tr-bonus",
@@ -1045,20 +1059,6 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Boyner'De 7.500 Tl Ve Üzeri̇ Alişveri̇şe 1.000 Tl Boyner Bonus!",
-"category": "Other",
-"discount": 0,
-"text": "Boyner'de 7.500 tl ve üzeri̇ alişveri̇şe 1.000 tl boyner bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-01-15",
-"url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-bf-kampanyalari"
-},
-{
-"card": "tr-bonus",
 "merchant": "Lazzoni̇ Mobi̇lya'Da Peşi̇n Fi̇yatina 6 Taksi̇t Firsati!",
 "category": "Other",
 "discount": 0,
@@ -1101,31 +1101,31 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus'Tan Gençlere Özel Bonus Çarşi Pazarama'Da 250 Tl Bonus!",
+"merchant": "Converse'Te 5.000 Tl Ve Üzeri̇ Alişveri̇şe 500 Tl Converse Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus'tan gençlere özel bonus çarşi pazarama'da 250 tl bonus!",
+"text": "Converse'te 5.000 tl ve üzeri̇ alişveri̇şe 500 tl converse bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-06",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-pazarama-kampanyasi"
+"validTill": "2027-01-16",
+"url": "https://www.bonus.com.tr/kampanyalar/converse-bf-giyim-kampanyalari"
 },
 {
 "card": "tr-bonus",
-"merchant": "Converse'Te 5.000 Tl Ve Üzeri̇ Alişveri̇şe 600 Tl Bonus!",
+"merchant": "Fashfed'De 6.000 Tl Ve Üzeri̇ Alişveri̇şe 500 Tl Fashfed Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Converse'te 5.000 tl ve üzeri̇ alişveri̇şe 600 tl bonus!",
+"text": "Fashfed'de 6.000 tl ve üzeri̇ alişveri̇şe 500 tl fashfed bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-16",
-"url": "https://www.bonus.com.tr/kampanyalar/converse-gp-giyim-kampanyasi"
+"validTill": "2027-01-15",
+"url": "https://www.bonus.com.tr/kampanyalar/fashfed-bf-giyim-kampanyasi"
 },
 {
 "card": "tr-maximum",
@@ -1168,20 +1168,6 @@
 "days": "",
 "validTill": "2026-12-31",
 "url": "https://www.worldcard.com.tr/kampanyalar/world-mobilin-firsatlar-dunyasi-yenilendi"
-},
-{
-"card": "tr-world",
-"merchant": "Mudo’da peşin fiyatına 8 aya varan taksit!",
-"category": "Other",
-"discount": 10,
-"text": "Silver Logolu Mastercard'ınız ile yurt dışındaki otel harcamalarınızda %10 indirim ayrıcalığı!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.worldcard.com.tr/kampanyalar/mudoda-pesin-fiyatina-8-aya-varan-taksit"
 },
 {
 "card": "tr-world",

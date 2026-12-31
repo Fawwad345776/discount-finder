@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T11:12:49.373663Z",
+"updatedAt": "2026-12-31T11:47:18.736572Z",
 "cards": [
 {
 "id": "in-hdfc-credit",
@@ -66,6 +66,12 @@
 "bank": "ICICI Bank",
 "name": "ICICI Bank Cards",
 "source": "https://www.icici.bank.in/offers"
+},
+{
+"id": "in-au",
+"bank": "AU Small Finance Bank",
+"name": "AU Bank Cards",
+"source": "https://offers.au.bank.in/"
 }
 ],
 "deals": [
@@ -21910,6 +21916,1224 @@
 "url": "https://www.hdfc.bank.in/ps/offers/vivo-get-10-cashback-upto-rs-23000-on-vivo-smartphones-1004616"
 },
 {
+"card": "in-hdfc-credit",
+"merchant": "Dell",
+"category": "Other",
+"discount": 15,
+"text": "Get 15% up to Rs 30,000 CashBack on Dell Laptops",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/dell-get-15-up-to-rs-30000-cashback-on-dell-laptops-1005072"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Dell",
+"category": "Other",
+"discount": 15,
+"text": "Get 15% up to Rs 30,000 CashBack on Dell Laptops",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/dell-get-15-up-to-rs-30000-cashback-on-dell-laptops-1005072"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Acer",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% up to Rs. 20,000 CashBack on Acer Laptops",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/acer-get-5-up-to-rs-20000-cashback-on-acer-laptops-1004667"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Acer",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% up to Rs. 20,000 CashBack on Acer Laptops",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/acer-get-5-up-to-rs-20000-cashback-on-acer-laptops-1004667"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Hisense",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 20,000 Cashback on Hisense",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/hisense-get-upto-rs-20000-cashback-on-hisense-1004656"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Hisense",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 20,000 Cashback on Hisense",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/hisense-get-upto-rs-20000-cashback-on-hisense-1004656"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Haier",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 25,000 Cashback on Haier",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/haier-get-upto-rs-25000-cashback-on-haier-1004567"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Haier",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 25,000 Cashback on Haier",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/haier-get-upto-rs-25000-cashback-on-haier-1004567"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "TCL",
+"category": "Other",
+"discount": 10,
+"text": "Get up to 10% up to Rs 8,000 Cashback on select TCL",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/tcl-get-up-to-10-up-to-rs-8000-cashback-on-select-tcl-1005071"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "TCL",
+"category": "Other",
+"discount": 10,
+"text": "Get up to 10% up to Rs 8,000 Cashback on select TCL",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/tcl-get-up-to-10-up-to-rs-8000-cashback-on-select-tcl-1005071"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Bose",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 7,000 on Bose Speakers",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/bose-get-up-to-rs-7000-on-bose-speakers-1004641"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Bose",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 7,000 on Bose Speakers",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/bose-get-up-to-rs-7000-on-bose-speakers-1004641"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Carrier Midea",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% Cashback upto Rs 2,000",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/carrier-midea-get-5-cashback-upto-rs-2000-1005817"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Carrier Midea",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% Cashback upto Rs 2,000",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/carrier-midea-get-5-cashback-upto-rs-2000-1005817"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Dyson",
+"category": "Other",
+"discount": 10,
+"text": "Get 10% up to Rs 3,000 Cashback on Dyson",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/dyson-get-10-up-to-rs-3000-cashback-on-dyson-1004866"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Dyson",
+"category": "Other",
+"discount": 10,
+"text": "Get 10% up to Rs 3,000 Cashback on Dyson",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/dyson-get-10-up-to-rs-3000-cashback-on-dyson-1004866"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Hindustan Unilever",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 2,000 Cashback on Pureit",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/hindustan-unilever-get-upto-rs-2000-cashback-on-pureit-1004771"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Hindustan Unilever",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 2,000 Cashback on Pureit",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/hindustan-unilever-get-upto-rs-2000-cashback-on-pureit-1004771"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Daikin",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 2,500 Cashback on Daikin",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/daikin-get-upto-rs-2500-cashback-on-daikin-1006376"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Daikin",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 2,500 Cashback on Daikin",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/daikin-get-upto-rs-2500-cashback-on-daikin-1006376"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Canon",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% Cashback upto Rs 10,000",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/canon-get-5-cashback-upto-rs-10000-1004582"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Canon",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% Cashback upto Rs 10,000",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/canon-get-5-cashback-upto-rs-10000-1004582"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "JBL",
+"category": "Other",
+"discount": 15,
+"text": "Get 15% Cashback upto Rs. 10000 on JBL products",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/jbl-get-15-cashback-upto-rs-10000-on-jbl-products-1004660"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "JBL",
+"category": "Other",
+"discount": 15,
+"text": "Get 15% Cashback upto Rs. 10000 on JBL products",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/jbl-get-15-cashback-upto-rs-10000-on-jbl-products-1004660"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "LG Electronics",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 30,000 Cashback on LG Electronics",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/lg-electronics-get-upto-rs-30000-cashback-on-lg-electronics-1004565"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "LG Electronics",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 30,000 Cashback on LG Electronics",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/lg-electronics-get-upto-rs-30000-cashback-on-lg-electronics-1004565"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Pepperfry",
+"category": "Other",
+"discount": 5,
+"text": "7.5% Instant Discount on HDFC Bank Credit Card EMI & Debit Card EMI",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/pepperfry-75-instant-discount-on-hdfc-bank-credit-card-emi-debit-card-emi-1006377"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Pepperfry",
+"category": "Other",
+"discount": 5,
+"text": "7.5% Instant Discount on HDFC Bank Credit Card EMI & Debit Card EMI",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/pepperfry-75-instant-discount-on-hdfc-bank-credit-card-emi-debit-card-emi-1006377"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Electrolux",
+"category": "Other",
+"discount": 15,
+"text": "Get 15% Up to Rs. 15,000 CashBack on Electrolux",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/electrolux-get-15-up-to-rs-15000-cashback-on-electrolux-1004653"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Electrolux",
+"category": "Other",
+"discount": 15,
+"text": "Get 15% Up to Rs. 15,000 CashBack on Electrolux",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/electrolux-get-15-up-to-rs-15000-cashback-on-electrolux-1004653"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Ao Smith",
+"category": "Other",
+"discount": 0,
+"text": "Get Flat CashBack discount up to Rs 3,000 on AO Smith with Water Purifiers models EASYEMI on Debit/Credit Cards & Cardless EASYEM!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/ao-smith-get-flat-cashback-discount-up-to-rs-3000-on-ao-smith-with-water-purifiers-models-easyemi-on-debitcredit-cards-cardless-easyem-1004649"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Ao Smith",
+"category": "Other",
+"discount": 0,
+"text": "Get Flat CashBack discount up to Rs 3,000 on AO Smith with Water Purifiers models EASYEMI on Debit/Credit Cards & Cardless EASYEM!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/ao-smith-get-flat-cashback-discount-up-to-rs-3000-on-ao-smith-with-water-purifiers-models-easyemi-on-debitcredit-cards-cardless-easyem-1004649"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Marshall Speakers",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 4,000 Cashback on select models with EASYEMI on Debit/Credit Cards & Cardless EASYEMI!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/marshall-speakers-get-up-to-rs-4000-cashback-on-select-models-with-easyemi-on-debitcredit-cards-cardless-easyemi-1004706"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Marshall Speakers",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 4,000 Cashback on select models with EASYEMI on Debit/Credit Cards & Cardless EASYEMI!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/marshall-speakers-get-up-to-rs-4000-cashback-on-select-models-with-easyemi-on-debitcredit-cards-cardless-easyemi-1004706"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Liebherr",
+"category": "Other",
+"discount": 10,
+"text": "Get 10% Cashback up to Rs. 3,000 on Liebherr Products",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/liebherr-get-10-cashback-up-to-rs-3000-on-liebherr-products-1003639"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Liebherr",
+"category": "Other",
+"discount": 10,
+"text": "Get 10% Cashback up to Rs. 3,000 on Liebherr Products",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/liebherr-get-10-cashback-up-to-rs-3000-on-liebherr-products-1003639"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Ifb",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 9,000 Cashback on IFB",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/ifb-get-upto-rs-9000-cashback-on-ifb-1005210"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Ifb",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 9,000 Cashback on IFB",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/ifb-get-upto-rs-9000-cashback-on-ifb-1005210"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Native by Urban Company",
+"category": "Other",
+"discount": 0,
+"text": "Get Flat CashBack discount up to Rs 1,500 on Native select Water Purifiers",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/native-by-urban-company-get-flat-cashback-discount-up-to-rs-1500-on-native-select-water-purifiers-1004622"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Native by Urban Company",
+"category": "Other",
+"discount": 0,
+"text": "Get Flat CashBack discount up to Rs 1,500 on Native select Water Purifiers",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/native-by-urban-company-get-flat-cashback-discount-up-to-rs-1500-on-native-select-water-purifiers-1004622"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Onida",
+"category": "Other",
+"discount": 5,
+"text": "Get 7.5% instant cash back up to Rs.15,000 on Onida with EASYEMI on HDFC Bank Debit/Credit Cards & Cardless EASYEMI",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/onida-get-75-instant-cash-back-up-to-rs15000-on-onida-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-easyemi-1004578"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Onida",
+"category": "Other",
+"discount": 5,
+"text": "Get 7.5% instant cash back up to Rs.15,000 on Onida with EASYEMI on HDFC Bank Debit/Credit Cards & Cardless EASYEMI",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/onida-get-75-instant-cash-back-up-to-rs15000-on-onida-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-easyemi-1004578"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Lloyd",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 8,000 Cashback on Lloyd",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/lloyd-get-upto-rs-8000-cashback-on-lloyd-1005209"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Lloyd",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 8,000 Cashback on Lloyd",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/lloyd-get-upto-rs-8000-cashback-on-lloyd-1005209"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Oppo",
+"category": "Other",
+"discount": 15,
+"text": "Get 15% Instant Cashback upto Rs 20,000 on OPPO Smartphones",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/oppo-get-15-instant-cashback-upto-rs-20000-on-oppo-smartphones-1004652"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Oppo",
+"category": "Other",
+"discount": 15,
+"text": "Get 15% Instant Cashback upto Rs 20,000 on OPPO Smartphones",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/oppo-get-15-instant-cashback-upto-rs-20000-on-oppo-smartphones-1004652"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Kent",
+"category": "Other",
+"discount": 10,
+"text": "Get up to 10% cashback with EASYEMI on HDFC Bank Debit/Credit Cards & Cardless",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/kent-get-up-to-10-cashback-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-1004644"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Kent",
+"category": "Other",
+"discount": 10,
+"text": "Get up to 10% cashback with EASYEMI on HDFC Bank Debit/Credit Cards & Cardless",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/kent-get-up-to-10-cashback-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-1004644"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "AKAI",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 5,000 cashback on AKAI with EASYEMI on HDFC Bank Debit/Credit Cards & Cardless EASYEMI!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/akai-up-to-rs-5000-cashback-on-akai-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-easyemi-1004409"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "AKAI",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 5,000 cashback on AKAI with EASYEMI on HDFC Bank Debit/Credit Cards & Cardless EASYEMI!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/akai-up-to-rs-5000-cashback-on-akai-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-easyemi-1004409"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "VZY by Dish TV",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 30,000 instant discount on VZY TVs with EASYEMI on HDFC Bank Debit/Credit Cards & Cardless EASYEMI",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/vzy-by-dish-tv-up-to-rs-30000-instant-discount-on-vzy-tvs-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-easyemi-1004645"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "VZY by Dish TV",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 30,000 instant discount on VZY TVs with EASYEMI on HDFC Bank Debit/Credit Cards & Cardless EASYEMI",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/vzy-by-dish-tv-up-to-rs-30000-instant-discount-on-vzy-tvs-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-easyemi-1004645"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Voltas Beko",
+"category": "Other",
+"discount": 5,
+"text": "Get 7.5% up to Rs 1,000 on Voltas Beko",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/voltas-beko-get-75-up-to-rs-1000-on-voltas-beko-1005074"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Voltas Beko",
+"category": "Other",
+"discount": 5,
+"text": "Get 7.5% up to Rs 1,000 on Voltas Beko",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/voltas-beko-get-75-up-to-rs-1000-on-voltas-beko-1005074"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Tecno",
+"category": "Other",
+"discount": 0,
+"text": "Get Up to Rs. 5,000 Instant Discount on Tecno",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/tecno-get-up-to-rs-5000-instant-discount-on-tecno-1006375"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Tecno",
+"category": "Other",
+"discount": 0,
+"text": "Get Up to Rs. 5,000 Instant Discount on Tecno",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/tecno-get-up-to-rs-5000-instant-discount-on-tecno-1006375"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Kutchina",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 1000 cashback on kutchina",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/kutchina-get-up-to-rs-1000-cashback-on-kutchina-1004879"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Kutchina",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 1000 cashback on kutchina",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/kutchina-get-up-to-rs-1000-cashback-on-kutchina-1004879"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Mitsubishi Electric",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 2,500 Cashback on Mitsubishi Electric",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/mitsubishi-electric-get-upto-rs-2500-cashback-on-mitsubishi-electric-1004862"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Mitsubishi Electric",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 2,500 Cashback on Mitsubishi Electric",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/mitsubishi-electric-get-upto-rs-2500-cashback-on-mitsubishi-electric-1004862"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "HP Printers",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 1000 Instant Cashback on HP Printer",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/hp-printers-get-up-to-rs-1000-instant-cashback-on-hp-printer-1006373"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "HP Printers",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 1000 Instant Cashback on HP Printer",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/hp-printers-get-up-to-rs-1000-instant-cashback-on-hp-printer-1006373"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Fujifilm",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 4,000 Cashback on Fujifilm",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/fujifilm-get-upto-rs-4000-cashback-on-fujifilm-1005185"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Fujifilm",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 4,000 Cashback on Fujifilm",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/fujifilm-get-upto-rs-4000-cashback-on-fujifilm-1005185"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "BenQ",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 4,000 on BenQ.com",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/benq-get-upto-rs-4000-on-benqcom-1005871"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "BenQ",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs 4,000 on BenQ.com",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/benq-get-upto-rs-4000-on-benqcom-1005871"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Acerpure",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% up to Rs 10,000 cashback at Acerpure",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/acerpure-get-5-up-to-rs-10000-cashback-at-acerpure-1005538"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Acerpure",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% up to Rs 10,000 cashback at Acerpure",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/acerpure-get-5-up-to-rs-10000-cashback-at-acerpure-1005538"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Western Refrigeration",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs. 2,500 flat cashback on Western Refrigeration",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/western-refrigeration-get-upto-rs-2500-flat-cashback-on-western-refrigeration-1005370"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Western Refrigeration",
+"category": "Other",
+"discount": 0,
+"text": "Get upto Rs. 2,500 flat cashback on Western Refrigeration",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/western-refrigeration-get-upto-rs-2500-flat-cashback-on-western-refrigeration-1005370"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "MSI Laptops",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 2,000 Cashback on MSI laptops",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/msi-laptops-up-to-rs-2000-cashback-on-msi-laptops-1005349"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "MSI Laptops",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 2,000 Cashback on MSI laptops",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/msi-laptops-up-to-rs-2000-cashback-on-msi-laptops-1005349"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Lenovo",
+"category": "Other",
+"discount": 0,
+"text": "Get Instant Cashback upto Rs. 18,000 on Lenovo Laptops",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/lenovo-get-10-off-upto-rs-15000-cashback-on-lenovo-laptops-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-1004666"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Lenovo",
+"category": "Other",
+"discount": 0,
+"text": "Get Instant Cashback upto Rs. 18,000 on Lenovo Laptops",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/lenovo-get-10-off-upto-rs-15000-cashback-on-lenovo-laptops-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-1004666"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Agoda",
+"category": "Other",
+"discount": 0,
+"text": "Get exclusive offers on Agoda",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2031-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/agoda"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "District by Zomato",
+"category": "Other",
+"discount": 8,
+"text": "Get 8% Instant Discount up to Rs 1500 with EASYEMI on HDFC Bank Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/district-by-zomato-get-8-instant-discount-up-to-rs-1500-with-easyemi-on-hdfc-bank-credit-cards-1006399"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Samsung CE",
+"category": "Other",
+"discount": 25,
+"text": "Get 25% upto Rs 25,000 Cashback on Samsung Electronics",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/samsung-ce-get-25-upto-rs-25000-cashback-on-samsung-electronics-1005207"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Samsung CE",
+"category": "Other",
+"discount": 25,
+"text": "Get 25% upto Rs 25,000 Cashback on Samsung Electronics",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/samsung-ce-get-25-upto-rs-25000-cashback-on-samsung-electronics-1005207"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Airbnb",
+"category": "Other",
+"discount": 12,
+"text": "Get 12% instant discount up to Rs. 2000 with EASYEMI on HDFC Bank Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/airbnb-get-12-instant-discount-up-to-rs-2000-with-easyemi-on-hdfc-bank-credit-cards-1006400"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Reliance Digital",
+"category": "Other",
+"discount": 5,
+"text": "Reliance Digital – EVERYDAY EMI: Get 7.5% Instant Discount up to ₹3,000 with EASYEMI on HDFC Bank Debit/Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/reliance-digital-reliance-digital-everyday-emi-get-75-instant-discount-up-to-3000-with-easyemi-on-hdfc-bank-debitcredit-cards-1006401"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Reliance Digital",
+"category": "Other",
+"discount": 5,
+"text": "Reliance Digital – EVERYDAY EMI: Get 7.5% Instant Discount up to ₹3,000 with EASYEMI on HDFC Bank Debit/Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/reliance-digital-reliance-digital-everyday-emi-get-75-instant-discount-up-to-3000-with-easyemi-on-hdfc-bank-debitcredit-cards-1006401"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Agoda",
+"category": "Other",
+"discount": 10,
+"text": "Get 10% Instant Discount up to Rs 3,000 on eligible Domestic accommodations booked on the Site using EASYEMI on HDFC Bank Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/agoda-get-10-instant-discount-up-to-rs-3000-on-eligible-domestic-accommodations-booked-on-the-site-using-easyemi-on-hdfc-bank-credit-cards-1006392"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Ixigo",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 7,500 Instant discount on Flights through EASYEMI on HDFC Bank Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/ixigo-get-up-to-rs-7500-instant-discount-on-flights-through-easyemi-on-hdfc-bank-credit-cards-1006388"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Zepto",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% Instant Discount up to Rs. 4,000 on orders above Rs. 3,000 with EASYEMI on HDFC Bank Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/zepto-get-5-instant-discount-up-to-rs-4000-on-orders-above-rs-3000-with-easyemi-on-hdfc-bank-credit-cards-1006385"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Sotc",
+"category": "Other",
+"discount": 0,
+"text": "Get up to INR 15,000 Instant Discount on your Holiday Bookings with HDFC Bank Credit Cards and EASYEMI on Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/sotc-get-up-to-inr-15000-instant-discount-on-your-holiday-bookings-with-hdfc-bank-credit-cards-and-easyemi-on-credit-cards-1006384"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Thomas Cook",
+"category": "Other",
+"discount": 0,
+"text": "Get up to INR 15,000 Instant Discount on your Holiday Bookings with HDFC Bank Credit Cards and EASYEMI on Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/thomas-cook-get-up-to-inr-15000-instant-discount-on-your-holiday-bookings-with-hdfc-bank-credit-cards-and-easyemi-on-credit-cards-1006383"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Yatra",
+"category": "Other",
+"discount": 0,
+"text": "Get up to Rs 7,500 Instant discount on Flights through HDFC Bank EASYEMI on Credit Cards",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2026-12-31",
+"url": "https://www.hdfc.bank.in/ps/offers/yatra-get-up-to-rs-7500-instant-discount-on-flights-through-hdfc-bank-easyemi-on-credit-cards-1006389"
+},
+{
 "card": "in-icici",
 "merchant": "Nearby Offers",
 "category": "Other",
@@ -21978,6 +23202,398 @@
 "days": "",
 "validTill": "2027-03-31",
 "url": "https://www.icici.bank.in/offers/cleartax"
+},
+{
+"card": "in-au",
+"merchant": "Reliance Luxury Brands",
+"category": "Other",
+"discount": 10,
+"text": "10% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Croma Special",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 3,000 Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "BookMyShow",
+"category": "Other",
+"discount": 0,
+"text": "Buy 1 Get 1 free",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Vijay Sales",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 6,000 off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Blinkit",
+"category": "Other",
+"discount": 5,
+"text": "Get 5% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Zepto",
+"category": "Other",
+"discount": 7,
+"text": "7.5% off*",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Bigbasket",
+"category": "Other",
+"discount": 15,
+"text": "15% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "TATA CLiQ",
+"category": "Other",
+"discount": 10,
+"text": "10% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Tata Cliq Luxury",
+"category": "Other",
+"discount": 10,
+"text": "10% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Paytm",
+"category": "Other",
+"discount": 5,
+"text": "5% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "CRED",
+"category": "Other",
+"discount": 3,
+"text": "3% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "realme",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 3,000 Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "The Sleep Company",
+"category": "Other",
+"discount": 0,
+"text": "Flat Rs. 1,500 Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Pepperfry",
+"category": "Other",
+"discount": 10,
+"text": "10% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Wakefit",
+"category": "Other",
+"discount": 10,
+"text": "10% off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Ajio Luxe",
+"category": "Other",
+"discount": 10,
+"text": "10% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Instamart",
+"category": "Other",
+"discount": 10,
+"text": "10% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "BigBasket Special",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 10,000 off on iPhone 17",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Motorola",
+"category": "Other",
+"discount": 0,
+"text": "Up to Rs. 7,500 off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Forex Fee Waiver",
+"category": "Other",
+"discount": 0,
+"text": "Cashback on Forex Markup Charges",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Moglix",
+"category": "Other",
+"discount": 0,
+"text": "Flat Rs. 200 OFF",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "GIVA",
+"category": "Other",
+"discount": 0,
+"text": "Get Flat Rs.500 off on a minimum purchase of Rs.1499",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Supertails",
+"category": "Other",
+"discount": 15,
+"text": "Flat 15% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Travel Gift Card",
+"category": "Travel",
+"discount": 14,
+"text": "Upto 14% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Hous and Kinder",
+"category": "Other",
+"discount": 20,
+"text": "20% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Palmonas",
+"category": "Other",
+"discount": 0,
+"text": "Flat Rs 500 off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "boAt",
+"category": "Other",
+"discount": 0,
+"text": "Flat Rs.500 Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Nykaa",
+"category": "Other",
+"discount": 10,
+"text": "10% Off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
 }
 ]
 }
