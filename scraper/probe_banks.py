@@ -1,46 +1,39 @@
-"""One-off probe #5: banks' OWN public discount pages (no third-party widget). What text/links do they give?"""
+"""One-off probe #6: Bank AL Habib's own discount listing pages + sitemap."""
 import re
+from collections import Counter
+import requests
 from playwright.sync_api import sync_playwright
 
-PAGES = [
-    ('BAHL list', 'https://www.bankalhabib.com/discounts-platinum'),
-    ('BAHL list2', 'https://www.bankalhabib.com/discounts'),
-    ('BAHL merchant', 'https://www.bankalhabib.com/discounts-platinum/ginsoy'),
-    ('HBL Konnect', 'https://www.hbl.com/personal/konnect/konnect-account/konnect-debit-card-package'),
-    ('Alfalah wp', 'https://www.bankalfalah.com/discounts/'),
-    ('Askari', 'https://askaribank.com/discounts/'),
-    ('Faysal', 'https://www.faysalbank.com/en/discounts/'),
-    ('JS Bank', 'https://jsbl.com/discounts/'),
-    ('BankIslami', 'https://bankislami.com.pk/discounts/'),
-]
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+for sm in ['https://www.bankalhabib.com/sitemap.xml', 'https://www.bankalhabib.com/sitemap']:
+    try:
+        r = requests.get(sm, timeout=30, headers={'User-Agent': UA})
+        urls = re.findall(r'https?://[^\s<"]+', r.text)
+        disc = [u for u in urls if 'discount' in u]
+        print('SITEMAP', sm, r.status_code, len(r.text), 'urls', len(urls), 'discount urls', len(disc))
+        print('  prefixes', Counter(u.split('/')[3] for u in disc if u.count('/') >= 4).most_common(20))
+        for u in disc[:10]: print('  ', u)
+    except Exception as e:
+        print('SITEMAP ERR', sm, e)
 with sync_playwright() as p:
     br = p.chromium.launch(args=['--no-sandbox'])
-    ctx = br.new_context(user_agent=UA)
-    for name, u in PAGES:
-        print('\n######', name, u, flush=True)
-        pg = ctx.new_page()
+    pg = br.new_context(user_agent=UA).new_page()
+    for u in ['https://www.bankalhabib.com/platinum-discounts', 'https://www.bankalhabib.com/deals-and-discounts']:
+        print('\n######', u)
         try:
             r = pg.goto(u, wait_until='domcontentloaded', timeout=40000)
             try: pg.wait_for_load_state('networkidle', timeout=12000)
             except Exception: pass
-            for _ in range(3):
-                pg.mouse.wheel(0, 3000); pg.wait_for_timeout(800)
-            txt = pg.inner_text('body')
-            frames = [f.url for f in pg.frames if f != pg.main_frame and f.url.startswith('http')]
-            links = pg.eval_on_selector_all('a', "els=>els.map(a=>[a.innerText.trim().slice(0,50),a.href]).filter(x=>/discount|deal|alliance|offer|\\.pdf/i.test(x[1]))")
-            pdfs = sorted({l[1] for l in links if l[1].lower().endswith('.pdf')})
-            print('  STATUS', r.status if r else None, 'FINAL', pg.url, 'TEXTLEN', len(txt), 'FRAMES', frames[:5])
-            print('  PCT LINES', len([l for l in txt.split('\n') if '%' in l]))
-            for l in [l for l in txt.split('\n') if '%' in l][:15]:
-                print('   %', l[:150])
-            print('  LINKS', len(links), 'PDFS', len(pdfs))
-            for l in links[:25]:
-                print('   L', l[0], '|', l[1][:150])
-            for pdf in pdfs[:10]:
-                print('   PDF', pdf[:200])
-            print('  TEXT', re.sub(r'\s+', ' ', txt)[:1500])
+            for _ in range(6):
+                pg.mouse.wheel(0, 3000); pg.wait_for_timeout(700)
+            links = pg.eval_on_selector_all('a', "els=>els.map(a=>[a.innerText.trim().slice(0,50),a.href])")
+            dl = [l for l in links if re.search(r'/discounts?-[a-z-]+/', l[1])]
+            print('  STATUS', r.status if r else None, 'links', len(links), 'merchant links', len(dl))
+            print('  card-type prefixes', Counter(l[1].split('/')[3] for l in dl).most_common(15))
+            for l in dl[:15]: print('   ', l[0], '|', l[1])
+            other = sorted({l[1] for l in links if 'discount' in l[1]})
+            for o in other[:30]: print('   D', o)
+            print('  TEXT', re.sub(r'\s+', ' ', pg.inner_text('body'))[:1200])
         except Exception as e:
-            print('  ERROR', str(e)[:300])
-        pg.close()
+            print('  ERROR', e)
     br.close()
