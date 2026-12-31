@@ -48,3 +48,16 @@ with sync_playwright() as p:
             print(bank, u, rec.get('status'), rec.get('text_len'), len(rec.get('apis', [])), rec.get('error', ''), flush=True)
     br.close()
 json.dump(out, open('probe.json', 'w'), indent=1, ensure_ascii=False)
+# print a compact report into the job log
+for bank, recs in out.items():
+    for r in recs:
+        print('\n######', bank, r['url'], '->', r.get('final'), r.get('status'), 'text', r.get('text_len'), r.get('error', ''))
+        for a in r.get('apis', []):
+            if a['len'] > 1500:
+                print('  API', a['status'], a['len'], a['url'][:200])
+                print('  API-SAMPLE', a['sample'][:700].replace('\n', ' '))
+        for l in r.get('links', [])[:40]:
+            print('  LINK', l[0][:50], '|', l[1][:160])
+        for l in r.get('pct_lines', [])[:25]:
+            print('  PCT', l[:160])
+        print('  TEXT', (r.get('text') or '')[:2500].replace('\n', ' | '))
