@@ -17,6 +17,16 @@ BANKS = [  # subdomain, bank name
     ('allied', 'Allied Bank'), ('hbl-islamic', 'HBL Islamic'), ('faysalbank', 'Faysal Bank'), ('hmb', 'Habib Metro'),
     ('albaraka', 'Al Baraka Bank'), ('easypaisa', 'Easypaisa'), ('bahl', 'Bank AL Habib'),
 ]
+# each bank's OWN deals page on its website (shown as the source link)
+BANK_PAGE = {
+    'meezan': 'https://www.meezanbank.com/', 'hbl': 'https://www.hbl.com/personal/cards/hbl-deals-and-discounts',
+    'ubl': 'https://www.ubldigital.com/Loans/Cards-Products/Discount-Alliance', 'mcb': 'https://www.mcb.com.pk/personal/cards/deal-discounts',
+    'alfalah': 'https://www.bankalfalah.com/conventional/discounts-privileges', 'askari': 'https://askaribank.com/',
+    'bop': 'https://www.bop.com.pk/', 'allied': 'https://www.abl.com/latest-offers/', 'hbl-islamic': 'https://www.hbl.com/islamic',
+    'faysalbank': 'https://www.faysalbank.com/', 'hmb': 'https://www.habibmetro.com/digital-banking/cards/visa-local-offers/',
+    'albaraka': 'https://www.albaraka.com.pk/page/al-baraka-deals-and-discounts/', 'easypaisa': 'https://easypaisa.com.pk/',
+    'bahl': 'https://www.bankalhabib.com/deals-and-discounts',
+}
 CITIES = ['Karachi', 'Lahore', 'Islamabad']
 import os
 if os.environ.get('CARD_CITIES'): CITIES = os.environ['CARD_CITIES'].split(',')
@@ -119,7 +129,7 @@ def read_bank(br, sub, bank, max_cards=99):
                 for n in names:
                     cid = f'w-{sub}-{slug(n)}'
                     if not any(c['id'] == cid for c in cards):
-                        cards.append({'id': cid, 'bank': bank, 'name': card_name(bank, n), 'source': ''})
+                        cards.append({'id': cid, 'bank': bank, 'name': card_name(bank, n), 'source': BANK_PAGE.get(sub, '')})
                     try:
                         choose(pg, n); see_all(pg)
                     except Exception as e:
@@ -131,7 +141,7 @@ def read_bank(br, sub, bank, max_cards=99):
                         d = deals.setdefault((cid, key), {
                             'card': cid, 'merchant': name, 'category': category(name), 'discount': pct,
                             'text': f"{'Up to ' if upto else ''}{pct}% off with this card", 'cities': [],
-                            'cap': '', 'days': '', 'validTill': '', 'url': ''})
+                            'cap': '', 'days': '', 'validTill': '', 'url': BANK_PAGE.get(sub, '')})
                         if city not in d['cities']: d['cities'].append(city)
                     log(f'     {n}: {len(got)} places')
             except Exception as e:
