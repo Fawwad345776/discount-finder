@@ -31,6 +31,52 @@ SOURCES = {
 }
 MAX_PER_SOURCE = 80
 
+# India: banks tried every day. A bank whose offers page opens and shows offers is added by itself
+# (new banks, or banks that stop blocking). Indian banks now all use <name>.bank.in addresses.
+AUTO_IN = [
+    ('sbi', 'SBI', ['https://www.sbicard.com/en/personal/offers.page', 'https://sbi.bank.in/web/personal-banking/offers']),
+    ('axis', 'Axis Bank', ['https://www.axis.bank.in/offers']),
+    ('kotak', 'Kotak Bank', ['https://www.kotak.bank.in/en/offers.html']),
+    ('idfc', 'IDFC FIRST Bank', ['https://www.idfcfirst.bank.in/offers']),
+    ('yes', 'Yes Bank', ['https://www.yes.bank.in/offers']),
+    ('federal', 'Federal Bank', ['https://www.federal.bank.in/offers']),
+    ('indusind', 'IndusInd Bank', ['https://www.indusind.bank.in/in/en/personal/offers.html']),
+    ('pnb', 'Punjab National Bank', ['https://www.pnb.bank.in/offers.html', 'https://pnb.bank.in/offers']),
+    ('bob', 'Bank of Baroda', ['https://www.bankofbaroda.bank.in/offers', 'https://www.bobcard.co.in/offers']),
+    ('canara', 'Canara Bank', ['https://canarabank.bank.in/offers']),
+    ('union', 'Union Bank of India', ['https://www.unionbankofindia.bank.in/en/offers']),
+    ('boi', 'Bank of India', ['https://bankofindia.bank.in/offers']),
+    ('indian', 'Indian Bank', ['https://www.indianbank.bank.in/offers/']),
+    ('iob', 'Indian Overseas Bank', ['https://www.iob.bank.in/en/offer-zone']),
+    ('central', 'Central Bank of India', ['https://www.centralbank.bank.in/en/offers']),
+    ('idbi', 'IDBI Bank', ['https://www.idbi.bank.in/offers.aspx']),
+    ('bandhan', 'Bandhan Bank', ['https://www.bandhan.bank.in/debit-card-offers']),
+    ('sc', 'Standard Chartered', ['https://www.sc.bank.in/credit-cards/offers/', 'https://www.sc.com/in/credit-cards/offers/']),
+    ('hsbc', 'HSBC India', ['https://www.hsbc.co.in/credit-cards/offers/']),
+    ('dbs', 'DBS Bank India', ['https://www.dbs.com/in/personal/promotions/default.page']),
+    ('southindian', 'South Indian Bank', ['https://www.southindianbank.bank.in/offers']),
+    ('kvb', 'Karur Vysya Bank', ['https://www.kvb.bank.in/offers/']),
+    ('dcb', 'DCB Bank', ['https://www.dcb.bank.in/offers']),
+    ('csb', 'CSB Bank', ['https://www.csb.bank.in/offers']),
+    ('equitas', 'Equitas Bank', ['https://www.equitas.bank.in/offers']),
+    ('ujjivan', 'Ujjivan Bank', ['https://www.ujjivan.bank.in/offers']),
+    ('jk', 'J&K Bank', ['https://www.jkbank.bank.in/offers']),
+    ('onecard', 'OneCard', ['https://www.getonecard.app/offers/']),
+]
+
+
+def auto_sources(cc):
+    if cc != 'IN': return []
+    have = {s['id'] for s in SOURCES['IN']}
+    out = []
+    for bid, bank, urls in AUTO_IN:
+        if bid in have: continue
+        for u in urls:
+            host = re.escape(urlparse(u).netloc.replace('www.', ''))
+            out.append(dict(id=bid, bank=bank, card=f'{bank} Cards', url=u, auto=True, wait=1500,
+                            link=host + r'/[^?#]*(offer|deal|promotion)[^?#]*/[a-z0-9][a-z0-9._-]+/?$'))
+    return out
+
 MONTHS = 'jan feb mar apr may jun jul aug sep oct nov dec'.split()
 TR_MONTHS = ['ocak', 'şubat', 'mart', 'nisan', 'mayıs', 'haziran', 'temmuz', 'ağustos', 'eylül', 'ekim', 'kasım', 'aralık']
 OFFER_RX = re.compile(r'\d{1,2}\s?%|%\s?\d{1,2}|\boff\b|discount|cashback|cash back|buy 1|buy one|bogo|complimentary|free\b|indirim|taksit|puan|chip-para|bonus|iade', re.I)
@@ -288,7 +334,7 @@ def read_source(ctx, cc, src):
         log(f'   {src["card"]} ({cc}): {len(links)} offer pages')
         today = date.today().isoformat()
         blocked = 0
-        for u in links[:MAX_PER_SOURCE]:
+        for u in links[:30 if src.get('auto') else MAX_PER_SOURCE]:
             if blocked >= 3:
                 log('     site is blocking, stop'); break
             pg.wait_for_timeout(src.get('wait', 600))
@@ -323,11 +369,16 @@ def update(countries=None, out_dir=None):
             try: old = json.loads((ROOT / 'data/live/cards' / f'{cc}.json').read_text())
             except Exception: pass
             cards, deals = [], []
-            for src in SOURCES[cc]:
+            done = set()
+            for src in SOURCES[cc] + auto_sources(cc):
+                if src['id'] in done: continue  # second address of a bank that already worked
                 cid = f'{cc.lower()}-{src["id"]}'
                 got = read_source(ctx, cc, src)
                 if not got:  # keep yesterday's offers of a page that failed today
                     got = [d for d in old.get('deals', []) if d.get('card') == cid or d.get('card', '').startswith(cid + '-')]
+                if src.get('auto') and len(got) < 3:
+                    continue  # page did not open or shows no real offers (yet)
+                if got: done.add(src['id'])
                 for c in dict.fromkeys(d['card'] for d in got):
                     k = c[len(cid) + 1:]
                     if src.get('kind') == 'visa':
