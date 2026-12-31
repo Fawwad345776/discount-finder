@@ -8,14 +8,23 @@ permissions:
   contents: write
 concurrency: { group: card-deals, cancel-in-progress: false }
 jobs:
+  banks:  # known banks + any new bank/wallet whose deals page appeared
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.b.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: b
+        run: echo "list=$(cd scraper && python3 card_banks.py)" >> "$GITHUB_OUTPUT"
   read:
+    needs: banks
     runs-on: ubuntu-latest
     timeout-minutes: 100
     continue-on-error: true
     strategy:
       fail-fast: false
       matrix:
-        bank: [meezan, hbl, ubl, mcb, alfalah, askari, bop, allied, hbl-islamic, faysalbank, hmb, albaraka, easypaisa, bahl]
+        bank: ${{ fromJSON(needs.banks.outputs.list) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

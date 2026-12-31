@@ -143,13 +143,23 @@ def read_bank(br, sub, bank, max_cards=99):
     return cards, list(deals.values())
 
 
+def bank_name(sub):
+    for b, n in BANKS:
+        if b == sub: return n
+    try:
+        from card_banks import CANDIDATES
+        return dict(CANDIDATES).get(sub, sub.title())
+    except Exception:
+        return sub.title()
+
+
 def read_all(only=None, max_cards=99, budget_min=80):
     from playwright.sync_api import sync_playwright
     t0, cards, deals, ok = time.time(), [], [], []
     with sync_playwright() as p:
         br = p.chromium.launch(args=['--no-sandbox'])
-        for sub, bank in BANKS:
-            if only and sub != only: continue
+        todo = [(only, bank_name(only))] if only else BANKS
+        for sub, bank in todo:
             if time.time() - t0 > budget_min * 60:
                 log('   time budget used, skipping', bank); continue
             c, d = read_bank(br, sub, bank, max_cards)
