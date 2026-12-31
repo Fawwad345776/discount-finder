@@ -244,9 +244,9 @@ def read_visa(ctx, cc, src):
                 log('     skip', u, str(e)[:60]); continue
             # this offer's own text only (the page also shows other offers)
             lines = [l.strip() for l in body.split('\n') if l.strip()]
-            try: i = lines.index(title, lines.index('offer header') if 'offer header' in lines else 0)
-            except ValueError: i = 0
-            head = next((l for l in lines[i + 1:i + 6] if len(l) >= 8 and not re.search(r'terms and conditions|redeem', l, re.I)), '')
+            i = lines.index('offer header') + 1 if 'offer header' in lines else 0
+            head = next((l for l in lines[i:i + 6] if len(l) >= 8 and l.lower() != title.lower()
+                         and not re.search(r'terms and conditions|redeem|individuals|businesses', l, re.I)), '')
             det = body.split('Details', 1)[-1].split('Visa T&Cs', 1)[0]
             pl = next((l.strip() for l in det.split('\n') if re.search(r'\d{1,2}\s?%', l) and len(l.strip()) < 200), '')
             text = head if re.search(r'\d\s?%|off|free|cashback|discount', head, re.I) else (pl or head)
@@ -259,7 +259,7 @@ def read_visa(ctx, cc, src):
             m = re.search(r'Redeem(?:able)? in[:\s]+([^\n]+)', body, re.I)
             where = (m.group(1) if m else body[:3000])
             if 'india' not in where.lower() and 'all countries' not in where.lower(): continue
-            if not title or not text or (valid and valid < today): continue
+            if not title or not text or re.search(r'IndividualsBusinesses', text) or (valid and valid < today): continue
             tiers = [t for t in VISA_TIERS if re.search(r'\bVisa ' + t + r'\b|\b' + t + r'\b', body)] or VISA_TIERS
             for t in tiers:
                 deals.append({'card': f'{cc.lower()}-visa-{t.lower()}', 'merchant': title, 'category': category(title, text),
