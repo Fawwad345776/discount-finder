@@ -3,7 +3,8 @@
 Sources (each bank's own website, no third-party widgets):
   - HBL: Konnect Debit Card discount table
   - Bank AL Habib: Platinum Debit Card discount pages
-Writes data/live/cards/PK.json. Run once a day from scrape.py (or alone: python scraper/cards.py).
+Writes data/live/cards/PK.json. Run once a day by .github/workflows/card-deals.yml
+(python scraper/cards.py <folder of card_widgets.py results>).
 """
 import json, re
 from datetime import datetime, timezone
@@ -142,14 +143,31 @@ def bahl_platinum(page, known):
     return deals
 
 
-def update_cards():
+def widget_parts(folder):
+    """Results of card_widgets.py, one JSON per bank (from the daily card-deals workflow)."""
+    cards, deals, ok = [], [], []
+    for f in sorted(Path(folder).glob('**/*.json')) if folder else []:
+        try:
+            j = json.loads(f.read_text())
+            cards += j['cards']; deals += j['deals']; ok += j['ok']
+        except Exception as e:
+            log('   bad part', f, str(e)[:100])
+    return cards, deals, ok
+
+
+def update_cards(parts=None):
+    from card_widgets import BANKS
+    w_cards, w_deals, w_ok = widget_parts(parts)
     from playwright.sync_api import sync_playwright
     known = pk_cities()
     deals, ok_cards = [], []
     with sync_playwright() as p:
         br = p.chromium.launch(args=['--no-sandbox'])
         page = br.new_context(user_agent=UA).new_page()
+        have = {x['name'].lower() for x in w_cards}
         for fn, card in ((hbl_konnect, CARDS[0]), (bahl_platinum, CARDS[1])):
+            if card['name'].lower() in have:  # the widget already gives this card
+                continue
             try:
                 got = fn(page, known)
                 if got:
@@ -157,7 +175,7 @@ def update_cards():
             except Exception as e:
                 log('   CARD SOURCE FAILED', card['name'], str(e)[:150])
         br.close()
-    if not deals:
+    if not deals and not w_deals:
         log('== Card deals: nothing read, keeping the old file')
         return False
     old = {}
@@ -165,15 +183,21 @@ def update_cards():
         old = json.loads(OUT.read_text())
     except Exception:
         pass
-    # a bank page that failed today keeps yesterday's data instead of disappearing
-    failed = [c['id'] for c in CARDS if c not in ok_cards]
-    deals += [d for d in old.get('deals', []) if d.get('card') in failed]
+    have = {x['name'].lower() for x in w_cards}
+    cards = [c for c in CARDS if c in ok_cards] + w_cards
+    deals += w_deals
+    # a source that failed today keeps yesterday's data instead of disappearing
+    failed = {c['id'] for c in CARDS if c not in ok_cards and c['name'].lower() not in have}
+    failed_banks = tuple(f'w-{b}-' for b, _ in BANKS if b not in w_ok)
+    keep = lambda cid: cid in failed or cid.startswith(failed_banks)
+    cards += [c for c in old.get('cards', []) if keep(c['id']) and c['id'] not in {x['id'] for x in cards}]
+    deals += [d for d in old.get('deals', []) if keep(d.get('card', ''))]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({'updatedAt': datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z'),
-                               'cards': [{k: c[k] for k in ('id', 'bank', 'name', 'source')} for c in CARDS],
+                               'cards': [{k: c[k] for k in ('id', 'bank', 'name', 'source')} for c in cards],
                                'deals': sorted(deals, key=lambda d: (d['card'], -d['discount'], d['merchant']))},
                               ensure_ascii=False, indent=0))
-    log(f'== Card deals: {len(deals)} discounts saved for {len(CARDS)} cards')
+    log(f'== Card deals: {len(deals)} discounts saved for {len(cards)} cards')
     return True
 
 
@@ -186,4 +210,5 @@ def due(hours=22):
 
 
 if __name__ == '__main__':
-    update_cards()
+    import sys
+    update_cards(sys.argv[1] if len(sys.argv) > 1 else None)

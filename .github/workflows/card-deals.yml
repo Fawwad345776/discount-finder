@@ -1,0 +1,49 @@
+name: Card deals (Pakistan, daily)
+# Reads bank card discounts once a day: each bank's public deals page (one job per bank, side by side),
+# plus HBL Konnect and Bank AL Habib pages. Writes data/live/cards/PK.json.
+on:
+  schedule: [{ cron: '41 21 * * *' }]   # 2:41 am Pakistan time
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: { group: card-deals, cancel-in-progress: false }
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        bank: [meezan, hbl, ubl, mcb, alfalah, askari, bop]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium > /dev/null
+      - run: python scraper/card_widgets.py ${{ matrix.bank }} 99 part-${{ matrix.bank }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: part-${{ matrix.bank }}, path: part-${{ matrix.bank }}.json, if-no-files-found: ignore, retention-days: 2 }
+  save:
+    needs: read
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium > /dev/null
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: part-* }
+        continue-on-error: true
+      - run: python scraper/cards.py parts
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live/cards || exit 0
+          git commit -q -m "card deals update" || exit 0
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && break; sleep 10; done
+          git push -q -f origin HEAD:gh-pages

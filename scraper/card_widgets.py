@@ -34,7 +34,8 @@ def open_city(pg, base, city):
     pg.goto(base, wait_until='domcontentloaded', timeout=45000)
     settle(pg, 3000)
     if pg.get_by_text('Search for your City').count():
-        pg.get_by_text(city, exact=True).first.click(timeout=8000)
+        c = pg.get_by_text(city, exact=True).first
+        c.wait_for(timeout=25000); c.click(timeout=8000)
     else:  # page remembered another city: open the city menu
         cur = pg.get_by_text(re.compile(r', Pakistan$')).first
         if city.lower() not in (cur.inner_text(timeout=5000) or '').lower():
@@ -108,7 +109,7 @@ def read_bank(br, sub, bank, max_cards=99):
                 names = card_names(pg)[:max_cards]
                 log(f'   {bank} {city}: {len(names)} cards')
                 for n in names:
-                    cid = f'{sub}-{slug(n)}'
+                    cid = f'w-{sub}-{slug(n)}'
                     if not any(c['id'] == cid for c in cards):
                         cards.append({'id': cid, 'bank': bank, 'name': n if bank.split()[0].lower() in n.lower() else f'{bank} {n}', 'source': base})
                     try:
@@ -152,7 +153,11 @@ def read_all(only=None, max_cards=99, budget_min=80):
 
 
 if __name__ == '__main__':
-    sys.path.insert(0, __import__('os').path.dirname(__file__))
+    # python scraper/card_widgets.py <bank|all> [maxCards] [out.json]
+    import json
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     c, d, ok = read_all(sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != 'all' else None,
                         int(sys.argv[2]) if len(sys.argv) > 2 else 99)
-    for x in d[:15]: log('  ', x)
+    if len(sys.argv) > 3 and d:
+        open(sys.argv[3], 'w').write(json.dumps({'ok': ok, 'cards': c, 'deals': d}, ensure_ascii=False))
+    for x in d[:5]: log('  ', x)
