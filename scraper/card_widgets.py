@@ -5,7 +5,9 @@ No keys or private APIs are used.
 read_all() -> (cards, deals) in the same shape as cards.py writes.
 Run alone for a test:  python scraper/card_widgets.py [bank] [maxCardsPerBank]
 """
-import re, sys, time
+import re, sys, time, json
+from datetime import date, timedelta
+from pathlib import Path
 from urllib.parse import urljoin
 
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
@@ -114,11 +116,41 @@ def parse_item(it):
     return (m.group(1) if m else it['href']), name, (max(pcts) if pcts else 0), upto
 
 
-def read_bank(br, sub, bank, max_cards=99):
+HOSTS = {'alfalah': ('https://alfalah-web-deals.peekaboo.guru/', 'https://www.bankalfalah.com/')}  # page at another address
+EXPIRY_FILE = Path(__file__).resolve().parent.parent / 'data' / 'live' / 'cards' / 'pk-expiry.json'
+MONTHS = 'january february march april may june july august september october november december'.split()
+
+
+def parse_expiry(text, today=None):
+    """Detail page of one place -> {card name (lower): 'YYYY-MM-DD'} from its offers."""
+    today = today or date.today()
+    out, best = {}, ''
+    for block in re.split(r'\n\s*\d{1,2}% off\s*\n', '\n' + text)[1:]:
+        block = block.split('Terms Applied')[0]
+        m = re.search(r'Expires\s+(?:on\s+)?([A-Za-z]+)\s+(\d{1,2}),?\s+(20\d\d)', block)
+        d = ''
+        if m and m.group(1).lower() in MONTHS:
+            d = date(int(m.group(3)), MONTHS.index(m.group(1).lower()) + 1, int(m.group(2))).isoformat()
+        else:
+            r = re.search(r'Expires in\s+(\d+|a|an)\s+(day|week|month|year)s?', block, re.I)
+            if r:
+                n = 1 if r.group(1) in ('a', 'an') else int(r.group(1))
+                d = (today + timedelta(days=n * {'day': 1, 'week': 7, 'month': 30, 'year': 365}[r.group(2).lower()])).isoformat()
+        if not d: continue
+        best = max(best, d)
+        for l in block.split('\n'):
+            l = l.strip()
+            if re.search(r'card', l, re.I) and not re.search(r'more cards|expires|available', l, re.I):
+                out[l.lower()] = d
+    if best: out['*'] = best  # cards hidden behind "+ 2 More Cards"
+    return out
+
+
+def read_bank(br, sub, bank, max_cards=99, t_end=None):
     from cards import category
-    base = f'https://{sub}-web.peekaboo.guru/'
-    ctx = br.new_context(user_agent=UA, viewport={'width': 1280, 'height': 2200})
-    cards, deals = [], {}
+    base, ref = HOSTS.get(sub, (f'https://{sub}-web.peekaboo.guru/', None))
+    ctx = br.new_context(user_agent=UA, viewport={'width': 1280, 'height': 2200}, extra_http_headers={'Referer': ref} if ref else None)
+    cards, deals, hrefs = [], {}, {}
     try:
         for city in CITIES:
             pg = ctx.new_page()
@@ -138,6 +170,7 @@ def read_bank(br, sub, bank, max_cards=99):
                     for it in got:
                         key, name, pct, upto = parse_item(it)
                         if not name or not pct: continue
+                        hrefs.setdefault(key, it['href'].split('?')[0])
                         d = deals.setdefault((cid, key), {
                             'card': cid, 'merchant': name, 'category': category(name), 'discount': pct,
                             'text': f"{'Up to ' if upto else ''}{pct}% off with this card", 'cities': [],
@@ -148,9 +181,39 @@ def read_bank(br, sub, bank, max_cards=99):
                 log(f'   {bank} {city} FAILED', str(e)[:150])
             finally:
                 pg.close()
+        expiry = add_expiry(ctx, sub, cards, deals, hrefs, t_end)
     finally:
         ctx.close()
-    return cards, list(deals.values())
+    return cards, list(deals.values()), expiry
+
+
+def add_expiry(ctx, sub, cards, deals, hrefs, t_end):
+    """Valid-till dates come from each place's own page. Pages are opened a few hundred a day and remembered,
+    so after a few days every deal has its date; a place is checked again after 7 days."""
+    try: cache = json.loads(EXPIRY_FILE.read_text())
+    except Exception: cache = {}
+    today = date.today().isoformat(); new = {}
+    old = lambda k: (cache.get(k) or {}).get('t', '') < (date.today() - timedelta(days=7)).isoformat()
+    todo = [k for k in hrefs if old(f'{sub}:{k}')]
+    log(f'   expiry: {len(hrefs) - len(todo)} places known, {len(todo)} to check')
+    pg = ctx.new_page()
+    for k in todo:
+        if (t_end and time.time() > t_end) or len(new) >= 600: break
+        try:
+            pg.goto(hrefs[k], wait_until='domcontentloaded', timeout=30000)
+            pg.get_by_text('Terms Applied').first.wait_for(timeout=12000)
+            new[f'{sub}:{k}'] = {'t': today, 'e': parse_expiry(pg.inner_text('body'))}
+        except Exception:
+            new[f'{sub}:{k}'] = {'t': today, 'e': {}}
+    pg.close()
+    log(f'   expiry: checked {len(new)} places')
+    cache.update(new)
+    names = {c['id']: c['name'].lower() for c in cards}
+    for (cid, key), d in deals.items():
+        e = (cache.get(f'{sub}:{key}') or {}).get('e') or {}
+        n = names.get(cid, '')
+        d['validTill'] = next((v for c, v in e.items() if c != '*' and (c in n or n.endswith(c))), e.get('*', ''))
+    return new
 
 
 def bank_name(sub):
@@ -165,27 +228,28 @@ def bank_name(sub):
 
 def read_all(only=None, max_cards=99, budget_min=80):
     from playwright.sync_api import sync_playwright
-    t0, cards, deals, ok = time.time(), [], [], []
+    t0, cards, deals, ok, expiry = time.time(), [], [], [], {}
     with sync_playwright() as p:
         br = p.chromium.launch(args=['--no-sandbox'])
         todo = [(only, bank_name(only))] if only else BANKS
         for sub, bank in todo:
             if time.time() - t0 > budget_min * 60:
                 log('   time budget used, skipping', bank); continue
-            c, d = read_bank(br, sub, bank, max_cards)
-            log(f'== {bank}: {len(c)} cards, {len(d)} discounts')
+            c, d, e = read_bank(br, sub, bank, max_cards, t_end=t0 + budget_min * 60)
+            log(f'== {bank}: {len(c)} cards, {len(d)} discounts, {sum(1 for x in d if x["validTill"])} with valid-till')
+            expiry.update(e)
             if d:
                 cards += c; deals += d; ok.append(sub)
         br.close()
-    return cards, deals, ok
+    return cards, deals, ok, expiry
 
 
 if __name__ == '__main__':
     # python scraper/card_widgets.py <bank|all> [maxCards] [out.json]
     import json
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    c, d, ok = read_all(sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != 'all' else None,
+    c, d, ok, ex = read_all(sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != 'all' else None,
                         int(sys.argv[2]) if len(sys.argv) > 2 else 99)
     if len(sys.argv) > 3 and d:
-        open(sys.argv[3], 'w').write(json.dumps({'ok': ok, 'cards': c, 'deals': d}, ensure_ascii=False))
+        open(sys.argv[3], 'w').write(json.dumps({'ok': ok, 'cards': c, 'deals': d, 'expiry': ex}, ensure_ascii=False))
     for x in d[:5]: log('  ', x)

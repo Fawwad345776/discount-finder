@@ -145,13 +145,20 @@ def bahl_platinum(page, known):
 
 def widget_parts(folder):
     """Results of card_widgets.py, one JSON per bank (from the daily card-deals workflow)."""
-    cards, deals, ok = [], [], []
+    cards, deals, ok, expiry = [], [], [], {}
     for f in sorted(Path(folder).glob('**/*.json')) if folder else []:
         try:
             j = json.loads(f.read_text())
-            cards += j['cards']; deals += j['deals']; ok += j['ok']
+            cards += j['cards']; deals += j['deals']; ok += j['ok']; expiry.update(j.get('expiry') or {})
         except Exception as e:
             log('   bad part', f, str(e)[:100])
+    if expiry:  # remember the valid-till dates read today
+        from card_widgets import EXPIRY_FILE
+        try: known = json.loads(EXPIRY_FILE.read_text())
+        except Exception: known = {}
+        known.update(expiry)
+        EXPIRY_FILE.write_text(json.dumps(known, separators=(',', ':')))
+        log(f'   valid-till dates known for {len(known)} places')
     return cards, deals, ok
 
 
