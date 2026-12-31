@@ -23,7 +23,7 @@ SOURCES = {
            dict(id='axis', bank='Axis Bank', card='Axis Bank Cards', url='https://grabdeals.axis.bank.in/allbrands', link=r'grabdeals\.axis\.bank\.in/brand/[a-z0-9-]+$', wait=2000),
            dict(id='rbl', bank='RBL Bank', card='RBL Bank Cards', url='https://www.rbl.bank.in/offers', link=r'rbl\.bank\.in/offers-and-promotions/[a-z0-9-]+$', wait=1500),
            dict(id='indusind', bank='IndusInd Bank', card='IndusInd Bank Cards', url='https://www.indusmoments.com/offers/search', link=r'indusmoments\.com/offers/(?!search)[^?#]+$', wait=1500),
-           dict(id='au', bank='AU Small Finance Bank', card='AU Bank Cards', url='https://offers.au.bank.in/', kind='textcards', marker='Claim Offer'),
+           dict(id='au', bank='AU Small Finance Bank', card='AU Bank Cards', url='https://offers.au.bank.in/', kind='textcards', marker='Claim Offer')],
     'SA': [dict(id='alrajhi', bank='Al Rajhi Bank', card='Al Rajhi Bank Cards', url='https://www.alrajhibank.com.sa/en/Personal/Discounts', link=r'alrajhibank\.com\.sa/en/Personal/Offers/(CardsOffers/Start-Right|mokafaaOffers)/[^#]+')],
     'KW': [dict(id='cbk', bank='CBK', card='CBK Cards', url='https://www.cbk.com/Promotions/Credit-Cards-Offers', link=r'cbk\.com/Promotions/[^#]+'),
            dict(id='kfh', bank='KFH', card='KFH Cards', url='https://www.kfh.com/en/home/Personal/Cards/Offers-Promotions.html', link=r'kfh\.com/en/home/Personal/Cards/(Offers-Promotions|Promotions)/[^#]+\.html')],
