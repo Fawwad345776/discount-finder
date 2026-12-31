@@ -10,5 +10,3 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install playwright && python -m playwright install --with-deps chromium
       - run: python scraper/probe_banks.py
-      - uses: actions/upload-artifact@v4
-        with: { name: probe, path: probe.json }
