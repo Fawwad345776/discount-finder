@@ -9,4 +9,4 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install -q playwright && python -m playwright install --with-deps chromium > /dev/null
-      - run: python scraper/probe_pk7.py
+      - run: python scraper/card_pk_sites.py /tmp/x.json
