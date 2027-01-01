@@ -80,9 +80,26 @@
   .empty{text-align:center;padding:50px 10px;color:var(--muted)}
   .empty b{display:block;font-size:2.4rem}
   footer{text-align:center;color:var(--muted);font-size:.82rem;padding:24px 0 34px}
+  .cd.tap{cursor:pointer}.cd .more{display:block;margin-top:6px;font-size:.8rem;font-weight:800;color:var(--accent,#ff5a36)}
+  .sheet{position:fixed;inset:0;background:rgba(15,18,30,.55);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+  .sheet[hidden]{display:none}
+  .sheetbox{background:#fff;width:100%;max-width:560px;max-height:88vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px 20px 28px;position:relative}
+  .sh-close{position:absolute;top:12px;right:12px;border:0;background:#f1f2f6;border-radius:50%;width:34px;height:34px;font-size:1rem;cursor:pointer}
+  .sh-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-right:36px}
+  .sh-top h2{margin:2px 0 4px;font-size:1.35rem}
+  .pct.big{position:static;font-size:1.05rem;padding:8px 12px;border-radius:12px;background:var(--accent,#ff5a36);color:#fff;font-weight:900;white-space:nowrap}
+  .sh-offer{font-size:1.02rem;margin:12px 0}
+  .sh-facts{list-style:none;padding:0;margin:0 0 8px;display:grid;gap:6px}
+  .sheetbox h4{margin:18px 0 8px;font-size:.95rem}
+  .sh-list{list-style:none;padding:0;margin:0;border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+  .sh-list li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--line)}
+  .sh-list li:first-child{border-top:0}.sh-list li.me{background:#fff3ef}
+  .sh-list small{color:var(--muted)}.sh-list a{font-weight:800;color:var(--accent,#ff5a36);white-space:nowrap;text-decoration:none}
+  .go.wide{display:block;text-align:center;margin-top:14px}
 </style>
 </head>
 <body>
+<div id="dealSheet" class="sheet" hidden><div class="sheetbox"><button class="sh-close" aria-label="Close">✕</button><div id="sheetBody"></div></div></div>
 <header><div class="wrap">
   <div class="top"><div class="logo"><i>%</i><span>Discount Finder<small>Offers & Deals</small></span></div></div>
   <h1>Every sale in your city,<br>in one place.</h1>
@@ -301,17 +318,50 @@ function renderCards(){
     .filter(d=>cat==='All'||d.category===cat)
     .filter(d=>!q||d.merchant.toLowerCase().includes(q));
   $('cardCount').textContent=`${list.length} discount${list.length===1?'':'s'} with ${card.name||'this card'}${city?' in '+$('city').value:''}`;
-  $('cardGrid').innerHTML=list.length?list.map(d=>`
-    <article class="deal cd">
+  cardList=list;
+  $('cardGrid').innerHTML=list.length?list.map((d,i)=>`
+    <article class="deal cd tap" data-i="${i}">
       <div class="pic"><b>${esc(d.merchant[0]||'?')}</b>${d.discount?`<span class="pct">${d.discount}% OFF</span>`:''}</div>
-      <div class="body"><span class="brand">${esc(card.bank||'')}</span><h3>${esc(d.merchant)}</h3><p>${esc(d.text)}</p>
+      <div class="body"><span class="brand">${esc((cardOf(d.card)||card).bank||'')}</span><h3>${esc(d.merchant)}</h3><p>${esc(d.text)}</p>
         <ul>${d.cap?`<li>💰 ${esc(d.cap)}</li>`:''}${d.days?`<li>📅 ${esc(d.days)}</li>`:''}${d.validTill?`<li>⏳ Valid till ${esc(new Date(d.validTill).toLocaleDateString())}</li>`:''}
           <li>📍 ${d.cities.includes('All')?'All cities':esc(d.cities.join(', '))}</li></ul>
-        <span class="src">💳 ${esc(card.name||'')} · ${esc(d.category)}</span></div>
+        <span class="src">💳 ${esc((cardOf(d.card)||card).name||'')} · ${esc(d.category)}</span><span class="more">Tap for full details ›</span></div>
       ${!d.url?'<div class="acts"><span class="src">Bank terms apply · show your card at payment</span></div>':`<div class="acts"><a class="go" href="${esc(d.url)}" target="_blank" rel="noopener">See on bank website ↗</a></div>`}
     </article>`).join(''):`<div class="empty"><b>💳</b>No discounts for this card${city?' in '+esc($('city').value):''} right now.</div>`;
 }
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{showView(b.dataset.v); if(b.dataset.v==='cards') renderCards();});
+// ---------- one card deal, full details (inside the app) ----------
+let cardList=[], places=null;
+const cardOf=id=>cardData&&cardData.cards.find(c=>c.id===id);
+const norm=s=>(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+async function openCardDeal(d){
+  const c=cardOf(d.card)||{}, fmt=v=>new Date(v).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});
+  const others=cardData.deals.filter(x=>norm(x.merchant)===norm(d.merchant)&&(cardOf(x.card)||{}).bank===c.bank)
+    .map(x=>({c:cardOf(x.card),x})).filter(o=>o.c).sort((a,b)=>b.x.discount-a.x.discount);
+  const draw=br=>{ $('sheetBody').innerHTML=`
+    <div class="sh-top"><div><span class="brand">${esc(c.bank||'')}</span><h2>${esc(d.merchant)}</h2><span class="src">${esc(d.category)}</span></div>
+      ${d.discount?`<span class="pct big">${d.discount}% OFF</span>`:''}</div>
+    <p class="sh-offer">${esc(d.text)}</p>
+    <ul class="sh-facts">
+      <li>💳 <b>${esc(c.name||'')}</b></li>
+      ${d.validTill?`<li>⏳ Valid till <b>${fmt(d.validTill)}</b></li>`:''}
+      ${d.cap?`<li>💰 ${esc(d.cap)}</li>`:''}${d.days?`<li>📅 ${esc(d.days)}</li>`:''}
+      <li>📍 ${d.cities.includes('All')?'All cities':esc(d.cities.join(', '))}</li>
+    </ul>
+    ${others.length>1?`<h4>All ${esc(c.bank)} cards at ${esc(d.merchant)}</h4><ul class="sh-list">${others.map(o=>`<li class="${o.x===d?'me':''}"><span>${esc(shortCard(o.c))}</span><b>${o.x.discount?o.x.discount+'%':esc(o.x.text)}</b></li>`).join('')}</ul>`:''}
+    ${br&&br.length?`<h4>Branches</h4><ul class="sh-list br">${br.map(b=>{const [n,a]=b.split(' — ');return `<li><span><b>${esc(n)}</b><br><small>${esc(a||'')}</small></span><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.merchant+' '+(a||n))}" target="_blank" rel="noopener">Map ↗</a></li>`;}).join('')}</ul>`:''}
+    <p class="note">Show your card at payment. Bank terms apply — discounts can change.</p>
+    ${d.url?`<a class="go wide" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(c.bank)} website ↗</a>`:''}`; };
+  draw(null); $('dealSheet').hidden=false; document.body.style.overflow='hidden';
+  if(d.place&&$('country').value==='PK'){
+    try{ if(!places) places=await (await fetch(`data/live/cards/pk-expiry.json?d=${new Date().toISOString().slice(0,10)}`)).json(); }catch(e){ places={}; }
+    if(!$('dealSheet').hidden) draw((places[d.place]||{}).b);
+  }
+}
+function closeSheet(){ $('dealSheet').hidden=true; document.body.style.overflow=''; }
+$('cardGrid').onclick=e=>{ if(e.target.closest('a')) return; const a=e.target.closest('[data-i]'); if(a) openCardDeal(cardList[+a.dataset.i]); };
+$('dealSheet').onclick=e=>{ if(e.target.id==='dealSheet'||e.target.closest('.sh-close')) closeSheet(); };
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeSheet(); });
 $('bankChips').onclick=e=>{const b=e.target.closest('[data-b]'); if(!b) return; selBank=b.dataset.b;
   pickCard((cardByBank[selBank]||[]).length>1?'all:'+selBank:cardByBank[selBank][0].id);};
 $('cardDrop').onchange=()=>{ if($('cardDrop').value) pickCard($('cardDrop').value); };

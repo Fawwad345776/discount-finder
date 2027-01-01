@@ -146,6 +146,19 @@ def parse_expiry(text, today=None):
     return out
 
 
+def parse_branches(text):
+    """'Branches' list on a place's page -> ['Dolmen Mall Clifton — Second Floor, Dolmen Mall, …', …]"""
+    t = text.split('Terms Applied')[-1]
+    if 'Branches' not in t: return []
+    t = t.split('Branches', 1)[1]
+    t = re.split(r'\n\s*(See All Branches|Socialize|Gallery|Consumer Reviews)\s*\n', t)[0]
+    lines = [l.strip() for l in t.split('\n') if l.strip() and not re.match(r'^(open now|closed|opens? .*|closes? .*|[a-z_]+)$', l.strip(), re.I)]
+    out = []
+    for i in range(0, len(lines) - 1, 2):
+        out.append(f'{lines[i]} — {lines[i + 1]}'[:160])
+    return out[:12]
+
+
 def read_bank(br, sub, bank, max_cards=99, t_end=None):
     from cards import category
     base, ref = HOSTS.get(sub, (f'https://{sub}-web.peekaboo.guru/', None))
@@ -208,7 +221,7 @@ def add_expiry(ctx, sub, cards, deals, hrefs, t_end):
     try: cache = json.loads(EXPIRY_FILE.read_text())
     except Exception: cache = {}
     today = date.today().isoformat(); new = {}
-    old = lambda k: (cache.get(k) or {}).get('t', '') < (date.today() - timedelta(days=7)).isoformat()
+    old = lambda k: (cache.get(k) or {}).get('t', '') < (date.today() - timedelta(days=7)).isoformat() or 'b' not in (cache.get(k) or {})
     todo = [k for k in hrefs if old(f'{sub}:{k}')]
     log(f'   expiry: {len(hrefs) - len(todo)} places known, {len(todo)} to check')
     pg = ctx.new_page()
@@ -217,7 +230,8 @@ def add_expiry(ctx, sub, cards, deals, hrefs, t_end):
         try:
             pg.goto(hrefs[k], wait_until='domcontentloaded', timeout=30000)
             pg.get_by_text('Terms Applied').first.wait_for(timeout=12000)
-            new[f'{sub}:{k}'] = {'t': today, 'e': parse_expiry(pg.inner_text('body'))}
+            body = pg.inner_text('body')
+            new[f'{sub}:{k}'] = {'t': today, 'e': parse_expiry(body), 'b': parse_branches(body)}
         except Exception:
             new[f'{sub}:{k}'] = {'t': today, 'e': {}}
     pg.close()
@@ -227,6 +241,7 @@ def add_expiry(ctx, sub, cards, deals, hrefs, t_end):
     for (cid, key), d in deals.items():
         e = (cache.get(f'{sub}:{key}') or {}).get('e') or {}
         n = names.get(cid, '')
+        d['place'] = f'{sub}:{key}'
         d['validTill'] = next((v for c, v in e.items() if c != '*' and (c in n or n.endswith(c))), e.get('*', ''))
     return new
 
