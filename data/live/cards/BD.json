@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T15:45:17.420642Z",
+"updatedAt": "2027-01-01T02:10:35.356728Z",
 "cards": [
 {
 "id": "bd-brac",
@@ -9,20 +9,6 @@
 }
 ],
 "deals": [
-{
-"card": "bd-brac",
-"merchant": "Saffron Dine",
-"category": "Other",
-"discount": 15,
-"text": "Offer: Enjoy 15% Flat Discount on full menu at Saffron Dine only with your BRAC Bank Cards!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bracbank.com/offers/flat-discount-saffron-dine"
-},
 {
 "card": "bd-brac",
 "merchant": "Raw Nation",

@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T15:55:58.521433Z",
+"updatedAt": "2027-01-01T02:18:24.890171Z",
 "cards": [
 {
 "id": "tr-bonus",
@@ -23,17 +23,31 @@
 "deals": [
 {
 "card": "tr-bonus",
-"merchant": "Market Alişveri̇şi̇ni̇ze 1.250 Tl, Bonusflaş İle Ödemeye 1.300 Tl Bonus!",
+"merchant": "Motorlu Taşitlar Vergi̇si̇'Ne Ücretsi̇z 3 Taksi̇t!",
 "category": "Other",
 "discount": 0,
-"text": "Market alişveri̇şi̇ni̇ze 1.250 tl, bonusflaş i̇le ödemeye 1.300 tl bonus!",
+"text": "Motorlu taşitlar vergi̇si̇'ne ücretsi̇z 3 taksi̇t!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanyalari"
+"validTill": "2027-01-31",
+"url": "https://www.bonus.com.tr/kampanyalar/motorlu-tasitlar-vergisi-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "Garanti Bbva Egitim Kampanyalari",
+"category": "Other",
+"discount": 0,
+"text": "Garanti̇ bbva pos'u olan okullarda peşi̇n ödemeleri̇ni̇ze fai̇zsi̇z 3 taksi̇t!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-31",
+"url": "https://www.bonus.com.tr/kampanyalar/garanti-bbva-egitim-kampanyalari"
 },
 {
 "card": "tr-bonus",
@@ -46,78 +60,8 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Bonus'A Özel Beyaz Eşya Ve Elektroni̇k Alişveri̇şleri̇ni̇ze 1.750 Tl Bonus!",
-"category": "Other",
-"discount": 0,
-"text": "Bonus'a özel beyaz eşya ve elektroni̇k alişveri̇şleri̇ni̇ze 1.750 tl bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-beyaz-esya-kampanyalari"
-},
-{
-"card": "tr-bonus",
-"merchant": "Seçi̇li̇ Okullarda Yapacağiniz Peşi̇n Okul Ödemeleri̇ni̇ze Ücretsi̇z 3 Taksi̇t!",
-"category": "Other",
-"discount": 0,
-"text": "Seçi̇li̇ okullarda yapacağiniz peşi̇n okul ödemeleri̇ni̇ze ücretsi̇z 3 taksi̇t!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-secili-okullar-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Troy Logolu Garanti̇ Bbva Kredi̇ Kartlarina Özel Akaryakit Harcamalariniza 250 Tl Bonus!",
-"category": "Other",
-"discount": 0,
-"text": "Troy logolu garanti̇ bbva kredi̇ kartlarina özel akaryakit harcamalariniza 250 tl bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-03",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-troy-akaryakit-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Garanti Bbva Egitim Kampanya",
-"category": "Other",
-"discount": 0,
-"text": "Garanti̇ bbva pos'u olan okullarda peşi̇n ödemeleri̇ni̇ze fai̇zsi̇z 4 taksi̇t!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/garanti-bbva-egitim-kampanya"
-},
-{
-"card": "tr-bonus",
-"merchant": "Troy Logolu Garanti̇ Bbva Bi̇reysel Kartlarda 2.000 Tl - 1.000.000 Tl Arasi Dijital.Gib.Gov.Tr'Den Yapilan Geli̇r Vergi̇",
-"category": "Other",
-"discount": 0,
-"text": "Troy logolu garanti̇ bbva bi̇reysel kartlarda 2.000 tl - 1.000.000 tl arasi dijital.gib.gov.tr'den yapilan geli̇r vergi̇si̇ ödemeleri̇ni̇ze 4 taksi̇t!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-troy-vergi-kampanyasi"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanyasi"
 },
 {
 "card": "tr-bonus",
@@ -130,36 +74,8 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-giyim-canta-kampanya"
-},
-{
-"card": "tr-bonus",
-"merchant": "2.000 Tl - 1.000.000 Tl Arasi Dijital.Gib.Gov.Tr'Den Yapilan Geli̇r Vergi̇si̇ Ödemeleri̇ni̇ze 3 Taksi̇t!",
-"category": "Other",
-"discount": 0,
-"text": "2.000 tl - 1.000.000 tl arasi dijital.gib.gov.tr'den yapilan geli̇r vergi̇si̇ ödemeleri̇ni̇ze 3 taksi̇t!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-vergi-taksit-kampanya"
-},
-{
-"card": "tr-bonus",
-"merchant": "Mobi̇lya Alişveri̇şi̇ni̇ze 2.000 Tl, Mobi̇l Temassiz Veya Qr İle Ödemeye 2.050 Tl Bonus!",
-"category": "Other",
-"discount": 0,
-"text": "Mobi̇lya alişveri̇şi̇ni̇ze 2.000 tl, mobi̇l temassiz veya qr i̇le ödemeye 2.050 tl bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-mobilya-alisveris-kampanyalari"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-giyim-canta-kampanyasi"
 },
 {
 "card": "tr-bonus",
@@ -172,50 +88,78 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-eticaret-gp-kampanyalari"
+"validTill": "2027-02-19",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-eticaret-gp-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "E-Ti̇caret Alişveri̇şleri̇ne 1.250 Tl Bonus!",
+"merchant": "Bonus'A Özel Beyaz Eşya Ve Elektroni̇k Alişveri̇şleri̇ni̇ze 1.750 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "E-ti̇caret alişveri̇şleri̇ne 1.250 tl bonus!",
+"text": "Bonus'a özel beyaz eşya ve elektroni̇k alişveri̇şleri̇ni̇ze 1.750 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-eticaret-kampanyalari"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-beyaz-esya-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Doğalgaz Faturasi Ödemeleri̇ne 3 Taksi̇t!",
+"merchant": "Market Alişveri̇şleri̇ni̇ze 1.000 Tl, Bonusflaş İle Ödemeleri̇ni̇ze 1.100 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Doğalgaz faturasi ödemeleri̇ne 3 taksi̇t!",
+"text": "Market alişveri̇şleri̇ni̇ze 1.000 tl, bonusflaş i̇le ödemeleri̇ni̇ze 1.100 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-dogalgaz-taksit-kampanyalari"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Restoran Harcamalariniza 500 Tl, Mobi̇l Temassiz Veya Qr İle Ödemeye 600 Tl Bonus!",
+"merchant": "2.000 Tl - 1.000.000 Tl Arasi Dijital.Gib.Gov.Tr'Den Yapilan Geli̇r Vergi̇si̇ Ödemeleri̇ni̇ze 3 Taksi̇t!",
 "category": "Other",
 "discount": 0,
-"text": "Restoran harcamalariniza 500 tl, mobi̇l temassiz veya qr i̇le ödemeye 600 tl bonus!",
+"text": "2.000 tl - 1.000.000 tl arasi dijital.gib.gov.tr'den yapilan geli̇r vergi̇si̇ ödemeleri̇ni̇ze 3 taksi̇t!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-restoran-bf-kampanyalari"
+"validTill": "2027-01-31",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-vergi-taksit-kampanyalari"
+},
+{
+"card": "tr-bonus",
+"merchant": "1.000.000 Tl - 5.000.000 Tl Arasi Dijital.Gib.Gov.Tr'Den Yapilan Geli̇r Vergi̇si̇ Ödemeleri̇ni̇ze Ücretsi̇z 2 Taksi̇t!",
+"category": "Other",
+"discount": 0,
+"text": "1.000.000 tl - 5.000.000 tl arasi dijital.gib.gov.tr'den yapilan geli̇r vergi̇si̇ ödemeleri̇ni̇ze ücretsi̇z 2 taksi̇t!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-31",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-gelir-vergisi-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "Mobi̇lya Alişveri̇şi̇ni̇ze 2.000 Tl, Mobi̇l Temassiz Veya Qr İle Ödemeye 2.050 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Mobi̇lya alişveri̇şi̇ni̇ze 2.000 tl, mobi̇l temassiz veya qr i̇le ödemeye 2.050 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-mobilya-alisveris-kampanya"
 },
 {
 "card": "tr-bonus",
@@ -228,78 +172,36 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-hastane-eczane-kampanyalari"
+"validTill": "2027-01-31",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-hastane-eczane-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Yapi Market Ve Isitma-Soğutmada 1.500 Tl Bonus!",
+"merchant": "Otomoti̇v, Lasti̇k, Bakim Ve Yedek Parça Alişveri̇şi̇ni̇ze 600 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Yapi market ve isitma-soğutmada 1.500 tl bonus!",
+"text": "Otomoti̇v, lasti̇k, bakim ve yedek parça alişveri̇şi̇ni̇ze 600 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-yapi-market-kampanyasi"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-otomotiv-lastik-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus Parkorman'Da %10 Bonus!",
-"category": "Other",
-"discount": 10,
-"text": "Bonus parkorman'da %10 bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-parkorman-eglence-kampanyalari"
-},
-{
-"card": "tr-bonus",
-"merchant": "Bonus İle Yurt Dişi Alişveri̇şleri̇ni̇ze 1.250 Tl Bonus!",
+"merchant": "Restoran Harcamalariniza 500 Tl, Mobi̇l Temassiz Veya Qr İle Ödemeye 600 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus i̇le yurt dişi alişveri̇şleri̇ni̇ze 1.250 tl bonus!",
+"text": "Restoran harcamalariniza 500 tl, mobi̇l temassiz veya qr i̇le ödemeye 600 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-09",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-yurt-disi-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Bonus İle Yurt Dişi İnternet Alişveri̇şi̇ni̇ze 250 Tl Bonus!",
-"category": "Other",
-"discount": 0,
-"text": "Bonus i̇le yurt dişi i̇nternet alişveri̇şi̇ni̇ze 250 tl bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-09",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-internet-kampanyalari"
-},
-{
-"card": "tr-bonus",
-"merchant": "Bonus İle Yurt Dişi Alişveri̇şi̇ni̇ze 500 Tl Bonus!",
-"category": "Other",
-"discount": 0,
-"text": "Bonus i̇le yurt dişi alişveri̇şi̇ni̇ze 500 tl bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-09",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-bf-kampanyalari"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-restoran-bf-kampanya"
 },
 {
 "card": "tr-bonus",
@@ -312,22 +214,50 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-09",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-duty-free-kampanyasi"
+"validTill": "2027-03-11",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-duty-free-kampanyalari"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus Platinum'La İlk İnternet Alişveri̇şi̇ni̇ze 150 Tl Bonus!",
+"merchant": "Bonus İle Yurt Dişi Alişveri̇şleri̇ni̇ze 1.250 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus platinum'la i̇lk i̇nternet alişveri̇şi̇ni̇ze 150 tl bonus!",
+"text": "Bonus i̇le yurt dişi alişveri̇şleri̇ni̇ze 1.250 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-platinum-eticaret-kampanyasi"
+"validTill": "2027-03-11",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-yurt-disi-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "Bonus İle Yurt Dişi Alişveri̇şi̇ni̇ze 500 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Bonus i̇le yurt dişi alişveri̇şi̇ni̇ze 500 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-11",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-bf-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "Bonus İle Yurt Dişi İnternet Alişveri̇şi̇ni̇ze 250 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Bonus i̇le yurt dişi i̇nternet alişveri̇şi̇ni̇ze 250 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-11",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-internet-kampanya"
 },
 {
 "card": "tr-bonus",
@@ -340,78 +270,78 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-platinum-restoran-kampanya"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-platinum-restoran-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus'Tan Gençlere Özel Open English'Te 1.000 Tl Bonus!",
+"merchant": "Bonus Platinum'La İlk İnternet Alişveri̇şi̇ni̇ze 150 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus'tan gençlere özel open english'te 1.000 tl bonus!",
+"text": "Bonus platinum'la i̇lk i̇nternet alişveri̇şi̇ni̇ze 150 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-open-english-kampanya"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-platinum-eticaret-kampanyalari"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus'Tan Gençlere Özel Mi̇gros Hemen'De 400 Tl Bonus!",
+"merchant": "Seçi̇li̇ Okullarda Yapacağiniz Peşi̇n Okul Ödemeleri̇ni̇ze Ücretsi̇z 3 Taksi̇t!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus'tan gençlere özel mi̇gros hemen'de 400 tl bonus!",
+"text": "Seçi̇li̇ okullarda yapacağiniz peşi̇n okul ödemeleri̇ni̇ze ücretsi̇z 3 taksi̇t!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/migros-hemen-gp-kampanyalari"
+"validTill": "2027-01-31",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-secili-okullar-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus'Tan Gençlere Özel Starbucks'Ta 300 Tl Bonus!",
+"merchant": "Doğalgaz Faturasi Ödemeleri̇ne 3 Taksi̇t!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus'tan gençlere özel starbucks'ta 300 tl bonus!",
+"text": "Doğalgaz faturasi ödemeleri̇ne 3 taksi̇t!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-starbucks-kampanyalari"
+"validTill": "2027-01-31",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-dogalgaz-taksit-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus'Tan Gençlere Özel Domi̇no'S'Ta 400 Tl Bonus!",
+"merchant": "Bonus Parkorman'Da %10 Bonus!",
 "category": "Other",
-"discount": 0,
-"text": "Bonus'tan gençlere özel domi̇no's'ta 400 tl bonus!",
+"discount": 10,
+"text": "Bonus parkorman'da %10 bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-dominos-kampanyalari"
+"validTill": "2027-03-04",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-parkorman-eglence-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus'Tan Gençlere Özel Coffy'De 300 Tl Bonus!",
+"merchant": "Veteri̇ner Ve Petshop Alişveri̇şleri̇ni̇ze Özel 200 Tl Bonus!",
 "category": "Other",
-"discount": 0,
-"text": "Bonus'tan gençlere özel coffy'de 300 tl bonus!",
+"discount": 10,
+"text": "1 - 31 Ocak tarihleri arasında her 750 TL ve üzeri Veteriner ve Petshop harcamanıza %10, toplam 200 TL bonus verilecektir.",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-coffy-kampanyasi"
+"validTill": "2027-03-04",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-veteriner-petshop-kampanyalari"
 },
 {
 "card": "tr-bonus",
@@ -424,22 +354,22 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-giyim-kampanyasi"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-giyim-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus Genç'Le Kirtasi̇ye Harcamalarina Toplam 500 Tl Bonus!",
+"merchant": "Bonus Genç'Le, Oyun Harcamalarindan Toplam 500 Tl Bonus Kazan!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus genç'le kirtasi̇ye harcamalarina toplam 500 tl bonus!",
+"text": "Bonus genç'le, oyun harcamalarindan toplam 500 tl bonus kazan!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-kirtasiye-kampanya"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanya"
 },
 {
 "card": "tr-bonus",
@@ -452,8 +382,22 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-market-kampanya"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-market-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "Bonus Genç'Le Kirtasi̇ye Harcamalarina Toplam 500 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Bonus genç'le kirtasi̇ye harcamalarina toplam 500 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-kirtasiye-kampanyasi"
 },
 {
 "card": "tr-bonus",
@@ -466,8 +410,8 @@
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-restoran-kampanyalari"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-restoran-kampanya"
 },
 {
 "card": "tr-bonus",
@@ -482,104 +426,6 @@
 "days": "",
 "validTill": "2027-10-01",
 "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-indirim-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "İlk Bonus Kartin Bjk Bonus Olsun 1.000 Tl Bonus Kazan!",
-"category": "Other",
-"discount": 0,
-"text": "İlk bonus kartin bjk bonus olsun 1.000 tl bonus kazan!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-24",
-"url": "https://www.bonus.com.tr/kampanyalar/bjk-bonus-basvuru-kampanya"
-},
-{
-"card": "tr-bonus",
-"merchant": "İlk Bonus Kartin Fenerbahçe Bonus Olsun 1.000 Tl Bonus Kazan!",
-"category": "Other",
-"discount": 0,
-"text": "İlk bonus kartin fenerbahçe bonus olsun 1.000 tl bonus kazan!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-24",
-"url": "https://www.bonus.com.tr/kampanyalar/fenerbahce-bonus-basvuru-kampanyalari"
-},
-{
-"card": "tr-bonus",
-"merchant": "İlk Bonus Kartin Trabzonspor Bonus Olsun 1.000 Tl Bonus Kazan!",
-"category": "Other",
-"discount": 0,
-"text": "İlk bonus kartin trabzonspor bonus olsun 1.000 tl bonus kazan!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-24",
-"url": "https://www.bonus.com.tr/kampanyalar/trabzonspor-bonus-basvuru-kampanya"
-},
-{
-"card": "tr-bonus",
-"merchant": "Fenerbahçe Sk Spor Okullari'Nda %10 İndi̇ri̇m!",
-"category": "Other",
-"discount": 10,
-"text": "Fenerbahçe sk spor okullari'nda %10 i̇ndi̇ri̇m!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/fenerbahce-sk-indirim-kampanya"
-},
-{
-"card": "tr-bonus",
-"merchant": "Fenerbahçe Bonus'La Fenerbahçe Futbol Maçlarinda Önceli̇kli̇ Bi̇let Hakki!",
-"category": "Other",
-"discount": 0,
-"text": "Fenerbahçe bonus'la fenerbahçe futbol maçlarinda önceli̇kli̇ bi̇let hakki!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/fenerbahce-bonus-bilet-kampanyalari"
-},
-{
-"card": "tr-bonus",
-"merchant": "Fenerium Mağazalarinda Ve Fenerium.Com'Da %10 İndi̇ri̇m!",
-"category": "Other",
-"discount": 10,
-"text": "Fenerium mağazalarinda ve fenerium.com'da %10 i̇ndi̇ri̇m!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/fenerium-spor-indirim-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Fenerbahçe Sk Serkan Acar Resort & Sports Topuk Yaylasi'Nda %10 İndi̇ri̇m!",
-"category": "Travel",
-"discount": 10,
-"text": "Fenerbahçe sk serkan acar resort & sports topuk yaylasi'nda %10 i̇ndi̇ri̇m!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/fenerbahce-sk-indirim-kampanyalari"
 },
 {
 "card": "tr-bonus",
@@ -653,20 +499,6 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonusunuzu Trendyol'Da Harcama İmkani!",
-"category": "Other",
-"discount": 0,
-"text": "Bonusunuzu trendyol'da harcama i̇mkani!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/trendyol-eticaret-bonus-kampanyasi"
-},
-{
-"card": "tr-bonus",
 "merchant": "Hepsi̇burada'Da Peşi̇n Fi̇yatina 6'Ya Varan Taksi̇t Firsati!",
 "category": "Other",
 "discount": 0,
@@ -709,20 +541,6 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Yurt Dişindaki̇ Otellerde %10 Naki̇t İade!",
-"category": "Other",
-"discount": 10,
-"text": "Yurt dişindaki̇ otellerde %10 naki̇t i̇ade!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/mastercard-nakit-iade-kampanyasi"
-},
-{
-"card": "tr-bonus",
 "merchant": "Bonuslarinizi Online Alişveri̇şleri̇ni̇zde De Kullanin!",
 "category": "Other",
 "discount": 0,
@@ -734,20 +552,6 @@
 "days": "",
 "validTill": "",
 "url": "https://www.bonus.com.tr/kampanyalar/bonus-online-alisveris-listesi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Seçi̇li̇ Okullarda +Taksi̇t Firsati!",
-"category": "Other",
-"discount": 0,
-"text": "Seçi̇li̇ okullarda +taksi̇t firsati!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/secili-okullarda-taksit-kampanyasi"
 },
 {
 "card": "tr-bonus",
@@ -807,325 +611,535 @@
 },
 {
 "card": "tr-bonus",
-"merchant": "Troy Bonus İle E-Ti̇caret Harcamalarina 1.000 Tl'Ye Varan Bonus!",
+"merchant": "Network'Te 6 Taksi̇t!",
 "category": "Other",
 "discount": 0,
-"text": "Troy bonus i̇le e-ti̇caret harcamalarina 1.000 tl'ye varan bonus!",
+"text": "Network'te 6 taksi̇t!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-17",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-troy-eticaret-kampanyasi"
+"validTill": "2027-12-31",
+"url": "https://www.bonus.com.tr/kampanyalar/network-giyim-taksit-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Troy Logolu Bonus İle Si̇gorta İşlemleri̇ni̇ze 1.000 Tl Bonus!",
+"merchant": "Divarese'De 6 Taksi̇t!",
 "category": "Other",
 "discount": 0,
-"text": "Troy logolu bonus i̇le si̇gorta i̇şlemleri̇ni̇ze 1.000 tl bonus!",
+"text": "Divarese'de 6 taksi̇t!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-troy-sigorta-kampanyasi"
+"validTill": "2027-12-31",
+"url": "https://www.bonus.com.tr/kampanyalar/divarese-giyim-taksit-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Mef Üni̇versi̇tesi̇ Yemekhaneleri̇nde %25 Bonus!",
-"category": "Other",
-"discount": 25,
-"text": "Mef üni̇versi̇tesi̇ yemekhaneleri̇nde %25 bonus!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-01-31",
-"url": "https://www.bonus.com.tr/kampanyalar/bonus-mef-universitesi-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Mastercard Logolu Kredi̇ Kartlarnda Özel Trendyol'Da 3.000 Tl'Ye Varan İndi̇ri̇m Firsati!",
+"merchant": "Beymen Club'Da 6 Taksi̇t!",
 "category": "Other",
 "discount": 0,
-"text": "Mastercard logolu kredi̇ kartlarnda özel trendyol'da 3.000 tl'ye varan i̇ndi̇ri̇m firsati!",
+"text": "Beymen club'da 6 taksi̇t!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/mastercard-trendyol-indirim-kampanyasi"
+"validTill": "2027-12-31",
+"url": "https://www.bonus.com.tr/kampanyalar/beymen-club-taksit-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Mi̇gros'Ta 1.000 Tl Bonus Firsati!",
+"merchant": "Petrol Ofi̇si̇'Nde 500 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Mi̇gros'ta 1.000 tl bonus firsati!",
+"text": "Petrol ofi̇si̇'nde 500 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-16",
-"url": "https://www.bonus.com.tr/kampanyalar/migros-market-bonus-kampanyasi"
+"validTill": "2027-03-23",
+"url": "https://www.bonus.com.tr/kampanyalar/petrol-ofisi-bonus-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Yil Sonuna Kadar Troy Logolu Bonus İle Market Alişveri̇şleri̇nde 400 Tl Bonus!",
+"merchant": "Petrol Ofi̇si̇'Nde Mobi̇l Veya Qr İle Ödemeye Ekstra 50 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Yil sonuna kadar troy logolu bonus i̇le market alişveri̇şleri̇nde 400 tl bonus!",
+"text": "Petrol ofi̇si̇'nde mobi̇l veya qr i̇le ödemeye ekstra 50 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-04",
-"url": "https://www.bonus.com.tr/kampanyalar/troy-market-bf-kampanyasi"
+"validTill": "2027-03-23",
+"url": "https://www.bonus.com.tr/kampanyalar/petrol-ofisi-qr-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Starbucks®'Ta Garanti̇pay İle 200 Tl’Ye Varan Bonus Ve 150 Yildiz'A Varan Firsat!",
+"merchant": "E-Ti̇caret Alişveri̇şleri̇ne 1.250 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Starbucks®'ta garanti̇pay i̇le 200 tl’ye varan bonus ve 150 yildiz'a varan firsat!",
+"text": "E-ti̇caret alişveri̇şleri̇ne 1.250 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-03",
-"url": "https://www.bonus.com.tr/kampanyalar/starbucks-restoran-bonus-kampanyasi"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-eticaret-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Altinyildiz Classics'Te Takim Elbi̇se Alişveri̇şleri̇nde +%10 İndi̇ri̇m!",
-"category": "Other",
-"discount": 10,
-"text": "Altinyildiz classics'te takim elbi̇se alişveri̇şleri̇nde +%10 i̇ndi̇ri̇m!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-indirim-kampanyasi"
-},
-{
-"card": "tr-bonus",
-"merchant": "Lee & Wrangler & Dockers'Ta 7.500 Tl Ve Üzeri̇ Alişveri̇şe 500 Tl Bonus!",
+"merchant": "Bath&Body Works'Te 3.000 Tl Ve Üzeri̇ Alişveri̇şe 300 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Lee & wrangler & dockers'ta 7.500 tl ve üzeri̇ alişveri̇şe 500 tl bonus!",
+"text": "Bath&body works'te 3.000 tl ve üzeri̇ alişveri̇şe 300 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-19",
-"url": "https://www.bonus.com.tr/kampanyalar/lee-wrangler-dockers-kampanyalari"
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/bathandbodyworks-kozmetik-bf-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Lee & Wrangler & Dockers'Ta 3.500 Tl Ve Üzeri̇ne Tüm İndi̇ri̇mlere Ek +%15 İndi̇ri̇m!",
+"merchant": "Yapi Market Ve Isitma-Soğutmada 1.500 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Yapi market ve isitma-soğutmada 1.500 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-yapi-market-kampanyalari"
+},
+{
+"card": "tr-bonus",
+"merchant": "Avva'Da 10.000 Tl Ve Üzeri̇ Alişveri̇şe 800 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Avva'da 10.000 tl ve üzeri̇ alişveri̇şe 800 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/avva-bf-giyim-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "Www.Avva.Com.Tr'De 500 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Www.avva.com.tr'de 500 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/avva-gp-giyim-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "Si̇ze Özel! Uber Eats, Trendyol Go Ve Geti̇ryemek By Uber Eats Yemek Si̇pari̇şleri̇ni̇zde %15 Bonus Ayricaliği!",
 "category": "Other",
 "discount": 15,
-"text": "Lee & wrangler & dockers'ta 3.500 tl ve üzeri̇ne tüm i̇ndi̇ri̇mlere ek +%15 i̇ndi̇ri̇m!",
+"text": "Si̇ze özel! uber eats, trendyol go ve geti̇ryemek by uber eats yemek si̇pari̇şleri̇ni̇zde %15 bonus ayricaliği!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/lee-wrangler-dockers-kampanyasi"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/ubereats-trendyolgo-getiryemek-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Garanti Bbva Egitim Kampanyasi",
+"merchant": "Shell Recharge'Da 600 Tl Ve Üzeri̇ Alişveri̇şe %50 Bonus!",
 "category": "Other",
-"discount": 0,
-"text": "Garanti̇ bbva pos'u olan okullarda peşi̇n ödemeleri̇ni̇ze fai̇zsi̇z 3 taksi̇t!",
+"discount": 50,
+"text": "Shell recharge'da 600 tl ve üzeri̇ alişveri̇şe %50 bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/garanti-bbva-egitim-kampanyasi"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyalari"
 },
 {
 "card": "tr-bonus",
-"merchant": "N11'De 500 Tl'Ye Varan N11 Bonus!",
+"merchant": "Www.Pierrecardin.Com.Tr'De Garanti̇pay'Le 600 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "N11'de 500 tl'ye varan n11 bonus!",
+"text": "Www.pierrecardin.com.tr'de garanti̇pay'le 600 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-28",
-"url": "https://www.bonus.com.tr/kampanyalar/n11-eticaret-bonus-kampanyasi"
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/pierrecardin-com-tr-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Budget Arac Kiralama Kampanyasi",
+"merchant": "Uspoloassn.Com'Da Garanti̇pay'Le 500 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Garanti̇ bbva bonusflaş üyeleri̇ne sene sonuna özel sabi̇t fi̇yatla araç ki̇ralama firsati!",
+"text": "Uspoloassn.com'da garanti̇pay'le 500 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/budget-arac-kiralama-kampanyasi"
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/uspoloassn-gp-giyim-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus Çarşi Yataş Bedding'De Yapacağiniz Tek Seferde 4.000 Tl Ve Üzeri̇ Alişveri̇şi̇ni̇ze 750 Tl Bonus!",
+"merchant": "Enterprise'Da Hyundai Tucson Otomati̇k 2.490 Tl'Den Ki̇ralama!",
+"category": "Other",
+"discount": 30,
+"text": "Kampanya dahilinde liste fiyatı üzerinden %30 indirim kampanyası 31.12.2027 tarihine kadar tüm Türkiye'deki ofislerimizde online kiralamalarda geçerlidir.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-12-31",
+"url": "https://www.bonus.com.tr/kampanyalar/enterprise-hyundai-bayon-kampanyalari"
+},
+{
+"card": "tr-bonus",
+"merchant": "Ki̇p'Te 6.500 Tl Ve Üzeri̇ Alişveri̇şlerde 650 Tl Ki̇p Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus çarşi yataş bedding'de yapacağiniz tek seferde 4.000 tl ve üzeri̇ alişveri̇şi̇ni̇ze 750 tl bonus!",
+"text": "Ki̇p'te 6.500 tl ve üzeri̇ alişveri̇şlerde 650 tl ki̇p bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
 "validTill": "2027-03-01",
-"url": "https://www.bonus.com.tr/kampanyalar/yatas-bedding-bonus-kampanyasi"
+"url": "https://www.bonus.com.tr/kampanyalar/kip-giyim-bf-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Bonus Çarşi Hizli Çi̇çek'Te 1.500 Tl Ve Üzeri̇ Alişveri̇şe 250 Tl Bonus Firsati!",
+"merchant": "Ramsey'De 8.500 Tl Ve Üzeri̇ Alişveri̇şlerde 850 Tl Ramsey Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Bonus çarşi hizli çi̇çek'te 1.500 tl ve üzeri̇ alişveri̇şe 250 tl bonus firsati!",
+"text": "Ramsey'de 8.500 tl ve üzeri̇ alişveri̇şlerde 850 tl ramsey bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-06",
-"url": "https://www.bonus.com.tr/kampanyalar/hizli-cicek-bonus-kampanyasi"
+"validTill": "2027-03-01",
+"url": "https://www.bonus.com.tr/kampanyalar/ramsey-bf-giyim-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Boyner'De 7.500 Tl Ve Üzeri̇ Alişveri̇şe 1.000 Tl Boyner Bonus!",
+"merchant": "Deri̇mod'Da 7.500 Tl Ve Üzeri̇ Alişveri̇şe 750 Tl Deri̇mod Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Boyner'de 7.500 tl ve üzeri̇ alişveri̇şe 1.000 tl boyner bonus!",
+"text": "Deri̇mod'da 7.500 tl ve üzeri̇ alişveri̇şe 750 tl deri̇mod bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-01-15",
-"url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-bf-kampanyalari"
+"validTill": "2027-03-01",
+"url": "https://www.bonus.com.tr/kampanyalar/derimod-giyim-bf-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Beymen.Com'Da 50.000 Tl Ve Üzeri̇ Alişveri̇şleri̇ni̇zde 1.000 Tl Bonus!",
+"merchant": "Bonus Çarşi Defacto'Da 2.500 Tl'Ye 500 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Beymen.com'da 50.000 tl ve üzeri̇ alişveri̇şleri̇ni̇zde 1.000 tl bonus!",
+"text": "Bonus çarşi defacto'da 2.500 tl'ye 500 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-16",
-"url": "https://www.bonus.com.tr/kampanyalar/beymen-gp-giyim-kampanyasi"
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-carsi-defacto-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Beymen'De 75.000 Tl Ve Üzeri̇ Alişveri̇şe 5.000 Tl Beymen Bonus!",
+"merchant": "Defacto'Da 5.000 Tl Ve Üzeri̇ Mobi̇l Temassiz & Qr İle Yapilan Alişveri̇şi̇ni̇ze 150 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Beymen'de 75.000 tl ve üzeri̇ alişveri̇şe 5.000 tl beymen bonus!",
+"text": "Defacto'da 5.000 tl ve üzeri̇ mobi̇l temassiz & qr i̇le yapilan alişveri̇şi̇ni̇ze 150 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-01",
-"url": "https://www.bonus.com.tr/kampanyalar/beymen-bf-giyim-kampanya"
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/defacto-bonus-odeme-kampanyasi"
 },
 {
 "card": "tr-bonus",
-"merchant": "Beymen Beauty Studio'Da 5.000 Tl Ve Üzeri̇ Alişveri̇şe 750 Tl Bonus!",
-"category": "Beauty",
+"merchant": "Defacto.Com'Da Garanti̇pay'Le 3.000 Tl'Ye 500 Tl Bonus!",
+"category": "Other",
 "discount": 0,
-"text": "Beymen beauty studio'da 5.000 tl ve üzeri̇ alişveri̇şe 750 tl bonus!",
+"text": "Defacto.com'da garanti̇pay'le 3.000 tl'ye 500 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-24",
-"url": "https://www.bonus.com.tr/kampanyalar/beymen-beauty-studio-kampanyasi"
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/defacto-com-tr-kampanyalari"
 },
 {
 "card": "tr-bonus",
-"merchant": "Lazzoni̇ Mobi̇lya'Da Peşi̇n Fi̇yatina 6 Taksi̇t Firsati!",
+"merchant": "Defacto'Da 4.500 Tl Ve Üzeri̇ Alişveri̇şe 450 Tl Defacto Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Lazzoni̇ mobi̇lya'da peşi̇n fi̇yatina 6 taksi̇t firsati!",
+"text": "Defacto'da 4.500 tl ve üzeri̇ alişveri̇şe 450 tl defacto bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-01",
+"url": "https://www.bonus.com.tr/kampanyalar/defacto-bf-giyim-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "Karaca Grup'Ta 1.000 Tl'Ye Varan Karaca Grup Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Karaca grup'ta 1.000 tl'ye varan karaca grup bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/karaca-grup-bonus-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "Uber Eats Trendyol Go Ve Geti̇ryemek By Uber Eats Yemek Si̇pari̇şleri̇ni̇zde 300 Tl Bonus Ayricaliği!",
+"category": "Other",
+"discount": 0,
+"text": "Uber eats trendyol go ve geti̇ryemek by uber eats yemek si̇pari̇şleri̇ni̇zde 300 tl bonus ayricaliği!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/trendyol-go-bonus-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "Defacto'Da Gi̇yi̇m Alişveri̇şleri̇ni̇zde Geçerli̇, 2.500 Tl Ve Üzeri̇ Alişveri̇şlerde 500 Tl İndi̇ri̇m!",
+"category": "Other",
+"discount": 5,
+"text": "Yeni üyelere özel ilk siparişinde tüm indirimlere ek %5 indirim!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
 "validTill": "2027-01-31",
-"url": "https://www.bonus.com.tr/kampanyalar/lazzoni-mobilya-taksit-kampanyasi"
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-defacto-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Pttavm'De Garanti̇ Bbva Troy 1.000 Tl'Ye Varan İndi̇ri̇m Firsati!",
+"merchant": "Seçi̇li̇ Okullarda +Taksi̇t Firsati!",
 "category": "Other",
 "discount": 0,
-"text": "Pttavm'de garanti̇ bbva troy 1.000 tl'ye varan i̇ndi̇ri̇m firsati!",
+"text": "Seçi̇li̇ okullarda +taksi̇t firsati!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.bonus.com.tr/kampanyalar/troy-pttavm-indirim-kampanyasi"
+"validTill": "2027-01-31",
+"url": "https://www.bonus.com.tr/kampanyalar/secili-okullarda-taksit-kampanya"
 },
 {
 "card": "tr-bonus",
-"merchant": "Efor Gi̇yi̇m'De 12.500 Tl'Ye 1.000 Tl Efor Bonus Firsati!",
+"merchant": "Bonus'Tan Gençlere Özel Coffy'De 300 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Efor gi̇yi̇m'de 12.500 tl'ye 1.000 tl efor bonus firsati!",
+"text": "Bonus'tan gençlere özel coffy'de 300 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-02-16",
-"url": "https://www.bonus.com.tr/kampanyalar/efor-giyim-bonus-kampanyasi"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-coffy-kampanyalari"
 },
 {
 "card": "tr-bonus",
-"merchant": "Converse'Te 5.000 Tl Ve Üzeri̇ Alişveri̇şe 500 Tl Converse Bonus!",
+"merchant": "Bonus İş Yeri̇ Gi̇yi̇m Sektöründe 1.000 Tl Bonus!",
 "category": "Other",
 "discount": 0,
-"text": "Converse'te 5.000 tl ve üzeri̇ alişveri̇şe 500 tl converse bonus!",
+"text": "Bonus i̇ş yeri̇ gi̇yi̇m sektöründe 1.000 tl bonus!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-01-16",
-"url": "https://www.bonus.com.tr/kampanyalar/converse-bf-giyim-kampanyalari"
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-is-yeri-kampanyalari"
+},
+{
+"card": "tr-bonus",
+"merchant": "Jolly'De 7.500 Tl'Ye Varan Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Jolly'de 7.500 tl'ye varan bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-12-31",
+"url": "https://www.bonus.com.tr/kampanyalar/jolly-tur-bf-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "Bonus'Tan Gençlere Özel Domi̇no'S'Ta 400 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Bonus'tan gençlere özel domi̇no's'ta 400 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-dominos-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "Ted Baker'Da 20.000 Tl Ve Üzeri̇ne Tüm İndi̇ri̇mlere Ek +%10 İndi̇ri̇m!",
+"category": "Food",
+"discount": 10,
+"text": "Ted baker'da 20.000 tl ve üzeri̇ne tüm i̇ndi̇ri̇mlere ek +%10 i̇ndi̇ri̇m!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-31",
+"url": "https://www.bonus.com.tr/kampanyalar/ted-baker-indirim-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "Mobi̇l Temassiz Veya Qr İle Ödemeleri̇ni̇ze 600 Tl'Ye Varan Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Mobi̇l temassiz veya qr i̇le ödemeleri̇ni̇ze 600 tl'ye varan bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-08",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-mobil-odeme-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "Bonus'Tan Gençlere Özel Open English'Te 1.000 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Bonus'tan gençlere özel open english'te 1.000 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-open-english-kampanyalari"
+},
+{
+"card": "tr-bonus",
+"merchant": "Bonus'Tan Gençlere Özel Starbucks'Ta 300 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Bonus'tan gençlere özel starbucks'ta 300 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-starbucks-kampanya"
+},
+{
+"card": "tr-bonus",
+"merchant": "A101 Ekstra'Da 1.200 Tl'Ye Varan Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "A101 ekstra'da 1.200 tl'ye varan bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/a101-ekstra-market-kampanyalari"
+},
+{
+"card": "tr-bonus",
+"merchant": "Ovolt'Ta 350 Tl Ve Üzeri̇ Alişveri̇şe 75 Tl Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "Ovolt'ta 350 tl ve üzeri̇ alişveri̇şe 75 tl bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-06",
+"url": "https://www.bonus.com.tr/kampanyalar/ovolt-akaryakit-bonus-kampanyalari"
+},
+{
+"card": "tr-bonus",
+"merchant": "A101 Kapida'Da 150 Tl Bonus Firsati!",
+"category": "Other",
+"discount": 0,
+"text": "A101 kapida'da 150 tl bonus firsati!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/a101-kapida-bonus-kampanyasi"
+},
+{
+"card": "tr-bonus",
+"merchant": "A101 Pati̇'De 150 Tl'Ye Varan Bonus!",
+"category": "Other",
+"discount": 0,
+"text": "A101 pati̇'de 150 tl'ye varan bonus!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-16",
+"url": "https://www.bonus.com.tr/kampanyalar/a101-pati-bonus-kampanyasi"
 },
 {
 "card": "tr-maximum",
@@ -1143,87 +1157,45 @@
 },
 {
 "card": "tr-world",
-"merchant": "UTTS’li aracınızla Opet istasyonlarında World Pay ile ödeme yapmak çok kolay!",
+"merchant": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "category": "Other",
-"discount": 5,
-"text": "UTTS menüsünden kaydını tamamla, sana özel tanımlanacak kampanyaya katılarak Opet istasyonlarında yapacağın akaryakıt alımlarında %5'e varan indirim kazan!",
+"discount": 15,
+"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.worldcard.com.tr/kampanyalar/uttsli-aracinizla-opet-istasyonlarinda-world-pay-ile-odeme-yapmak-cok-kolay"
+"validTill": "2027-05-28",
+"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniza-ozel-yurt-disi-duty-freelerde-15-indirim-firsati-kasim"
 },
 {
 "card": "tr-world",
-"merchant": "Silver Logolu Mastercard'ınız ile yurt dışındaki otel harcamalarınızda %10 indirim ayrıcalığı!",
+"merchant": "Araç Kiralama Sektöründeki 3.000 TL ve üzeri harcamanıza 200 TL Opet Puan!",
 "category": "Other",
-"discount": 10,
-"text": "Silver Logolu Mastercard'ınız ile yurt dışındaki otel harcamalarınızda %10 indirim ayrıcalığı!",
+"discount": 15,
+"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniz-ile-yurt-disindaki-otel-harcamalarinizda-10-indirim-ayricaligi"
+"validTill": "2027-05-28",
+"url": "https://www.worldcard.com.tr/kampanyalar/arac-kiralama-sektorundeki-3000-tl-ve-uzeri-harcamaniza-200-tl-opet-puan-ocak-2027"
 },
 {
 "card": "tr-world",
-"merchant": "World Mobil'in Fırsatlar Dünyası Yenilendi!",
+"merchant": "Shell istasyonlarında 4 adet 1.650 TL ve üzeri akaryakıt alımına Yapı Kredi World ile Anlaşmalı Shell istasyonlarında ge",
 "category": "Other",
-"discount": 10,
-"text": "Silver Logolu Mastercard'ınız ile yurt dışındaki otel harcamalarınızda %10 indirim ayrıcalığı!",
+"discount": 15,
+"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.worldcard.com.tr/kampanyalar/world-mobilin-firsatlar-dunyasi-yenilendi"
-},
-{
-"card": "tr-world",
-"merchant": "Mudo’da peşin fiyatına 8 aya varan taksit!",
-"category": "Other",
-"discount": 10,
-"text": "Silver Logolu Mastercard'ınız ile yurt dışındaki otel harcamalarınızda %10 indirim ayrıcalığı!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.worldcard.com.tr/kampanyalar/mudoda-pesin-fiyatina-8-aya-varan-taksit"
-},
-{
-"card": "tr-world",
-"merchant": "Adidas’ta peşin fiyatına 6 taksit!",
-"category": "Other",
-"discount": 10,
-"text": "Silver Logolu Mastercard'ınız ile yurt dışındaki otel harcamalarınızda %10 indirim ayrıcalığı!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.worldcard.com.tr/kampanyalar/adidasta-pesin-fiyatina-6-taksit-2026"
-},
-{
-"card": "tr-world",
-"merchant": "Silver logolu Mastercard’ınıza özel Galataport’ta otopark 1 TL!",
-"category": "Other",
-"discount": 50,
-"text": "Mastercard® sahiplerine özel %50 indirim kampanyası ve diğer kampanyalarla birleştirilemez.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniza-ozel-galataportta-otopark-1-tl"
+"validTill": "2027-05-28",
+"url": "https://www.worldcard.com.tr/kampanyalar/shell-istasyonlarinda-4-adet-1650-tl-ve-uzeri-akaryakit-alimina-yapi-kredi-world-ile-ocak-2027"
 }
 ]
 }

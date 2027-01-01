@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T15:46:03.867776Z",
+"updatedAt": "2027-01-01T02:10:57.968190Z",
 "cards": [
 {
 "id": "kw-cbk",
@@ -45,20 +45,6 @@
 },
 {
 "card": "kw-cbk",
-"merchant": "Visa  Mastercard Offers",
-"category": "Other",
-"discount": 10,
-"text": "10% off the VIP Pass, granting entry to exclusive experiences",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.cbk.com/Promotions/Visa--Mastercard-Offers"
-},
-{
-"card": "kw-cbk",
 "merchant": "Mastercard",
 "category": "Other",
 "discount": 40,
@@ -84,20 +70,6 @@
 "days": "",
 "validTill": "",
 "url": "https://www.cbk.com/Promotions/TJ-Offers"
-},
-{
-"card": "kw-kfh",
-"merchant": "Offer from Avis with KFH Visa Cards",
-"category": "Other",
-"discount": 35,
-"text": "Enjoy up to 35% from avis with kfh visa cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.kfh.com/en/home/Personal/Cards/Offers-Promotions/Avis-with-KFH-Visa-Cards.html"
 },
 {
 "card": "kw-kfh",

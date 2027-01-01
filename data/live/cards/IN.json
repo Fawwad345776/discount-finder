@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-31T16:19:27.151683Z",
+"updatedAt": "2027-01-01T02:48:15.144113Z",
 "cards": [
 {
 "id": "in-hdfc-credit",
@@ -41,6 +41,15 @@
 ]
 },
 {
+"id": "in-hdfc-regalia-gold",
+"bank": "HDFC Bank",
+"name": "HDFC Regalia Gold Credit Card",
+"source": "https://www.hdfc.bank.in/ps/offers/all",
+"also": [
+"in-hdfc-credit"
+]
+},
+{
 "id": "in-hdfc-tata-neu-infinity",
 "bank": "HDFC Bank",
 "name": "HDFC Tata Neu Infinity Credit Card",
@@ -51,15 +60,6 @@
 "bank": "HDFC Bank",
 "name": "HDFC Tata Neu Plus Credit Card",
 "source": "https://www.hdfc.bank.in/ps/offers/all"
-},
-{
-"id": "in-hdfc-regalia-gold",
-"bank": "HDFC Bank",
-"name": "HDFC Regalia Gold Credit Card",
-"source": "https://www.hdfc.bank.in/ps/offers/all",
-"also": [
-"in-hdfc-credit"
-]
 },
 {
 "id": "in-icici",
@@ -108,6 +108,12 @@
 "bank": "AU Small Finance Bank",
 "name": "AU Bank Cards",
 "source": "https://offers.au.bank.in/"
+},
+{
+"id": "in-axis",
+"bank": "Axis Bank",
+"name": "Axis Bank Cards",
+"source": "https://www.axis.bank.in/offers"
 },
 {
 "id": "in-indusind",
@@ -195,34 +201,6 @@
 },
 {
 "card": "in-hdfc-credit",
-"merchant": "Apollo 24*7",
-"category": "Other",
-"discount": 0,
-"text": "Get a 3-month Circle Membership Plan at Rs.1",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-247-get-a-3-month-circle-membership-plan-at-rs1-1000150"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Apollo 24*7",
-"category": "Other",
-"discount": 0,
-"text": "Get a 3-month Circle Membership Plan at Rs.1",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-247-get-a-3-month-circle-membership-plan-at-rs1-1000150"
-},
-{
-"card": "in-hdfc-credit",
 "merchant": "UD Chalo",
 "category": "Other",
 "discount": 25,
@@ -279,1070 +257,6 @@
 },
 {
 "card": "in-hdfc-credit",
-"merchant": "Ajio Luxe",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/ajio-luxe-get-additional-10-off-on-minimum-spends-of-10000-1005356"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Ajio Luxe",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/ajio-luxe-get-additional-10-off-on-minimum-spends-of-10000-1005356"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Medibuddy",
-"category": "Health",
-"discount": 0,
-"text": "Medibuddy complete health check-up ( 96 Parameters ) worth Rs. 4999 at Rs. 2999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/medibuddy-medibuddy-complete-health-check-up-96-parameters-worth-rs-4999-at-rs-2999-1005504"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Medibuddy",
-"category": "Health",
-"discount": 0,
-"text": "Medibuddy complete health check-up ( 96 Parameters ) worth Rs. 4999 at Rs. 2999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/medibuddy-medibuddy-complete-health-check-up-96-parameters-worth-rs-4999-at-rs-2999-1005504"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Redbus",
-"category": "Other",
-"discount": 0,
-"text": "Get Up to Rs 500 off on RedBus Bus Bookings",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/redbus-get-up-to-rs-500-off-on-redbus-bus-bookings-1005497"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Redbus",
-"category": "Other",
-"discount": 0,
-"text": "Get Up to Rs 500 off on RedBus Bus Bookings",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/redbus-get-up-to-rs-500-off-on-redbus-bus-bookings-1005497"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Air India",
-"category": "Other",
-"discount": 0,
-"text": "Get additional Rs 300 off on Domestic flights",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/air-india-get-additional-rs-300-off-on-domestic-flights-1005500"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Air India",
-"category": "Other",
-"discount": 0,
-"text": "Get additional Rs 300 off on Domestic flights",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/air-india-get-additional-rs-300-off-on-domestic-flights-1005500"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Air India",
-"category": "Other",
-"discount": 0,
-"text": "Get additional upto INR 3000 off on Business class",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/air-india-get-additional-upto-inr-3000-off-on-business-class-1005501"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Air India",
-"category": "Other",
-"discount": 0,
-"text": "Get additional upto INR 3000 off on Business class",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/air-india-get-additional-upto-inr-3000-off-on-business-class-1005501"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Air India",
-"category": "Other",
-"discount": 0,
-"text": "Get additional Rs 1000 off on International flights",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/air-india-get-additional-rs-1000-off-on-international-flights-1005499"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Air India",
-"category": "Other",
-"discount": 0,
-"text": "Get additional Rs 1000 off on International flights",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/air-india-get-additional-rs-1000-off-on-international-flights-1005499"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Hush Puppies",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.1000 off on minimum purchase of Rs.4999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hush-puppies-get-rs1000-off-on-minimum-purchase-of-rs4999-1005495"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Hush Puppies",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.1000 off on minimum purchase of Rs.4999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hush-puppies-get-rs1000-off-on-minimum-purchase-of-rs4999-1005495"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Gritzo",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs. 100 off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gritzo-get-rs-100-off-1005493"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Gritzo",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs. 100 off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gritzo-get-rs-100-off-1005493"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Easemytrip",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.120 off on min booking amount of Rs.1,200 for bus booking.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/easemytrip-get-rs120-off-on-min-booking-amount-of-rs1200-for-bus-booking-1005496"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Easemytrip",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.120 off on min booking amount of Rs.1,200 for bus booking.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/easemytrip-get-rs120-off-on-min-booking-amount-of-rs1200-for-bus-booking-1005496"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Easemytrip",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.1000 off on min booking amount of Rs.15,000 for international flight.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/easemytrip-get-rs1000-off-on-min-booking-amount-of-rs15000-for-international-flight-1005494"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Easemytrip",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.1000 off on min booking amount of Rs.15,000 for international flight.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/easemytrip-get-rs1000-off-on-min-booking-amount-of-rs15000-for-international-flight-1005494"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Easemytrip",
-"category": "Travel",
-"discount": 0,
-"text": "Get INR 500 off on min. booking amount of INR 3,500 for hotel booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/easemytrip-get-inr-500-off-on-min-booking-amount-of-inr-3500-for-hotel-booking-1005490"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Easemytrip",
-"category": "Travel",
-"discount": 0,
-"text": "Get INR 500 off on min. booking amount of INR 3,500 for hotel booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/easemytrip-get-inr-500-off-on-min-booking-amount-of-inr-3500-for-hotel-booking-1005490"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Babyshop",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 500 off Rs.1999 Above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/babyshop-get-rs-500-off-rs1999-above-1005491"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Babyshop",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 500 off Rs.1999 Above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/babyshop-get-rs-500-off-rs1999-above-1005491"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "The Pant Project",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs. 500 off on cart value above Rs. 3,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/the-pant-project-get-rs-500-off-on-cart-value-above-rs-3000-1005509"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "The Pant Project",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs. 500 off on cart value above Rs. 3,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/the-pant-project-get-rs-500-off-on-cart-value-above-rs-3000-1005509"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Ritu Kumar",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% OFF on a purchase of Rs 5000 or more",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-get-15-off-on-a-purchase-of-rs-5000-or-more-1005397"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Ritu Kumar",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% OFF on a purchase of Rs 5000 or more",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-get-15-off-on-a-purchase-of-rs-5000-or-more-1005397"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Cashify",
-"category": "Other",
-"discount": 2,
-"text": "Get 2% off on your Cashify order when you spend above ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cashify-get-2-off-on-your-cashify-order-when-you-spend-above-10000-1005400"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Cashify",
-"category": "Other",
-"discount": 2,
-"text": "Get 2% off on your Cashify order when you spend above ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cashify-get-2-off-on-your-cashify-order-when-you-spend-above-10000-1005400"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Biryani By Kilo",
-"category": "Food",
-"discount": 25,
-"text": "Get 25% off upto Rs 300 on order value of 999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/biryani-by-kilo-get-25-off-upto-rs-300-on-order-value-of-999-1005407"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Biryani By Kilo",
-"category": "Food",
-"discount": 25,
-"text": "Get 25% off upto Rs 300 on order value of 999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/biryani-by-kilo-get-25-off-upto-rs-300-on-order-value-of-999-1005407"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Biryani By Kilo",
-"category": "Food",
-"discount": 0,
-"text": "Get Flat 175 Rs off on order value of 599",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/biryani-by-kilo-get-flat-175-rs-off-on-order-value-of-599-1005478"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Biryani By Kilo",
-"category": "Food",
-"discount": 0,
-"text": "Get Flat 175 Rs off on order value of 599",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/biryani-by-kilo-get-flat-175-rs-off-on-order-value-of-599-1005478"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Biryani By Kilo",
-"category": "Food",
-"discount": 35,
-"text": "Get 35% off upto Rs 450 on order value of 1499",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/biryani-by-kilo-get-35-off-upto-rs-450-on-order-value-of-1499-1005409"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Biryani By Kilo",
-"category": "Food",
-"discount": 35,
-"text": "Get 35% off upto Rs 450 on order value of 1499",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/biryani-by-kilo-get-35-off-upto-rs-450-on-order-value-of-1499-1005409"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Sweet Truth",
-"category": "Food",
-"discount": 40,
-"text": "Get 40% off up to Rs.100 on orders above Rs.249",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/sweet-truth-get-40-off-up-to-rs100-on-orders-above-rs249-1005410"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Sweet Truth",
-"category": "Food",
-"discount": 40,
-"text": "Get 40% off up to Rs.100 on orders above Rs.249",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/sweet-truth-get-40-off-up-to-rs100-on-orders-above-rs249-1005410"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Bakingo",
-"category": "Other",
-"discount": 15,
-"text": "15% off, applicable on orders above Rs. 499/-",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bakingo-15-off-applicable-on-orders-above-rs-499-1005391"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Bakingo",
-"category": "Other",
-"discount": 15,
-"text": "15% off, applicable on orders above Rs. 499/-",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bakingo-15-off-applicable-on-orders-above-rs-499-1005391"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Rentomojo",
-"category": "Other",
-"discount": 25,
-"text": "Get 25% off on 2nd month's rent",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/rentomojo-get-25-off-on-2nd-months-rent-1005404"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Rentomojo",
-"category": "Other",
-"discount": 25,
-"text": "Get 25% off on 2nd month's rent",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/rentomojo-get-25-off-on-2nd-months-rent-1005404"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Seiko",
-"category": "Other",
-"discount": 10,
-"text": "Get Flat 10% off on All products except for new launch",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/seiko-get-flat-10-off-on-all-products-except-for-new-launch-1005414"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Seiko",
-"category": "Other",
-"discount": 10,
-"text": "Get Flat 10% off on All products except for new launch",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/seiko-get-flat-10-off-on-all-products-except-for-new-launch-1005414"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Flixbus",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% off on Flixbus",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/flixbus-get-15-off-on-flixbus-1005399"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Flixbus",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% off on Flixbus",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/flixbus-get-15-off-on-flixbus-1005399"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Aarke Ritu Kumar",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% OFF on a purchase of Rs 5000 or more",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/aarke-ritu-kumar-get-15-off-on-a-purchase-of-rs-5000-or-more-1005396"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Aarke Ritu Kumar",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% OFF on a purchase of Rs 5000 or more",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/aarke-ritu-kumar-get-15-off-on-a-purchase-of-rs-5000-or-more-1005396"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Supertails",
-"category": "Other",
-"discount": 15,
-"text": "Flat 15% Off up to 250 on MOV of 1500",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/supertails-flat-15-off-up-to-250-on-mov-of-1500-1005394"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Supertails",
-"category": "Other",
-"discount": 15,
-"text": "Flat 15% Off up to 250 on MOV of 1500",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/supertails-flat-15-off-up-to-250-on-mov-of-1500-1005394"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Bagatt",
-"category": "Fashion",
-"discount": 0,
-"text": "1000 off on Fresh Merchandise",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bagatt-1000-off-on-fresh-merchandise-1005390"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Bagatt",
-"category": "Fashion",
-"discount": 0,
-"text": "1000 off on Fresh Merchandise",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bagatt-1000-off-on-fresh-merchandise-1005390"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Cowrks",
-"category": "Other",
-"discount": 30,
-"text": "Get 30% off your Day Passes & Meeting Rooms",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cowrks-get-30-off-your-day-passes-meeting-rooms-1005408"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Cowrks",
-"category": "Other",
-"discount": 30,
-"text": "Get 30% off your Day Passes & Meeting Rooms",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cowrks-get-30-off-your-day-passes-meeting-rooms-1005408"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Lionsgate",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% off on Lionsgate Play Annual Subscription",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lionsgate-get-20-off-on-lionsgate-play-annual-subscription-1005403"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Lionsgate",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% off on Lionsgate Play Annual Subscription",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lionsgate-get-20-off-on-lionsgate-play-annual-subscription-1005403"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Lionsgate",
-"category": "Other",
-"discount": 15,
-"text": "Enjoy 15% off on Lionsgate Play Quarterly Plans",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lionsgate-enjoy-15-off-on-lionsgate-play-quarterly-plans-1005462"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Lionsgate",
-"category": "Other",
-"discount": 15,
-"text": "Enjoy 15% off on Lionsgate Play Quarterly Plans",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lionsgate-enjoy-15-off-on-lionsgate-play-quarterly-plans-1005462"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Babyshop",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% off Rs. 2499 and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/babyshop-get-20-off-rs-2499-and-above-1005402"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Babyshop",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% off Rs. 2499 and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/babyshop-get-20-off-rs-2499-and-above-1005402"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Isharya",
-"category": "Other",
-"discount": 10,
-"text": "Get Flat 10% OFF + Additional Rs.150 OFF on Prepaid Orders",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/isharya-get-flat-10-off-additional-rs150-off-on-prepaid-orders-1005413"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Isharya",
-"category": "Other",
-"discount": 10,
-"text": "Get Flat 10% OFF + Additional Rs.150 OFF on Prepaid Orders",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/isharya-get-flat-10-off-additional-rs150-off-on-prepaid-orders-1005413"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Upgrad",
-"category": "Other",
-"discount": 50,
-"text": "Get 50% off Managerial Excellence Certification",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/upgrad-get-50-off-managerial-excellence-certification-1005412"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Upgrad",
-"category": "Other",
-"discount": 50,
-"text": "Get 50% off Managerial Excellence Certification",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/upgrad-get-50-off-managerial-excellence-certification-1005412"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Upgrad",
-"category": "Other",
-"discount": 50,
-"text": "Get 50% off Content Creation Certification",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/upgrad-get-50-off-content-creation-certification-1005411"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Upgrad",
-"category": "Other",
-"discount": 50,
-"text": "Get 50% off Content Creation Certification",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/upgrad-get-50-off-content-creation-certification-1005411"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Edureka",
-"category": "Other",
-"discount": 25,
-"text": "Flat 25% off on Agentic AI course with Edureka.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/edureka-flat-25-off-on-agentic-ai-course-with-edureka-1005395"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Edureka",
-"category": "Other",
-"discount": 25,
-"text": "Flat 25% off on Agentic AI course with Edureka.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/edureka-flat-25-off-on-agentic-ai-course-with-edureka-1005395"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Euphoria Jewellery",
-"category": "Fashion",
-"discount": 10,
-"text": "Get Flat 10% off on diamond jewellery",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/euphoria-jewellery-get-flat-10-off-on-diamond-jewellery-1005415"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Euphoria Jewellery",
-"category": "Fashion",
-"discount": 10,
-"text": "Get Flat 10% off on diamond jewellery",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/euphoria-jewellery-get-flat-10-off-on-diamond-jewellery-1005415"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Google Workspace",
-"category": "Beauty",
-"discount": 25,
-"text": "Get 25% off on Google Workspace Business Standard plan",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/google-workspace-get-25-off-on-google-workspace-business-standard-plan-1005406"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Google Workspace",
-"category": "Beauty",
-"discount": 25,
-"text": "Get 25% off on Google Workspace Business Standard plan",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/google-workspace-get-25-off-on-google-workspace-business-standard-plan-1005406"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "IWG",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% off IWG Virtual Office & Membership Plans",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/iwg-get-15-off-iwg-virtual-office-membership-plans-1005398"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "IWG",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% off IWG Virtual Office & Membership Plans",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/iwg-get-15-off-iwg-virtual-office-membership-plans-1005398"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Ultra Play",
-"category": "Other",
-"discount": 25,
-"text": "Get 25% off on Annual Plans",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/ultra-play-get-25-off-on-annual-plans-1005405"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Ultra Play",
-"category": "Other",
-"discount": 25,
-"text": "Get 25% off on Annual Plans",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/ultra-play-get-25-off-on-annual-plans-1005405"
-},
-{
-"card": "in-hdfc-credit",
 "merchant": "Imagicaa",
 "category": "Other",
 "discount": 7,
@@ -1368,342 +282,6 @@
 "days": "",
 "validTill": "2027-03-31",
 "url": "https://www.hdfc.bank.in/ps/offers/imagicaa-offer-1-additional-7-off-on-theme-park-express-tickets-on-a-minimum-purchase-of-10000-offer-2-additional-7-off-on-water-park-express-ticket-tickets-on-a-minimum-purchase-of-7500-1005040"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Arrow",
-"category": "Other",
-"discount": 10,
-"text": "Buy for Rs.2499/- and get extra 10% off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/arrow-buy-for-rs2499-and-get-extra-10-off-1005355"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Arrow",
-"category": "Other",
-"discount": 10,
-"text": "Buy for Rs.2499/- and get extra 10% off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/arrow-buy-for-rs2499-and-get-extra-10-off-1005355"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Flying Machine",
-"category": "Other",
-"discount": 10,
-"text": "Buy 2 and get extra 10% off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/flying-machine-buy-2-and-get-extra-10-off-1005354"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Flying Machine",
-"category": "Other",
-"discount": 10,
-"text": "Buy 2 and get extra 10% off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/flying-machine-buy-2-and-get-extra-10-off-1005354"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Jack & Jones",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs. 500 off on Rs.2999 and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/jack-jones-get-rs-500-off-on-rs2999-and-above-1005364"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Jack & Jones",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs. 500 off on Rs.2999 and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/jack-jones-get-rs-500-off-on-rs2999-and-above-1005364"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Only",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.400 off on Minimum Purchase of Rs.2199",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/only-get-rs400-off-on-minimum-purchase-of-rs2199-1005365"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Only",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.400 off on Minimum Purchase of Rs.2199",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/only-get-rs400-off-on-minimum-purchase-of-rs2199-1005365"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Biba",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹3,500",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/biba-get-additional-10-off-on-minimum-spends-of-3500-1005358"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Biba",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹3,500",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/biba-get-additional-10-off-on-minimum-spends-of-3500-1005358"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Selected",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.500 off on purchase of Rs.3999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/selected-get-rs500-off-on-purchase-of-rs3999-1005366"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Selected",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs.500 off on purchase of Rs.3999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/selected-get-rs500-off-on-purchase-of-rs3999-1005366"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Tata Cliq Fashion",
-"category": "Fashion",
-"discount": 12,
-"text": "12% Instant discount on MOV of Rs. 3,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/tata-cliq-fashion-12-instant-discount-on-mov-of-rs-3000-1005352"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Tata Cliq Fashion",
-"category": "Fashion",
-"discount": 12,
-"text": "12% Instant discount on MOV of Rs. 3,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/tata-cliq-fashion-12-instant-discount-on-mov-of-rs-3000-1005352"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Wow Skin",
-"category": "Other",
-"discount": 25,
-"text": "25% off on minimum purchase of 899 and above.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-skin-25-off-on-minimum-purchase-of-899-and-above-1005353"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Wow Skin",
-"category": "Other",
-"discount": 25,
-"text": "25% off on minimum purchase of 899 and above.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-skin-25-off-on-minimum-purchase-of-899-and-above-1005353"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "GRT Jewellers",
-"category": "Fashion",
-"discount": 5,
-"text": "Get Flat 1.5% off on gold jewellery orders above Rs.20,000. Max discount is Rs.1,500.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grt-jewellers-get-flat-15-off-on-gold-jewellery-orders-above-rs20000-max-discount-is-rs1500-1005360"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "GRT Jewellers",
-"category": "Fashion",
-"discount": 5,
-"text": "Get Flat 1.5% off on gold jewellery orders above Rs.20,000. Max discount is Rs.1,500.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grt-jewellers-get-flat-15-off-on-gold-jewellery-orders-above-rs20000-max-discount-is-rs1500-1005360"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Salty",
-"category": "Other",
-"discount": 30,
-"text": "Get Extra 30% off on All Products at Salty",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/salty-get-extra-30-off-on-all-products-at-salty-1005359"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Salty",
-"category": "Other",
-"discount": 30,
-"text": "Get Extra 30% off on All Products at Salty",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/salty-get-extra-30-off-on-all-products-at-salty-1005359"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Tata Cliq Luxury",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs 1,250 off on MOV of 10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/tata-cliq-luxury-get-flat-rs-1250-off-on-mov-of-10000-1005362"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Tata Cliq Luxury",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs 1,250 off on MOV of 10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/tata-cliq-luxury-get-flat-rs-1250-off-on-mov-of-10000-1005362"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Nua",
-"category": "Other",
-"discount": 20,
-"text": "Get Flat 20% off on All Products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/nua-get-flat-20-off-on-all-products-1005361"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Nua",
-"category": "Other",
-"discount": 20,
-"text": "Get Flat 20% off on All Products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/nua-get-flat-20-off-on-all-products-1005361"
 },
 {
 "card": "in-hdfc-credit",
@@ -1721,174 +299,6 @@
 },
 {
 "card": "in-hdfc-credit",
-"merchant": "Gaana",
-"category": "Other",
-"discount": 0,
-"text": "Get 2 months Gaana Plus for Rs 1 only",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gaana-get-2-months-gaana-plus-for-rs-1-only-1005471"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Gaana",
-"category": "Other",
-"discount": 0,
-"text": "Get 2 months Gaana Plus for Rs 1 only",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gaana-get-2-months-gaana-plus-for-rs-1-only-1005471"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Cleartax",
-"category": "Other",
-"discount": 71,
-"text": "Get up to 71% off on all ITR Plans on ClearTax",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartax-get-up-to-71-off-on-all-itr-plans-on-cleartax-1005432"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Cleartax",
-"category": "Other",
-"discount": 71,
-"text": "Get up to 71% off on all ITR Plans on ClearTax",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartax-get-up-to-71-off-on-all-itr-plans-on-cleartax-1005432"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Aptronix",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs. 300 off on purchases made at Aptronix Website",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/aptronix-get-flat-rs-300-off-on-purchases-made-at-aptronix-website-1005452"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Aptronix",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs. 300 off on purchases made at Aptronix Website",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/aptronix-get-flat-rs-300-off-on-purchases-made-at-aptronix-website-1005452"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Max",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs.500 off on orders worth Rs.1999 & above.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/max-get-flat-rs500-off-on-orders-worth-rs1999-above-1005489"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Max",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs.500 off on orders worth Rs.1999 & above.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/max-get-flat-rs500-off-on-orders-worth-rs1999-above-1005489"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Max",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs.250 off on orders worth Rs.1499 & above.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/max-get-flat-rs250-off-on-orders-worth-rs1499-above-1005487"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Max",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs.250 off on orders worth Rs.1499 & above.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/max-get-flat-rs250-off-on-orders-worth-rs1499-above-1005487"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Clovia",
-"category": "Other",
-"discount": 0,
-"text": "Get Extra Rs. 150 off on Rs. 999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/clovia-get-extra-rs-150-off-on-rs-999-1005475"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Clovia",
-"category": "Other",
-"discount": 0,
-"text": "Get Extra Rs. 150 off on Rs. 999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/clovia-get-extra-rs-150-off-on-rs-999-1005475"
-},
-{
-"card": "in-hdfc-credit",
 "merchant": "Healthkart",
 "category": "Health",
 "discount": 10,
@@ -1914,174 +324,6 @@
 "days": "",
 "validTill": "2027-03-31",
 "url": "https://www.hdfc.bank.in/ps/offers/healthkart-additional-10-off-on-hdfc-bank-cards-1005078"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Healthkart",
-"category": "Health",
-"discount": 10,
-"text": "Get Extra 10 % off on MOV Rs 999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/healthkart-get-extra-10-off-on-mov-rs-999-1005474"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Healthkart",
-"category": "Health",
-"discount": 10,
-"text": "Get Extra 10 % off on MOV Rs 999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/healthkart-get-extra-10-off-on-mov-rs-999-1005474"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Foxtale",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat 400 off on 999 + Freebie worth Rs.199",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/foxtale-get-flat-400-off-on-999-freebie-worth-rs199-1005481"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Foxtale",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat 400 off on 999 + Freebie worth Rs.199",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/foxtale-get-flat-400-off-on-999-freebie-worth-rs199-1005481"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Just watches",
-"category": "Fashion",
-"discount": 20,
-"text": "Get Flat 20% off on non discounted products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/just-watches-get-flat-20-off-on-non-discounted-products-1005420"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Just watches",
-"category": "Fashion",
-"discount": 20,
-"text": "Get Flat 20% off on non discounted products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/just-watches-get-flat-20-off-on-non-discounted-products-1005420"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Healthians",
-"category": "Health",
-"discount": 0,
-"text": "Comprehensive health check-ups at special partner rates",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/healthians-comprehensive-health-check-ups-at-special-partner-rates-1005461"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Healthians",
-"category": "Health",
-"discount": 0,
-"text": "Comprehensive health check-ups at special partner rates",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/healthians-comprehensive-health-check-ups-at-special-partner-rates-1005461"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Bombay Shaving Company",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on trimmers",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bombay-shaving-company-get-additional-10-off-on-trimmers-1005473"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Bombay Shaving Company",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on trimmers",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bombay-shaving-company-get-additional-10-off-on-trimmers-1005473"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Fab Hotels",
-"category": "Travel",
-"discount": 25,
-"text": "Get Flat 25% off on hotels booked on Fab Hotels",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/fab-hotels-get-flat-25-off-on-hotels-booked-on-fab-hotels-1005424"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Fab Hotels",
-"category": "Travel",
-"discount": 25,
-"text": "Get Flat 25% off on hotels booked on Fab Hotels",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/fab-hotels-get-flat-25-off-on-hotels-booked-on-fab-hotels-1005424"
 },
 {
 "card": "in-hdfc-credit",
@@ -2113,1420 +355,6 @@
 },
 {
 "card": "in-hdfc-credit",
-"merchant": "Apollo Pharmacy",
-"category": "Health",
-"discount": 15,
-"text": "Get flat 15% off on Apollo Products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-pharmacy-get-flat-15-off-on-apollo-products-1005502"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Apollo Pharmacy",
-"category": "Health",
-"discount": 15,
-"text": "Get flat 15% off on Apollo Products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-pharmacy-get-flat-15-off-on-apollo-products-1005502"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Apollo Pharmacy",
-"category": "Health",
-"discount": 3,
-"text": "Get flat 3% off on FMCG Products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-pharmacy-get-flat-3-off-on-fmcg-products-1005503"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Apollo Pharmacy",
-"category": "Health",
-"discount": 3,
-"text": "Get flat 3% off on FMCG Products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-pharmacy-get-flat-3-off-on-fmcg-products-1005503"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Apollo Pharmacy",
-"category": "Health",
-"discount": 10,
-"text": "Get Flat 10% Off on Prescription Medicines",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-pharmacy-get-flat-10-off-on-prescription-medicines-1005476"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Apollo Pharmacy",
-"category": "Health",
-"discount": 10,
-"text": "Get Flat 10% Off on Prescription Medicines",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-pharmacy-get-flat-10-off-on-prescription-medicines-1005476"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Pharmeasy",
-"category": "Health",
-"discount": 0,
-"text": "Comprehensive Full Body Health Checkup with 87 test at Rs. 999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/pharmeasy-comprehensive-full-body-health-checkup-with-87-test-at-rs-999-1005460"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Pharmeasy",
-"category": "Health",
-"discount": 0,
-"text": "Comprehensive Full Body Health Checkup with 87 test at Rs. 999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/pharmeasy-comprehensive-full-body-health-checkup-with-87-test-at-rs-999-1005460"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Pharmeasy",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs. 550 off on Diagnostics Orders Over Rs. 1,999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/pharmeasy-get-flat-rs-550-off-on-diagnostics-orders-over-rs-1999-1005486"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Pharmeasy",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs. 550 off on Diagnostics Orders Over Rs. 1,999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/pharmeasy-get-flat-rs-550-off-on-diagnostics-orders-over-rs-1999-1005486"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "KFC",
-"category": "Other",
-"discount": 0,
-"text": "Free Medium Popcorn on MOV 499 applicable on Dine-in & Takeaway through Kiosk & KFC App.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/kfc-free-medium-popcorn-on-mov-499-applicable-on-dine-in-takeaway-through-kiosk-kfc-app-1005468"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "KFC",
-"category": "Other",
-"discount": 0,
-"text": "Free Medium Popcorn on MOV 499 applicable on Dine-in & Takeaway through Kiosk & KFC App.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/kfc-free-medium-popcorn-on-mov-499-applicable-on-dine-in-takeaway-through-kiosk-kfc-app-1005468"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "KFC",
-"category": "Other",
-"discount": 0,
-"text": "Free Large Fries on MOV 499 applicable on Dine-in & Takeaway through Kiosk & KFC App.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/kfc-free-large-fries-on-mov-499-applicable-on-dine-in-takeaway-through-kiosk-kfc-app-1005467"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "KFC",
-"category": "Other",
-"discount": 0,
-"text": "Free Large Fries on MOV 499 applicable on Dine-in & Takeaway through Kiosk & KFC App.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/kfc-free-large-fries-on-mov-499-applicable-on-dine-in-takeaway-through-kiosk-kfc-app-1005467"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Bikanervala",
-"category": "Other",
-"discount": 0,
-"text": "Flat Rs.100 , Add products worth Rs. 1,499 or more to your cart.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bikanervala-flat-rs100-add-products-worth-rs-1499-or-more-to-your-cart-1005466"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Bikanervala",
-"category": "Other",
-"discount": 0,
-"text": "Flat Rs.100 , Add products worth Rs. 1,499 or more to your cart.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bikanervala-flat-rs100-add-products-worth-rs-1499-or-more-to-your-cart-1005466"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Bloom Hotels",
-"category": "Travel",
-"discount": 25,
-"text": "Get Flat 25% off on the base fare of the stay",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bloom-hotels-get-flat-25-off-on-the-base-fare-of-the-stay-1005425"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Bloom Hotels",
-"category": "Travel",
-"discount": 25,
-"text": "Get Flat 25% off on the base fare of the stay",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bloom-hotels-get-flat-25-off-on-the-base-fare-of-the-stay-1005425"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Spotify Premium",
-"category": "Other",
-"discount": 0,
-"text": "Enjoy 2 Months of Spotify Premium Free!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/spotify-premium-enjoy-2-months-of-spotify-premium-free-1005463"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Spotify Premium",
-"category": "Other",
-"discount": 0,
-"text": "Enjoy 2 Months of Spotify Premium Free!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/spotify-premium-enjoy-2-months-of-spotify-premium-free-1005463"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Apollo 24*7",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% discount on Medicines",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-247-get-15-discount-on-medicines-1005470"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Apollo 24*7",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% discount on Medicines",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/apollo-247-get-15-discount-on-medicines-1005470"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "FlowerAura",
-"category": "Other",
-"discount": 15,
-"text": "Get Flat 15% Off on Orders above Rs. 599",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/floweraura-get-flat-15-off-on-orders-above-rs-599-1005418"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "FlowerAura",
-"category": "Other",
-"discount": 15,
-"text": "Get Flat 15% Off on Orders above Rs. 599",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/floweraura-get-flat-15-off-on-orders-above-rs-599-1005418"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "HK Vitals",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hk-vitals-get-additional-10-off-1005472"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "HK Vitals",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hk-vitals-get-additional-10-off-1005472"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Kiro Beauty",
-"category": "Beauty",
-"discount": 15,
-"text": "Flat 15% off on Kiro Beauty",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/kiro-beauty-flat-15-off-on-kiro-beauty-1005465"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Kiro Beauty",
-"category": "Beauty",
-"discount": 15,
-"text": "Flat 15% off on Kiro Beauty",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/kiro-beauty-flat-15-off-on-kiro-beauty-1005465"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Zoomin",
-"category": "Other",
-"discount": 0,
-"text": "Acrylic Photo Frame worth Rs.459 for FREE.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/zoomin-acrylic-photo-frame-worth-rs459-for-free-1005454"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Zoomin",
-"category": "Other",
-"discount": 0,
-"text": "Acrylic Photo Frame worth Rs.459 for FREE.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/zoomin-acrylic-photo-frame-worth-rs459-for-free-1005454"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Mokobara",
-"category": "Travel",
-"discount": 10,
-"text": "Get Upto 10% Discount on our full range of travel gear, luggage, backpacks, and accessories",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/mokobara-get-upto-10-discount-on-our-full-range-of-travel-gear-luggage-backpacks-and-accessories-1005426"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Mokobara",
-"category": "Travel",
-"discount": 10,
-"text": "Get Upto 10% Discount on our full range of travel gear, luggage, backpacks, and accessories",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/mokobara-get-upto-10-discount-on-our-full-range-of-travel-gear-luggage-backpacks-and-accessories-1005426"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Clay Co",
-"category": "Other",
-"discount": 25,
-"text": "Get Flat 25% off + Extra 5 % off on Prepaid + Free Moisturiser worth Rs. 399",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/clay-co-get-flat-25-off-extra-5-off-on-prepaid-free-moisturiser-worth-rs-399-1005480"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Clay Co",
-"category": "Other",
-"discount": 25,
-"text": "Get Flat 25% off + Extra 5 % off on Prepaid + Free Moisturiser worth Rs. 399",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/clay-co-get-flat-25-off-extra-5-off-on-prepaid-free-moisturiser-worth-rs-399-1005480"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Pee Safe",
-"category": "Other",
-"discount": 20,
-"text": "Get Flat 20% off on a minimum purchase of INR 499",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/pee-safe-get-flat-20-off-on-a-minimum-purchase-of-inr-499-1005479"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Pee Safe",
-"category": "Other",
-"discount": 20,
-"text": "Get Flat 20% off on a minimum purchase of INR 499",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/pee-safe-get-flat-20-off-on-a-minimum-purchase-of-inr-499-1005479"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Roundglass Living",
-"category": "Other",
-"discount": 0,
-"text": "Free Roundglass Living subscription for 3 months",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/roundglass-living-free-roundglass-living-subscription-for-3-months-1005469"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Roundglass Living",
-"category": "Other",
-"discount": 0,
-"text": "Free Roundglass Living subscription for 3 months",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/roundglass-living-free-roundglass-living-subscription-for-3-months-1005469"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Vaaree",
-"category": "Other",
-"discount": 10,
-"text": "Get Flat 10% off sitewide on vaaree",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/vaaree-get-flat-10-off-sitewide-on-vaaree-1005417"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Vaaree",
-"category": "Other",
-"discount": 10,
-"text": "Get Flat 10% off sitewide on vaaree",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/vaaree-get-flat-10-off-sitewide-on-vaaree-1005417"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Zouk",
-"category": "Fashion",
-"discount": 0,
-"text": "Get Flat Rs 400 off on Zouk Bags, Wallet & Luggage",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/zouk-get-flat-rs-400-off-on-zouk-bags-wallet-luggage-1005482"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Zouk",
-"category": "Fashion",
-"discount": 0,
-"text": "Get Flat Rs 400 off on Zouk Bags, Wallet & Luggage",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/zouk-get-flat-rs-400-off-on-zouk-bags-wallet-luggage-1005482"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Zouk",
-"category": "Fashion",
-"discount": 0,
-"text": "Get Flat Rs 500 off on Zouk Bags & Wallet Combos, Luggage & Backpacks",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/zouk-get-flat-rs-500-off-on-zouk-bags-wallet-combos-luggage-backpacks-1005484"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Zouk",
-"category": "Fashion",
-"discount": 0,
-"text": "Get Flat Rs 500 off on Zouk Bags & Wallet Combos, Luggage & Backpacks",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/zouk-get-flat-rs-500-off-on-zouk-bags-wallet-combos-luggage-backpacks-1005484"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Zouk",
-"category": "Fashion",
-"discount": 0,
-"text": "Get Flat Rs 400 off on Zouk Sling Bags",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/zouk-get-flat-rs-400-off-on-zouk-sling-bags-1005483"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Zouk",
-"category": "Fashion",
-"discount": 0,
-"text": "Get Flat Rs 400 off on Zouk Sling Bags",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/zouk-get-flat-rs-400-off-on-zouk-sling-bags-1005483"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Sephora",
-"category": "Other",
-"discount": 10,
-"text": "Flat 10% OFF Sitewide",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/sephora-flat-10-off-sitewide-1005464"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Sephora",
-"category": "Other",
-"discount": 10,
-"text": "Flat 10% OFF Sitewide",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/sephora-flat-10-off-sitewide-1005464"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Giva",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs.500 off on a minimum purchase of Rs.1499",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/giva-get-flat-rs500-off-on-a-minimum-purchase-of-rs1499-1005488"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Giva",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs.500 off on a minimum purchase of Rs.1499",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/giva-get-flat-rs500-off-on-a-minimum-purchase-of-rs1499-1005488"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Giva",
-"category": "Fashion",
-"discount": 28,
-"text": "Get Flat 28% off on all silver jewellery",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/giva-get-flat-28-off-on-all-silver-jewellery-1005508"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Giva",
-"category": "Fashion",
-"discount": 28,
-"text": "Get Flat 28% off on all silver jewellery",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/giva-get-flat-28-off-on-all-silver-jewellery-1005508"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Burj Khalifa",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Burj Khalifa tickets and experiences",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/burj-khalifa-get-upto-10-off-on-burj-khalifa-tickets-and-experiences-1005438"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Burj Khalifa",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Burj Khalifa tickets and experiences",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/burj-khalifa-get-upto-10-off-on-burj-khalifa-tickets-and-experiences-1005438"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Central Chidlom Bangkok",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at Central Chidlom along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/central-chidlom-bangkok-get-up-to-15-off-at-selected-brands-at-central-chidlom-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005427"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Central Chidlom Bangkok",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at Central Chidlom along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/central-chidlom-bangkok-get-up-to-15-off-at-selected-brands-at-central-chidlom-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005427"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Central Patong",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at Central Patong along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/central-patong-get-up-to-15-off-at-selected-brands-at-central-patong-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005428"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Central Patong",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at Central Patong along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/central-patong-get-up-to-15-off-at-selected-brands-at-central-patong-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005428"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Central Pattaya",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at Central Pattaya along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/central-pattaya-get-up-to-15-off-at-selected-brands-at-central-pattaya-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005429"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Central Pattaya",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at Central Pattaya along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/central-pattaya-get-up-to-15-off-at-selected-brands-at-central-pattaya-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005429"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Central Phuket",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at Central Phuket along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/central-phuket-get-up-to-15-off-at-selected-brands-at-central-phuket-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005430"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Central Phuket",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at Central Phuket along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/central-phuket-get-up-to-15-off-at-selected-brands-at-central-phuket-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005430"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "CentralwOrld Bangkok",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at centralworld along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/centralworld-bangkok-get-up-to-15-off-at-selected-brands-at-centralworld-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005431"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "CentralwOrld Bangkok",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% off at selected brands at centralworld along with cash coupons, complimentary items, and exclusive services!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/centralworld-bangkok-get-up-to-15-off-at-selected-brands-at-centralworld-along-with-cash-coupons-complimentary-items-and-exclusive-services-1005431"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Dubai Aquarium",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Dubai Aquarium tickets and experiences",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/dubai-aquarium-get-upto-10-off-on-dubai-aquarium-tickets-and-experiences-1005433"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Dubai Aquarium",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Dubai Aquarium tickets and experiences",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/dubai-aquarium-get-upto-10-off-on-dubai-aquarium-tickets-and-experiences-1005433"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Hoi",
-"category": "Food",
-"discount": 20,
-"text": "Get Flat 20% off up to 120 INR on 50+ outlets / restaurants at Hyderabad Airport",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hoi-get-flat-20-off-up-to-120-inr-on-50-outlets-restaurants-at-hyderabad-airport-1005423"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Hoi",
-"category": "Food",
-"discount": 20,
-"text": "Get Flat 20% off up to 120 INR on 50+ outlets / restaurants at Hyderabad Airport",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hoi-get-flat-20-off-up-to-120-inr-on-50-outlets-restaurants-at-hyderabad-airport-1005423"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Hoi",
-"category": "Food",
-"discount": 20,
-"text": "Get Flat 20% off up to 120 INR on 50+ outlets / restaurants at Goa Airport",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hoi-get-flat-20-off-up-to-120-inr-on-50-outlets-restaurants-at-goa-airport-1005422"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Hoi",
-"category": "Food",
-"discount": 20,
-"text": "Get Flat 20% off up to 120 INR on 50+ outlets / restaurants at Goa Airport",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hoi-get-flat-20-off-up-to-120-inr-on-50-outlets-restaurants-at-goa-airport-1005422"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Hoi",
-"category": "Food",
-"discount": 20,
-"text": "Get Flat 20% off up to 120 INR on 50+ outlets / restaurants at Delhi Airport",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hoi-get-flat-20-off-up-to-120-inr-on-50-outlets-restaurants-at-delhi-airport-1005421"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Hoi",
-"category": "Food",
-"discount": 20,
-"text": "Get Flat 20% off up to 120 INR on 50+ outlets / restaurants at Delhi Airport",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hoi-get-flat-20-off-up-to-120-inr-on-50-outlets-restaurants-at-delhi-airport-1005421"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Hongs Kitchen",
-"category": "Food",
-"discount": 0,
-"text": "Get Flat Rs. 120 off on Your First 3 Orders",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hongs-kitchen-get-flat-rs-120-off-on-your-first-3-orders-1005451"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Hongs Kitchen",
-"category": "Food",
-"discount": 0,
-"text": "Get Flat Rs. 120 off on Your First 3 Orders",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hongs-kitchen-get-flat-rs-120-off-on-your-first-3-orders-1005451"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Licious",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs. 100 off + Rs. 75 Cashback on Licious",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/licious-get-flat-rs-100-off-rs-75-cashback-on-licious-1005485"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Licious",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs. 100 off + Rs. 75 Cashback on Licious",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/licious-get-flat-rs-100-off-rs-75-cashback-on-licious-1005485"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Madame Tussauds",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Madame Tussauds tickets",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/madame-tussauds-get-upto-10-off-on-madame-tussauds-tickets-1005434"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Madame Tussauds",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Madame Tussauds tickets",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/madame-tussauds-get-upto-10-off-on-madame-tussauds-tickets-1005434"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "MyTrip",
-"category": "Other",
-"discount": 3,
-"text": "Save 3% on flights with MyTrip!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/mytrip-save-3-on-flights-with-mytrip-1005437"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "MyTrip",
-"category": "Other",
-"discount": 3,
-"text": "Save 3% on flights with MyTrip!",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/mytrip-save-3-on-flights-with-mytrip-1005437"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Sentosa Cable Car",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Sentosa Cable Car tickets",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/sentosa-cable-car-get-upto-10-off-on-sentosa-cable-car-tickets-1005435"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Sentosa Cable Car",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Sentosa Cable Car tickets",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/sentosa-cable-car-get-upto-10-off-on-sentosa-cable-car-tickets-1005435"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Universal Studios",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Universal Studios tickets and experiences",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/universal-studios-get-upto-10-off-on-universal-studios-tickets-and-experiences-1005436"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Universal Studios",
-"category": "Other",
-"discount": 10,
-"text": "Get upto 10% off on Universal Studios tickets and experiences",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/universal-studios-get-upto-10-off-on-universal-studios-tickets-and-experiences-1005436"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Urban Ladder",
-"category": "Other",
-"discount": 10,
-"text": "Additional 10% off on orders above 5K",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/urban-ladder-additional-10-off-on-orders-above-5k-1005393"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Urban Ladder",
-"category": "Other",
-"discount": 10,
-"text": "Additional 10% off on orders above 5K",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/urban-ladder-additional-10-off-on-orders-above-5k-1005393"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Lifestyle",
-"category": "Other",
-"discount": 15,
-"text": "Additional 15% off on a minimum spend of Rs 1999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lifestyle-additional-15-off-on-a-minimum-spend-of-rs-1999-1005455"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Lifestyle",
-"category": "Other",
-"discount": 15,
-"text": "Additional 15% off on a minimum spend of Rs 1999",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lifestyle-additional-15-off-on-a-minimum-spend-of-rs-1999-1005455"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Yatra",
-"category": "Travel",
-"discount": 0,
-"text": "Get Upto Rs.5000 off on domestic hotels",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-get-upto-rs5000-off-on-domestic-hotels-1005498"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Yatra",
-"category": "Travel",
-"discount": 0,
-"text": "Get Upto Rs.5000 off on domestic hotels",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-get-upto-rs5000-off-on-domestic-hotels-1005498"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 0,
-"text": "Get Up to Rs. 700 off on Domestic Flight Bookings",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-up-to-rs-700-off-on-domestic-flight-bookings-1005367"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 0,
-"text": "Get Up to Rs. 700 off on Domestic Flight Bookings",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-up-to-rs-700-off-on-domestic-flight-bookings-1005367"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Mothercare",
-"category": "Other",
-"discount": 10,
-"text": "Additional 10% off on all products with Mothercare’s exclusive offer",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/mothercare-additional-10-off-on-all-products-with-mothercares-exclusive-offer-1005392"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Mothercare",
-"category": "Other",
-"discount": 10,
-"text": "Additional 10% off on all products with Mothercare’s exclusive offer",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/mothercare-additional-10-off-on-all-products-with-mothercares-exclusive-offer-1005392"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "GoMechanic",
-"category": "Other",
-"discount": 0,
-"text": "1 year Car Roadside Assistance membership at Rs 2",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gomechanic-1-year-car-roadside-assistance-membership-at-rs-2-1004543"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "GoMechanic",
-"category": "Other",
-"discount": 0,
-"text": "1 year Car Roadside Assistance membership at Rs 2",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gomechanic-1-year-car-roadside-assistance-membership-at-rs-2-1004543"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "GoMechanic",
-"category": "Other",
-"discount": 0,
-"text": "1 year Car Roadside Assistance membership at Rs 2",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gomechanic-1-year-car-roadside-assistance-membership-at-rs-2-1004543"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "GoMechanic",
-"category": "Other",
-"discount": 0,
-"text": "1 year Car Roadside Assistance membership at Rs 2",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gomechanic-1-year-car-roadside-assistance-membership-at-rs-2-1004543"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "GoMechanic",
-"category": "Other",
-"discount": 0,
-"text": "1 year Car Roadside Assistance membership at Rs 2",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gomechanic-1-year-car-roadside-assistance-membership-at-rs-2-1004543"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "GoMechanic",
-"category": "Other",
-"discount": 0,
-"text": "1 year Car Roadside Assistance membership at Rs 2",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gomechanic-1-year-car-roadside-assistance-membership-at-rs-2-1004543"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "GoMechanic",
-"category": "Other",
-"discount": 0,
-"text": "1 year Car Roadside Assistance membership at Rs 2",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/gomechanic-1-year-car-roadside-assistance-membership-at-rs-2-1004543"
-},
-{
-"card": "in-hdfc-credit",
 "merchant": "Travellers Journey",
 "category": "Travel",
 "discount": 0,
@@ -3596,48 +424,6 @@
 "url": "https://www.hdfc.bank.in/ps/offers/travellers-journey-up-to-rs15000-off-on-hdfc-bank-cards-1004542"
 },
 {
-"card": "in-hdfc-infinia",
-"merchant": "Dine and Save with Visa",
-"category": "Other",
-"discount": 0,
-"text": "Dine With VISA",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/dine-and-save-with-visa-dine-with-visa-1004878"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Dine and Save with Visa",
-"category": "Other",
-"discount": 0,
-"text": "Dine With VISA",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/dine-and-save-with-visa-dine-with-visa-1004878"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Dine and Save with Visa",
-"category": "Other",
-"discount": 0,
-"text": "Dine With VISA",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/dine-and-save-with-visa-dine-with-visa-1004878"
-},
-{
 "card": "in-hdfc-credit",
 "merchant": "Victoria's Secret",
 "category": "Other",
@@ -4756,118 +1542,6 @@
 "days": "",
 "validTill": "2027-03-08",
 "url": "https://www.hdfc.bank.in/ps/offers/nike-kids-get-additional-5-instant-discount-with-hdfc-bank-cards-and-easyemi-on-debitcredit-cards-1005345"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Carepass",
-"category": "Other",
-"discount": 10,
-"text": "10% Off on HDFC Bank Credit/Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/carepass-10-off-on-hdfc-bank-creditdebit-cards-1005317"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Carepass",
-"category": "Other",
-"discount": 10,
-"text": "10% Off on HDFC Bank Credit/Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/carepass-10-off-on-hdfc-bank-creditdebit-cards-1005317"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Carepass",
-"category": "Other",
-"discount": 10,
-"text": "10% Off on HDFC Bank Credit/Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/carepass-10-off-on-hdfc-bank-creditdebit-cards-1005317"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Carepass",
-"category": "Other",
-"discount": 10,
-"text": "10% Off on HDFC Bank Credit/Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/carepass-10-off-on-hdfc-bank-creditdebit-cards-1005317"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Carepass",
-"category": "Other",
-"discount": 10,
-"text": "10% Off on HDFC Bank Credit/Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/carepass-10-off-on-hdfc-bank-creditdebit-cards-1005317"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Carepass",
-"category": "Other",
-"discount": 10,
-"text": "10% Off on HDFC Bank Credit/Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/carepass-10-off-on-hdfc-bank-creditdebit-cards-1005317"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Carepass",
-"category": "Other",
-"discount": 10,
-"text": "10% Off on HDFC Bank Credit/Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/carepass-10-off-on-hdfc-bank-creditdebit-cards-1005317"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Carepass",
-"category": "Other",
-"discount": 10,
-"text": "10% Off on HDFC Bank Credit/Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/carepass-10-off-on-hdfc-bank-creditdebit-cards-1005317"
 },
 {
 "card": "in-hdfc-credit",
@@ -4966,118 +1640,6 @@
 "days": "",
 "validTill": "2027-08-14",
 "url": "https://www.hdfc.bank.in/ps/offers/nua-woman-up-to-40-off-on-hdfc-bank-cards-1005168"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "USPA",
-"category": "Beauty",
-"discount": 15,
-"text": "Get additional 15% off on shopping for 2499/- and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/uspa-get-additional-15-off-on-shopping-for-2499-and-above-1005369"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "USPA",
-"category": "Beauty",
-"discount": 15,
-"text": "Get additional 15% off on shopping for 2499/- and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/uspa-get-additional-15-off-on-shopping-for-2499-and-above-1005369"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "USPA",
-"category": "Beauty",
-"discount": 15,
-"text": "Get additional 15% off on shopping for 2499/- and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/uspa-get-additional-15-off-on-shopping-for-2499-and-above-1005369"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "USPA",
-"category": "Beauty",
-"discount": 15,
-"text": "Get additional 15% off on shopping for 2499/- and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/uspa-get-additional-15-off-on-shopping-for-2499-and-above-1005369"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "USPA",
-"category": "Beauty",
-"discount": 15,
-"text": "Get additional 15% off on shopping for 2499/- and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/uspa-get-additional-15-off-on-shopping-for-2499-and-above-1005369"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "USPA",
-"category": "Beauty",
-"discount": 15,
-"text": "Get additional 15% off on shopping for 2499/- and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/uspa-get-additional-15-off-on-shopping-for-2499-and-above-1005369"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "USPA",
-"category": "Beauty",
-"discount": 15,
-"text": "Get additional 15% off on shopping for 2499/- and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/uspa-get-additional-15-off-on-shopping-for-2499-and-above-1005369"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "USPA",
-"category": "Beauty",
-"discount": 15,
-"text": "Get additional 15% off on shopping for 2499/- and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/uspa-get-additional-15-off-on-shopping-for-2499-and-above-1005369"
 },
 {
 "card": "in-hdfc-credit",
@@ -5456,650 +2018,6 @@
 "days": "",
 "validTill": "2027-03-31",
 "url": "https://www.hdfc.bank.in/ps/offers/cleartax-up-to-75-off-on-hdfc-bank-cards-1004864"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Coach",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/coach-get-additional-10-off-on-minimum-spends-of-10000-1005384"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Coach",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/coach-get-additional-10-off-on-minimum-spends-of-10000-1005384"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Coach",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/coach-get-additional-10-off-on-minimum-spends-of-10000-1005384"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Coach",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/coach-get-additional-10-off-on-minimum-spends-of-10000-1005384"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Coach",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/coach-get-additional-10-off-on-minimum-spends-of-10000-1005384"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Coach",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/coach-get-additional-10-off-on-minimum-spends-of-10000-1005384"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Coach",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/coach-get-additional-10-off-on-minimum-spends-of-10000-1005384"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Coach",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/coach-get-additional-10-off-on-minimum-spends-of-10000-1005384"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Bewakoof",
-"category": "Other",
-"discount": 15,
-"text": "15% off on a minimum transaction of Rs 499 at Bewakoof",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bewakoof-15-off-on-a-minimum-transaction-of-rs-499-at-bewakoof-907583"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Bewakoof",
-"category": "Other",
-"discount": 15,
-"text": "15% off on a minimum transaction of Rs 499 at Bewakoof",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bewakoof-15-off-on-a-minimum-transaction-of-rs-499-at-bewakoof-907583"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Urban Company",
-"category": "Other",
-"discount": 25,
-"text": "Get 25% off on Urban Company Services, Up to AED 30",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/urban-company-get-25-off-on-urban-company-services-up-to-aed-30-907745"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Urban Company",
-"category": "Other",
-"discount": 25,
-"text": "Get 25% off on Urban Company Services, Up to AED 30",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/urban-company-get-25-off-on-urban-company-services-up-to-aed-30-907745"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Thalaiva Biryani",
-"category": "Food",
-"discount": 0,
-"text": "Get Flat 100 off on orders above 249",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/thalaiva-biryani-get-flat-100-off-on-orders-above-249-915702"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Thalaiva Biryani",
-"category": "Food",
-"discount": 0,
-"text": "Get Flat 100 off on orders above 249",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/thalaiva-biryani-get-flat-100-off-on-orders-above-249-915702"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "The Biryani Life",
-"category": "Food",
-"discount": 0,
-"text": "Get Flat 100 off on orders above 249",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/the-biryani-life-get-flat-100-off-on-orders-above-249-915703"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "The Biryani Life",
-"category": "Food",
-"discount": 0,
-"text": "Get Flat 100 off on orders above 249",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/the-biryani-life-get-flat-100-off-on-orders-above-249-915703"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "AJ Hackett Bungy New Zealand",
-"category": "Other",
-"discount": 10,
-"text": "10% off All AJ Hackett Bungy NZ Experiences",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/aj-hackett-bungy-new-zealand-10-off-all-aj-hackett-bungy-nz-experiences-1005387"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "AJ Hackett Bungy New Zealand",
-"category": "Other",
-"discount": 10,
-"text": "10% off All AJ Hackett Bungy NZ Experiences",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/aj-hackett-bungy-new-zealand-10-off-all-aj-hackett-bungy-nz-experiences-1005387"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Noon",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% Cashback on your purchases at Noon when you pay with your Visa card.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/noon-get-up-to-15-cashback-on-your-purchases-at-noon-when-you-pay-with-your-visa-card-1005531"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Noon",
-"category": "Other",
-"discount": 15,
-"text": "Get up to 15% Cashback on your purchases at Noon when you pay with your Visa card.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/noon-get-up-to-15-cashback-on-your-purchases-at-noon-when-you-pay-with-your-visa-card-1005531"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Snitch",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% OFF on purchases of Rs 2499/-",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/snitch-get-20-off-on-purchases-of-rs-2499-1005522"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Snitch",
-"category": "Other",
-"discount": 20,
-"text": "Get 20% OFF on purchases of Rs 2499/-",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/snitch-get-20-off-on-purchases-of-rs-2499-1005522"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Snitch",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% OFF",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/snitch-get-15-off-1005520"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Snitch",
-"category": "Other",
-"discount": 15,
-"text": "Get 15% OFF",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/snitch-get-15-off-1005520"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Snitch",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 500 off on purchases of Rs 2299/-",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/snitch-get-rs-500-off-on-purchases-of-rs-2299-1005530"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Snitch",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 500 off on purchases of Rs 2299/-",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/snitch-get-rs-500-off-on-purchases-of-rs-2299-1005530"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Amazon Audible",
-"category": "Other",
-"discount": 0,
-"text": "Get 2 Months of Audible Premium Plus",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/amazon-audible-get-2-months-of-audible-premium-plus-1005521"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Amazon Audible",
-"category": "Other",
-"discount": 0,
-"text": "Get 2 Months of Audible Premium Plus",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/amazon-audible-get-2-months-of-audible-premium-plus-1005521"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Ultra Jhakaas",
-"category": "Other",
-"discount": 25,
-"text": "Get 25% off on Annual Plans",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/ultra-jhakaas-get-25-off-on-annual-plans-1005523"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Ultra Jhakaas",
-"category": "Other",
-"discount": 25,
-"text": "Get 25% off on Annual Plans",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/ultra-jhakaas-get-25-off-on-annual-plans-1005523"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Satya Paul",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/satya-paul-get-additional-10-off-on-minimum-spends-of-10000-1005526"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Satya Paul",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/satya-paul-get-additional-10-off-on-minimum-spends-of-10000-1005526"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Swarvoski",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/swarvoski-get-additional-10-off-on-minimum-spends-of-10000-1005527"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Swarvoski",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/swarvoski-get-additional-10-off-on-minimum-spends-of-10000-1005527"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Kapiva",
-"category": "Other",
-"discount": 15,
-"text": "Get Flat 15% off on MOV of 599",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/kapiva-get-flat-15-off-on-mov-of-599-1005477"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Kapiva",
-"category": "Other",
-"discount": 15,
-"text": "Get Flat 15% off on MOV of 599",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/kapiva-get-flat-15-off-on-mov-of-599-1005477"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Pepperfry",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% Instant Discount up to INR 1,600 on Your First Pepperfry Order",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/pepperfry-get-10-instant-discount-up-to-inr-1600-on-your-first-pepperfry-order-1005519"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Pepperfry",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% Instant Discount up to INR 1,600 on Your First Pepperfry Order",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/pepperfry-get-10-instant-discount-up-to-inr-1600-on-your-first-pepperfry-order-1005519"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off on AC Train Bookings – Up to Rs. 100 Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-10-off-on-ac-train-bookings-up-to-rs-100-off-1005535"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off on AC Train Bookings – Up to Rs. 100 Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-10-off-on-ac-train-bookings-up-to-rs-100-off-1005535"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off on AC Train Bookings – Up to Rs. 100 Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-10-off-on-ac-train-bookings-up-to-rs-100-off-1005535"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off on AC Train Bookings – Up to Rs. 100 Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-10-off-on-ac-train-bookings-up-to-rs-100-off-1005535"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off on AC Train Bookings – Up to Rs. 100 Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-10-off-on-ac-train-bookings-up-to-rs-100-off-1005535"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off on AC Train Bookings – Up to Rs. 100 Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-10-off-on-ac-train-bookings-up-to-rs-100-off-1005535"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off on AC Train Bookings – Up to Rs. 100 Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-10-off-on-ac-train-bookings-up-to-rs-100-off-1005535"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Cleartrip",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off on AC Train Bookings – Up to Rs. 100 Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/cleartrip-get-10-off-on-ac-train-bookings-up-to-rs-100-off-1005535"
 },
 {
 "card": "in-hdfc-credit",
@@ -6229,902 +2147,6 @@
 },
 {
 "card": "in-hdfc-credit",
-"merchant": "Man Company",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs. 250 Off on minimum purchase of Rs.749",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/man-company-get-flat-rs-250-off-on-minimum-purchase-of-rs749-1005363"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Man Company",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs. 250 Off on minimum purchase of Rs.749",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/man-company-get-flat-rs-250-off-on-minimum-purchase-of-rs749-1005363"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "LOccitane",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% discount on all individual services",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/loccitane-get-10-discount-on-all-individual-services-1005385"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "LOccitane",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% discount on all individual services",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/loccitane-get-10-discount-on-all-individual-services-1005385"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "LOccitane",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% discount on all individual services",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/loccitane-get-10-discount-on-all-individual-services-1005385"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "LOccitane",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% discount on all individual services",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/loccitane-get-10-discount-on-all-individual-services-1005385"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "LOccitane",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% discount on all individual services",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/loccitane-get-10-discount-on-all-individual-services-1005385"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "LOccitane",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% discount on all individual services",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/loccitane-get-10-discount-on-all-individual-services-1005385"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "LOccitane",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% discount on all individual services",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/loccitane-get-10-discount-on-all-individual-services-1005385"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "LOccitane",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% discount on all individual services",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/loccitane-get-10-discount-on-all-individual-services-1005385"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Colorbar",
-"category": "Other",
-"discount": 0,
-"text": "Rs. 500 off on purchase of Rs. 2500 & above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/colorbar-rs-500-off-on-purchase-of-rs-2500-above-1005505"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Colorbar",
-"category": "Other",
-"discount": 0,
-"text": "Rs. 500 off on purchase of Rs. 2500 & above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/colorbar-rs-500-off-on-purchase-of-rs-2500-above-1005505"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "The Pant Project",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs. 1,000 off on cart value above Rs. 5,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/the-pant-project-get-rs-1000-off-on-cart-value-above-rs-5000-1005492"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "The Pant Project",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs. 1,000 off on cart value above Rs. 5,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/the-pant-project-get-rs-1000-off-on-cart-value-above-rs-5000-1005492"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Thailand",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-thailand-1005513"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Thailand",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-thailand-1005513"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Thailand",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-thailand-1005513"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Thailand",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-thailand-1005513"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Thailand",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-thailand-1005513"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Thailand",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-thailand-1005513"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Thailand",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-thailand-1005513"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Thailand",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-thailand-1005513"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Singapore",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-singapore-1005512"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Singapore",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-singapore-1005512"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Singapore",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-singapore-1005512"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Singapore",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-singapore-1005512"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Singapore",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-singapore-1005512"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Singapore",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-singapore-1005512"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Singapore",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-singapore-1005512"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Grab",
-"category": "Travel",
-"discount": 0,
-"text": "100% off Grab Travel Pass in Singapore",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/grab-100-off-grab-travel-pass-in-singapore-1005512"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "US PIZZA",
-"category": "Food",
-"discount": 0,
-"text": "Buy 1 Get 1 Free",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/us-pizza-buy-1-get-1-free-1005510"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "US PIZZA",
-"category": "Food",
-"discount": 0,
-"text": "Buy 1 Get 1 Free",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/us-pizza-buy-1-get-1-free-1005510"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "US PIZZA",
-"category": "Food",
-"discount": 0,
-"text": "Buy 1 Get 1 Free",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/us-pizza-buy-1-get-1-free-1005510"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "US PIZZA",
-"category": "Food",
-"discount": 0,
-"text": "Buy 1 Get 1 Free",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/us-pizza-buy-1-get-1-free-1005510"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "US PIZZA",
-"category": "Food",
-"discount": 0,
-"text": "Buy 1 Get 1 Free",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/us-pizza-buy-1-get-1-free-1005510"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "US PIZZA",
-"category": "Food",
-"discount": 0,
-"text": "Buy 1 Get 1 Free",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/us-pizza-buy-1-get-1-free-1005510"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "US PIZZA",
-"category": "Food",
-"discount": 0,
-"text": "Buy 1 Get 1 Free",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/us-pizza-buy-1-get-1-free-1005510"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "US PIZZA",
-"category": "Food",
-"discount": 0,
-"text": "Buy 1 Get 1 Free",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/us-pizza-buy-1-get-1-free-1005510"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Emporio Armani",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/emporio-armani-get-additional-10-off-on-minimum-spends-of-10000-1005532"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Emporio Armani",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/emporio-armani-get-additional-10-off-on-minimum-spends-of-10000-1005532"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Emporio Armani",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/emporio-armani-get-additional-10-off-on-minimum-spends-of-10000-1005532"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Emporio Armani",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/emporio-armani-get-additional-10-off-on-minimum-spends-of-10000-1005532"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Emporio Armani",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/emporio-armani-get-additional-10-off-on-minimum-spends-of-10000-1005532"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Emporio Armani",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/emporio-armani-get-additional-10-off-on-minimum-spends-of-10000-1005532"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Emporio Armani",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/emporio-armani-get-additional-10-off-on-minimum-spends-of-10000-1005532"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Emporio Armani",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/emporio-armani-get-additional-10-off-on-minimum-spends-of-10000-1005532"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Joyalukkas",
-"category": "Fashion",
-"discount": 20,
-"text": "Get 20% discount on making charges for Gold, Diamond, and Silver jewellery from the Barcode Rate",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/joyalukkas-get-20-discount-on-making-charges-for-gold-diamond-and-silver-jewellery-from-the-barcode-rate-1005511"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Joyalukkas",
-"category": "Fashion",
-"discount": 20,
-"text": "Get 20% discount on making charges for Gold, Diamond, and Silver jewellery from the Barcode Rate",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/joyalukkas-get-20-discount-on-making-charges-for-gold-diamond-and-silver-jewellery-from-the-barcode-rate-1005511"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Joyalukkas",
-"category": "Fashion",
-"discount": 20,
-"text": "Get 20% discount on making charges for Gold, Diamond, and Silver jewellery from the Barcode Rate",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/joyalukkas-get-20-discount-on-making-charges-for-gold-diamond-and-silver-jewellery-from-the-barcode-rate-1005511"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Joyalukkas",
-"category": "Fashion",
-"discount": 20,
-"text": "Get 20% discount on making charges for Gold, Diamond, and Silver jewellery from the Barcode Rate",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/joyalukkas-get-20-discount-on-making-charges-for-gold-diamond-and-silver-jewellery-from-the-barcode-rate-1005511"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Joyalukkas",
-"category": "Fashion",
-"discount": 20,
-"text": "Get 20% discount on making charges for Gold, Diamond, and Silver jewellery from the Barcode Rate",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/joyalukkas-get-20-discount-on-making-charges-for-gold-diamond-and-silver-jewellery-from-the-barcode-rate-1005511"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Joyalukkas",
-"category": "Fashion",
-"discount": 20,
-"text": "Get 20% discount on making charges for Gold, Diamond, and Silver jewellery from the Barcode Rate",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/joyalukkas-get-20-discount-on-making-charges-for-gold-diamond-and-silver-jewellery-from-the-barcode-rate-1005511"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Joyalukkas",
-"category": "Fashion",
-"discount": 20,
-"text": "Get 20% discount on making charges for Gold, Diamond, and Silver jewellery from the Barcode Rate",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/joyalukkas-get-20-discount-on-making-charges-for-gold-diamond-and-silver-jewellery-from-the-barcode-rate-1005511"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Joyalukkas",
-"category": "Fashion",
-"discount": 20,
-"text": "Get 20% discount on making charges for Gold, Diamond, and Silver jewellery from the Barcode Rate",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/joyalukkas-get-20-discount-on-making-charges-for-gold-diamond-and-silver-jewellery-from-the-barcode-rate-1005511"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Michael Kors",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/michael-kors-get-additional-10-off-on-minimum-spends-of-10000-1005534"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Michael Kors",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/michael-kors-get-additional-10-off-on-minimum-spends-of-10000-1005534"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Michael Kors",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/michael-kors-get-additional-10-off-on-minimum-spends-of-10000-1005534"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Michael Kors",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/michael-kors-get-additional-10-off-on-minimum-spends-of-10000-1005534"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Michael Kors",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/michael-kors-get-additional-10-off-on-minimum-spends-of-10000-1005534"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Michael Kors",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/michael-kors-get-additional-10-off-on-minimum-spends-of-10000-1005534"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Michael Kors",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/michael-kors-get-additional-10-off-on-minimum-spends-of-10000-1005534"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Michael Kors",
-"category": "Other",
-"discount": 10,
-"text": "Get Additional 10% off on minimum spends of ₹10,000",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/michael-kors-get-additional-10-off-on-minimum-spends-of-10000-1005534"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Netmeds",
-"category": "Other",
-"discount": 12,
-"text": "Flat discount of 12% on Medicines across the platform +10% extra discount for new users",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/netmeds-flat-discount-of-12-on-medicines-across-the-platform-10-extra-discount-for-new-users-913669"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Netmeds",
-"category": "Other",
-"discount": 12,
-"text": "Flat discount of 12% on Medicines across the platform +10% extra discount for new users",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/netmeds-flat-discount-of-12-on-medicines-across-the-platform-10-extra-discount-for-new-users-913669"
-},
-{
-"card": "in-hdfc-credit",
 "merchant": "Ferns N Petals",
 "category": "Other",
 "discount": 8,
@@ -7153,34 +2175,6 @@
 },
 {
 "card": "in-hdfc-credit",
-"merchant": "Tattva Spa",
-"category": "Beauty",
-"discount": 20,
-"text": "Flat 20% off on Full Body Massage(Swedish/Deep Tissue/Indian Abhyanga 60/90 Mins)",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/tattva-spa-flat-20-off-on-full-body-massageswedishdeep-tissueindian-abhyanga-6090-mins-1005518"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Tattva Spa",
-"category": "Beauty",
-"discount": 20,
-"text": "Flat 20% off on Full Body Massage(Swedish/Deep Tissue/Indian Abhyanga 60/90 Mins)",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/tattva-spa-flat-20-off-on-full-body-massageswedishdeep-tissueindian-abhyanga-6090-mins-1005518"
-},
-{
-"card": "in-hdfc-credit",
 "merchant": "Max Fashion",
 "category": "Fashion",
 "discount": 0,
@@ -7192,258 +2186,6 @@
 "days": "",
 "validTill": "2038-01-16",
 "url": "https://www.hdfc.bank.in/ps/offers/max-fashion"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Lifestyle",
-"category": "Other",
-"discount": 0,
-"text": "Rs.500 off on order value 2499 and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lifestyle-rs500-off-on-order-value-2499-and-above-1005506"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Lifestyle",
-"category": "Other",
-"discount": 0,
-"text": "Rs.500 off on order value 2499 and above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lifestyle-rs500-off-on-order-value-2499-and-above-1005506"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Lifestyle",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 250 Off on Shopping of 1499 and above on Lifestyle products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lifestyle-get-rs-250-off-on-shopping-of-1499-and-above-on-lifestyle-products-909900"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Lifestyle",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 250 Off on Shopping of 1499 and above on Lifestyle products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lifestyle-get-rs-250-off-on-shopping-of-1499-and-above-on-lifestyle-products-909900"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Hamleys",
-"category": "Other",
-"discount": 20,
-"text": "Get Additional 20% off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hamleys-get-additional-20-off-1004482"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Hamleys",
-"category": "Other",
-"discount": 20,
-"text": "Get Additional 20% off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/hamleys-get-additional-20-off-1004482"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Croma",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat ₹4,000 discount on Apple Iphone 17 Pro & 17 Pro Max with HDFC Bank Credit Cards & EASYEMI on Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/croma-get-flat-4000-discount-on-apple-iphone-17-pro-17-pro-max-with-hdfc-bank-credit-cards-easyemi-on-debitcredit-cards-1005805"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Croma",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat ₹4,000 discount on Apple Iphone 17 Pro & 17 Pro Max with HDFC Bank Credit Cards & EASYEMI on Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/croma-get-flat-4000-discount-on-apple-iphone-17-pro-17-pro-max-with-hdfc-bank-credit-cards-easyemi-on-debitcredit-cards-1005805"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Bigbasket",
-"category": "Other",
-"discount": 0,
-"text": "Get flat Rs 4,000 on Iphone 17 Pro & 17 Pro Max on the BigBasket App",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bigbasket-get-flat-rs-4000-on-iphone-17-pro-17-pro-max-on-the-bigbasket-app-1005818"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Bigbasket",
-"category": "Other",
-"discount": 0,
-"text": "Get flat Rs 4,000 on Iphone 17 Pro & 17 Pro Max on the BigBasket App",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/bigbasket-get-flat-rs-4000-on-iphone-17-pro-17-pro-max-on-the-bigbasket-app-1005818"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Surat Diamond",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 5,000 Instant Discount on HDFC Bank Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/surat-diamond-get-rs-5000-instant-discount-on-hdfc-bank-debitcredit-cards-1005829"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Surat Diamond",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 5,000 Instant Discount on HDFC Bank Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/surat-diamond-get-rs-5000-instant-discount-on-hdfc-bank-debitcredit-cards-1005829"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Surat Diamond",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 5,000 Instant Discount on HDFC Bank Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/surat-diamond-get-rs-5000-instant-discount-on-hdfc-bank-debitcredit-cards-1005829"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Surat Diamond",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 5,000 Instant Discount on HDFC Bank Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/surat-diamond-get-rs-5000-instant-discount-on-hdfc-bank-debitcredit-cards-1005829"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Surat Diamond",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 5,000 Instant Discount on HDFC Bank Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/surat-diamond-get-rs-5000-instant-discount-on-hdfc-bank-debitcredit-cards-1005829"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Surat Diamond",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 5,000 Instant Discount on HDFC Bank Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/surat-diamond-get-rs-5000-instant-discount-on-hdfc-bank-debitcredit-cards-1005829"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Surat Diamond",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 5,000 Instant Discount on HDFC Bank Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/surat-diamond-get-rs-5000-instant-discount-on-hdfc-bank-debitcredit-cards-1005829"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Surat Diamond",
-"category": "Other",
-"discount": 0,
-"text": "Get Rs 5,000 Instant Discount on HDFC Bank Debit/Credit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/surat-diamond-get-rs-5000-instant-discount-on-hdfc-bank-debitcredit-cards-1005829"
 },
 {
 "card": "in-hdfc-credit",
@@ -7559,118 +2301,6 @@
 },
 {
 "card": "in-hdfc-credit",
-"merchant": "Google Pixel",
-"category": "Other",
-"discount": 0,
-"text": "Get up to Rs. 11,000 CashBack on Google Pixel",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/google-pixel-get-up-to-rs-11000-cashback-on-google-pixel-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-1005584"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Google Pixel",
-"category": "Other",
-"discount": 0,
-"text": "Get up to Rs. 11,000 CashBack on Google Pixel",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/google-pixel-get-up-to-rs-11000-cashback-on-google-pixel-with-easyemi-on-hdfc-bank-debitcredit-cards-cardless-1005584"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Xiaomi",
-"category": "Fashion",
-"discount": 0,
-"text": "Get a flat Rs 300 off on the Xiaomi Watch 5 Lite",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/xiaomi-get-a-flat-rs-300-off-on-the-xiaomi-watch-5-lite-1005450"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Xiaomi",
-"category": "Fashion",
-"discount": 0,
-"text": "Get a flat Rs 300 off on the Xiaomi Watch 5 Lite",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/xiaomi-get-a-flat-rs-300-off-on-the-xiaomi-watch-5-lite-1005450"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Samsung Mobile",
-"category": "Other",
-"discount": 0,
-"text": "Get up to Rs 15,000 Cashback on Samsung",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/samsung-mobile-get-up-to-rs-15000-cashback-on-samsung-phones-tabs-and-wearables-1005537"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Samsung Mobile",
-"category": "Other",
-"discount": 0,
-"text": "Get up to Rs 15,000 Cashback on Samsung",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/samsung-mobile-get-up-to-rs-15000-cashback-on-samsung-phones-tabs-and-wearables-1005537"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "JBL",
-"category": "Other",
-"discount": 15,
-"text": "Get Flat 15% off on JBL bestsellers",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/jbl-get-flat-15-off-on-jbl-bestsellers-1005419"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "JBL",
-"category": "Other",
-"discount": 15,
-"text": "Get Flat 15% off on JBL bestsellers",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/jbl-get-flat-15-off-on-jbl-bestsellers-1005419"
-},
-{
-"card": "in-hdfc-credit",
 "merchant": "BookMyJab",
 "category": "Other",
 "discount": 30,
@@ -7780,118 +2410,6 @@
 "days": "",
 "validTill": "2027-03-31",
 "url": "https://www.hdfc.bank.in/ps/offers/bookmyjab-get-30-off-with-hdfc-bank-debitcredit-cards-1005831"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Lenovo",
-"category": "Other",
-"discount": 0,
-"text": "Additional Rs. 5000 off on PCs/ Laptops at Lenovo Online Store",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lenovo-additional-rs-5000-off-on-pcs-laptops-at-lenovo-online-store-1005458"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Lenovo",
-"category": "Other",
-"discount": 0,
-"text": "Additional Rs. 5000 off on PCs/ Laptops at Lenovo Online Store",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lenovo-additional-rs-5000-off-on-pcs-laptops-at-lenovo-online-store-1005458"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Lenovo",
-"category": "Other",
-"discount": 0,
-"text": "Additional Rs. 3500 off on PCs/ Laptops at Lenovo Online Store",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lenovo-additional-rs-3500-off-on-pcs-laptops-at-lenovo-online-store-1005457"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Lenovo",
-"category": "Other",
-"discount": 0,
-"text": "Additional Rs. 3500 off on PCs/ Laptops at Lenovo Online Store",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lenovo-additional-rs-3500-off-on-pcs-laptops-at-lenovo-online-store-1005457"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Lenovo",
-"category": "Other",
-"discount": 0,
-"text": "Additional Rs 1000 off on Tabs at Lenovo Online Store",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lenovo-additional-rs-1000-off-on-tabs-at-lenovo-online-store-1005456"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Lenovo",
-"category": "Other",
-"discount": 0,
-"text": "Additional Rs 1000 off on Tabs at Lenovo Online Store",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/lenovo-additional-rs-1000-off-on-tabs-at-lenovo-online-store-1005456"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Sennheiser",
-"category": "Other",
-"discount": 10,
-"text": "Get Flat 10% off on headphones above 10k",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/sennheiser-get-flat-10-off-on-headphones-above-10k-1005416"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Sennheiser",
-"category": "Other",
-"discount": 10,
-"text": "Get Flat 10% off on headphones above 10k",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.hdfc.bank.in/ps/offers/sennheiser-get-flat-10-off-on-headphones-above-10k-1005416"
 },
 {
 "card": "in-hdfc-credit",
@@ -14460,6 +8978,1210 @@
 "url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004023"
 },
 {
+"card": "in-hdfc-credit",
+"merchant": "Ritu Kumar Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004152"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Ritu Kumar Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004066"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Ritu Kumar Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/ritu-kumar-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004195"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Rowan Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004153"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Rowan Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004024"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Rowan Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004827"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Rowan Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004196"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Rowan Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/rowan-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004067"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Sandro Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004154"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Sandro Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004828"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Sandro Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004197"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Sandro Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004025"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Sandro Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sandro-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004068"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Subway",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/subway-1-cashback-on-e-voucher-purchase-1003879"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Subway",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/subway-15-cashback-on-e-voucher-purchase-1003900"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Subway",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/subway-4x-reward-points-on-e-voucher-purchase-1004786"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Subway",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/subway-5-cashback-on-e-voucher-purchase-1003963"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Subway",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/subway-5-cash-points-on-e-voucher-purchase-1003942"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Subway",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/subway-5-cash-points-on-e-voucher-purchase-1003942"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Sunglass Hut Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004829"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Sunglass Hut Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004198"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Sunglass Hut Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004069"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Sunglass Hut Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004155"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Sunglass Hut Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/sunglass-hut-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004026"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Superdry Sport Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004830"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Superdry Sport Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004070"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Superdry Sport Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004027"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Superdry Sport Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004156"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Superdry Sport Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/superdry-sport-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004199"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Taj Hotels J Wellness Circle",
+"category": "Travel",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-4x-reward-points-on-e-voucher-purchase-1004787"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Taj Hotels J Wellness Circle",
+"category": "Travel",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-5-cash-points-on-e-voucher-purchase-1003943"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Taj Hotels J Wellness Circle",
+"category": "Travel",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-5-cash-points-on-e-voucher-purchase-1003943"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Taj Hotels J Wellness Circle",
+"category": "Travel",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-5-cashback-on-e-voucher-purchase-1003964"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Taj Hotels J Wellness Circle",
+"category": "Travel",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-1-cashback-on-e-voucher-purchase-1003880"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Taj Hotels J Wellness Circle",
+"category": "Travel",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/taj-hotels-j-wellness-circle-15-cashback-on-e-voucher-purchase-1003901"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "The White Crow Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004158"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "The White Crow Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004832"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "The White Crow Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004029"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "The White Crow Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004072"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "The White Crow Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/the-white-crow-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004201"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Tim Hortons",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-15-cashback-on-e-voucher-purchase-1003902"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Tim Hortons",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-4x-reward-points-on-e-voucher-purchase-1004788"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Tim Hortons",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-5-cash-points-on-e-voucher-purchase-1003944"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Tim Hortons",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-5-cash-points-on-e-voucher-purchase-1003944"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Tim Hortons",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-1-cashback-on-e-voucher-purchase-1003881"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Tim Hortons",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tim-hortons-5-cashback-on-e-voucher-purchase-1003965"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Tods Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004833"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Tods Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004202"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Tods Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004159"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Tods Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004073"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Tods Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tods-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004030"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Tory Burch Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004031"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Tory Burch Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004834"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Tory Burch Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004074"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Tory Burch Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004160"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Tory Burch Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tory-burch-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004203"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Tumi Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004161"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Tumi Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004032"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Tumi Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004075"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Tumi Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004835"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Tumi Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/tumi-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004204"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Valentino Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004076"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Valentino Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004836"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Valentino Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004205"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Valentino Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004033"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Valentino Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/valentino-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004162"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Versace Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004034"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Versace Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004837"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Versace Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004077"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Versace Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004206"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Versace Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/versace-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004163"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Villeroy And Boch Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004838"
+},
+{
+"card": "in-hdfc-infinia",
+"merchant": "Villeroy And Boch Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "5X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-5x-reward-points-on-e-voucher-purchase-1004250"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Villeroy And Boch Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004207"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Villeroy And Boch Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004035"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Villeroy And Boch Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004078"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Villeroy And Boch Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/villeroy-and-boch-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004164"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "West Elm Luxe Gift Card",
+"category": "Other",
+"discount": 0,
+"text": "4X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-4x-reward-points-on-e-voucher-purchase-1004839"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "West Elm Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-5-cashback-on-e-voucher-purchase-1004208"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "West Elm Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-15-cashback-on-e-voucher-purchase-1004079"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "West Elm Luxe Gift Card",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-1-cashback-on-e-voucher-purchase-1004036"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "West Elm Luxe Gift Card",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/west-elm-luxe-gift-card-5-cash-points-on-e-voucher-purchase-1004165"
+},
+{
+"card": "in-hdfc-diners-black",
+"merchant": "Make My Trip Train",
+"category": "Other",
+"discount": 0,
+"text": "3X Reward points + Rs 50 discount + Zero Service Fee on Train booking.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-train-3x-reward-points-rs-50-discount-zero-service-fee-on-train-booking-1004701"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Make My Trip Train",
+"category": "Other",
+"discount": 0,
+"text": "3X Reward points + Rs 50 discount + Zero Service Fee on Train booking",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-train-3x-reward-points-rs-50-discount-zero-service-fee-on-train-booking-1004699"
+},
+{
+"card": "in-hdfc-debit",
+"merchant": "Make My Trip Train",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback + Rs 50 discount + Zero Service Fee on Train booking.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-train-1-cashback-rs-50-discount-zero-service-fee-on-train-booking-1004698"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Make My Trip Train",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback + Rs 50 discount + Zero Service Fee on Train booking",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-train-1-cashback-rs-50-discount-zero-service-fee-on-train-booking-1004697"
+},
+{
 "card": "in-icici",
 "merchant": "Nearby Offers",
 "category": "Other",
@@ -14699,90 +10421,6 @@
 },
 {
 "card": "in-visa-classic",
-"merchant": "IHG Hotels & Resorts",
-"category": "Travel",
-"discount": 20,
-"text": "Enjoy 20% off stays at IHG properties across AP when you use your Visa card.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/ihg-hotels-resorts/150837"
-},
-{
-"card": "in-visa-gold",
-"merchant": "IHG Hotels & Resorts",
-"category": "Travel",
-"discount": 20,
-"text": "Enjoy 20% off stays at IHG properties across AP when you use your Visa card.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/ihg-hotels-resorts/150837"
-},
-{
-"card": "in-visa-platinum",
-"merchant": "IHG Hotels & Resorts",
-"category": "Travel",
-"discount": 20,
-"text": "Enjoy 20% off stays at IHG properties across AP when you use your Visa card.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/ihg-hotels-resorts/150837"
-},
-{
-"card": "in-visa-signature",
-"merchant": "IHG Hotels & Resorts",
-"category": "Travel",
-"discount": 20,
-"text": "Enjoy 20% off stays at IHG properties across AP when you use your Visa card.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/ihg-hotels-resorts/150837"
-},
-{
-"card": "in-visa-infinite",
-"merchant": "IHG Hotels & Resorts",
-"category": "Travel",
-"discount": 20,
-"text": "Enjoy 20% off stays at IHG properties across AP when you use your Visa card.",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/ihg-hotels-resorts/150837"
-},
-{
-"card": "in-visa-classic",
-"merchant": "Qatar Airways",
-"category": "Other",
-"discount": 10,
-"text": "Enjoy up to 10% off flights when you pay with your Visa card with the code APVISA26",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/qatar-airways/153707"
-},
-{
-"card": "in-visa-classic",
 "merchant": "Kfc",
 "category": "Other",
 "discount": 0,
@@ -14880,34 +10518,6 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/reliance-trends/179562"
 },
 {
-"card": "in-visa-classic",
-"merchant": "Paytm Bill Payment",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off upto INR100 on minimum order value of INR299  on Visa Classic & Platinum Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-01-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/paytm-bill-payment/180324"
-},
-{
-"card": "in-visa-platinum",
-"merchant": "Paytm Bill Payment",
-"category": "Other",
-"discount": 10,
-"text": "Get 10% off upto INR100 on minimum order value of INR299  on Visa Classic & Platinum Debit Cards",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-01-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/paytm-bill-payment/180324"
-},
-{
 "card": "in-visa-platinum",
 "merchant": "Metro Cash & Carry",
 "category": "Other",
@@ -14936,20 +10546,6 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/intune/178898"
 },
 {
-"card": "in-visa-infinite",
-"merchant": "Intune",
-"category": "Other",
-"discount": 5,
-"text": "Save 5% upto Rs.500 at Intune with Tap to Pay",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/intune/178898"
-},
-{
 "card": "in-visa-classic",
 "merchant": "Iocl",
 "category": "Other",
@@ -15022,9 +10618,9 @@
 {
 "card": "in-visa-gold",
 "merchant": "Luxury Escapes",
-"category": "Other",
-"discount": 40,
-"text": "Get 40% off up to Rs.110 on orders above Rs.199",
+"category": "Food",
+"discount": 15,
+"text": "Get 15% off* Food & Beverages when you pay with a valid Visa card",
 "cities": [
 "All"
 ],
@@ -15036,9 +10632,9 @@
 {
 "card": "in-visa-infinite",
 "merchant": "Luxury Escapes",
-"category": "Other",
-"discount": 40,
-"text": "Get 40% off up to Rs.110 on orders above Rs.199",
+"category": "Food",
+"discount": 15,
+"text": "Get 15% off* Food & Beverages when you pay with a valid Visa card",
 "cities": [
 "All"
 ],
@@ -15121,8 +10717,8 @@
 "card": "in-visa-infinite",
 "merchant": "Luxury Escapes",
 "category": "Other",
-"discount": 0,
-"text": "100% off Atlys Service Charge (up to ₹2,000) on your first visa",
+"discount": 10,
+"text": "Get 10%* on at Aromi",
 "cities": [
 "All"
 ],
@@ -15202,174 +10798,6 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/lionsgate/181844"
 },
 {
-"card": "in-visa-classic",
-"merchant": "Salty",
-"category": "Other",
-"discount": 30,
-"text": "Extra 30% off on all products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-09-27",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
-},
-{
-"card": "in-visa-gold",
-"merchant": "Salty",
-"category": "Other",
-"discount": 30,
-"text": "Extra 30% off on all products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-09-27",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
-},
-{
-"card": "in-visa-platinum",
-"merchant": "Salty",
-"category": "Other",
-"discount": 30,
-"text": "Extra 30% off on all products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-09-27",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
-},
-{
-"card": "in-visa-signature",
-"merchant": "Salty",
-"category": "Other",
-"discount": 30,
-"text": "Extra 30% off on all products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-09-27",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
-},
-{
-"card": "in-visa-infinite",
-"merchant": "Salty",
-"category": "Other",
-"discount": 30,
-"text": "Extra 30% off on all products",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-09-27",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/salty/181848"
-},
-{
-"card": "in-visa-gold",
-"merchant": "Tanishq",
-"category": "Fashion",
-"discount": 25,
-"text": "Get AED 200 Gift Voucher + upto 25% off on Gold Making Charges & Diamond Jewellery at Tanishq UAE",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2026-12-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/tanishq/178722"
-},
-{
-"card": "in-visa-classic",
-"merchant": "Colorbar",
-"category": "Other",
-"discount": 0,
-"text": "Rs. 500 off on purchase of Rs. 2500 & above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-03-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/colorbar/174548"
-},
-{
-"card": "in-visa-gold",
-"merchant": "Colorbar",
-"category": "Other",
-"discount": 0,
-"text": "Rs. 500 off on purchase of Rs. 2500 & above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-03-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/colorbar/174548"
-},
-{
-"card": "in-visa-platinum",
-"merchant": "Colorbar",
-"category": "Other",
-"discount": 0,
-"text": "Rs. 500 off on purchase of Rs. 2500 & above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-03-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/colorbar/174548"
-},
-{
-"card": "in-visa-signature",
-"merchant": "Colorbar",
-"category": "Other",
-"discount": 0,
-"text": "Rs. 500 off on purchase of Rs. 2500 & above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-03-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/colorbar/174548"
-},
-{
-"card": "in-visa-infinite",
-"merchant": "Colorbar",
-"category": "Other",
-"discount": 0,
-"text": "Rs. 500 off on purchase of Rs. 2500 & above",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-03-31",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/colorbar/174548"
-},
-{
-"card": "in-au",
-"merchant": "Reliance Luxury Brands",
-"category": "Other",
-"discount": 10,
-"text": "10% Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
 "card": "in-au",
 "merchant": "Croma Special",
 "category": "Other",
@@ -15431,20 +10859,6 @@
 "category": "Other",
 "discount": 7,
 "text": "7.5% off*",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
-"card": "in-au",
-"merchant": "Bigbasket",
-"category": "Other",
-"discount": 15,
-"text": "15% Off",
 "cities": [
 "All"
 ],
@@ -15525,20 +10939,6 @@
 },
 {
 "card": "in-au",
-"merchant": "realme",
-"category": "Other",
-"discount": 0,
-"text": "Up to Rs. 3,000 Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
-"card": "in-au",
 "merchant": "The Sleep Company",
 "category": "Other",
 "discount": 0,
@@ -15581,38 +10981,10 @@
 },
 {
 "card": "in-au",
-"merchant": "Ajio Luxe",
-"category": "Other",
-"discount": 10,
-"text": "10% Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
-"card": "in-au",
-"merchant": "Instamart",
-"category": "Other",
-"discount": 10,
-"text": "10% Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
-"card": "in-au",
-"merchant": "BigBasket Special",
-"category": "Other",
+"merchant": "AbCoffee",
+"category": "Food",
 "discount": 0,
-"text": "Up to Rs. 10,000 off on iPhone 17",
+"text": "Get a free cappuccino worth 97",
 "cities": [
 "All"
 ],
@@ -15623,80 +10995,10 @@
 },
 {
 "card": "in-au",
-"merchant": "Motorola",
-"category": "Other",
-"discount": 0,
-"text": "Up to Rs. 7,500 off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
-"card": "in-au",
-"merchant": "Moglix",
-"category": "Other",
-"discount": 0,
-"text": "Flat Rs. 200 OFF",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
-"card": "in-au",
-"merchant": "GIVA",
-"category": "Other",
-"discount": 0,
-"text": "Get Flat Rs.500 off on a minimum purchase of Rs.1499",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
-"card": "in-au",
-"merchant": "Supertails",
-"category": "Other",
-"discount": 15,
-"text": "Flat 15% Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
-"card": "in-au",
-"merchant": "Travel Gift Card",
-"category": "Travel",
-"discount": 14,
-"text": "Upto 14% Off",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "",
-"url": "https://offers.au.bank.in/"
-},
-{
-"card": "in-au",
-"merchant": "Hous and Kinder",
+"merchant": "IGP",
 "category": "Other",
 "discount": 20,
-"text": "20% Off",
+"text": "Flat 20% off",
 "cities": [
 "All"
 ],
@@ -15707,10 +11009,10 @@
 },
 {
 "card": "in-au",
-"merchant": "Palmonas",
-"category": "Other",
-"discount": 0,
-"text": "Flat Rs 500 off",
+"merchant": "SK BEAUTY BAR UNISEX SALON",
+"category": "Beauty",
+"discount": 10,
+"text": "Up to 10% off",
 "cities": [
 "All"
 ],
@@ -15735,10 +11037,10 @@
 },
 {
 "card": "in-au",
-"merchant": "Nykaa",
+"merchant": "Myntra",
 "category": "Other",
-"discount": 10,
-"text": "10% Off",
+"discount": 5,
+"text": "5% off*",
 "cities": [
 "All"
 ],
@@ -15748,18 +11050,368 @@
 "url": "https://offers.au.bank.in/"
 },
 {
-"card": "in-indusind",
-"merchant": "Senior Citizen Drive Offer - Terms & Conditions",
+"card": "in-au",
+"merchant": "Ajio",
 "category": "Other",
-"discount": 0,
-"text": "Terms & Conditions - BHIM Cashback Campaign",
+"discount": 5,
+"text": "5% off*",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2026-12-31",
-"url": "https://www.indusind.bank.in/in/en/personal/offers/tNc-bhim-payments.html"
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-au",
+"merchant": "Zoomin",
+"category": "Other",
+"discount": 0,
+"text": "Flat Rs.300 off",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://offers.au.bank.in/"
+},
+{
+"card": "in-axis",
+"merchant": "Credit Card Offers",
+"category": "Travel",
+"discount": 30,
+"text": "Up to 30% off on international travel deals",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-18",
+"url": "https://www.axis.bank.in/offers/credit-card-offers"
+},
+{
+"card": "in-axis",
+"merchant": "Debit Card Offers",
+"category": "Food",
+"discount": 0,
+"text": "Get Rs.1000* off & more across 10,000+ restaurants via EazyDiner only with Axis Bank Credit & Debit Cards.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-31",
+"url": "https://www.axis.bank.in/offers/debit-card-offers"
+},
+{
+"card": "in-axis",
+"merchant": "Get up to ₹1000 off* on the Axis Bank Dining Program with EazyDiner",
+"category": "Food",
+"discount": 0,
+"text": "Get up to ₹1000 off* on the Axis Bank Dining Program with EazyDiner",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-31",
+"url": "https://www.axis.bank.in/offers/dining-delights/up-to-inr-1000-off-on-the-axis-bank-dining-program"
+},
+{
+"card": "in-axis",
+"merchant": "Offers by Categories",
+"category": "Food",
+"discount": 0,
+"text": "Save more and shop more with our exclusive deals across different categories. From electronics and food & dining to travel and healthcare, browse through our offer segments and enjoy personalised disc",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.axis.bank.in/offers/search-offers-by-category"
+},
+{
+"card": "in-axis",
+"merchant": "Offers by Brands",
+"category": "Other",
+"discount": 0,
+"text": "Discover unbeatable discounts and cashback on your favourite brands. Turn your everyday shopping into a rewarding experience with exclusive deals curated just for you!",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.axis.bank.in/offers/search-offers-by-brand"
+},
+{
+"card": "in-axis",
+"merchant": "Get instant discount up to ₹15,000* at Apple authorised reseller stores",
+"category": "Other",
+"discount": 0,
+"text": "Get instant discount up to ₹15,000* at Apple authorised reseller stores",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-27",
+"url": "https://www.axis.bank.in/offers/apple-reseller-offers/get-instant-discount-at-apple-authorised-resellers-stores"
+},
+{
+"card": "in-axis",
+"merchant": "Travel Offers",
+"category": "Travel",
+"discount": 30,
+"text": "Up to 30% off on international travel deals",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/travel-offers"
+},
+{
+"card": "in-axis",
+"merchant": "Additional 25% off on jewellery on Giva",
+"category": "Fashion",
+"discount": 25,
+"text": "Additional 25% off on jewellery on Giva",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/giva-offers/additional-25-percent-off-on-jewellery-on-giva"
+},
+{
+"card": "in-axis",
+"merchant": "RuPay Offers",
+"category": "Fashion",
+"discount": 25,
+"text": "Additional 25% off on jewellery on Giva",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/rupay-offers"
+},
+{
+"card": "in-axis",
+"merchant": "Get flat 15% off on JBL bestsellers",
+"category": "Other",
+"discount": 15,
+"text": "Get flat 15% off on JBL bestsellers",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/jbl-offers/flat-15-percent-off-on-JBL-bestsellers"
+},
+{
+"card": "in-axis",
+"merchant": "Get ₹500 off on order value ₹2,499 and above on Lifestyle",
+"category": "Other",
+"discount": 0,
+"text": "Get ₹500 off on order value ₹2,499 and above on Lifestyle",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/lifestyle-offers/inr-500-off-on-order-value-inr-2499-and-above"
+},
+{
+"card": "in-axis",
+"merchant": "10% instant discount up to ₹500 on RedBus",
+"category": "Other",
+"discount": 10,
+"text": "10% instant discount up to ₹500 on RedBus",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/redbus-offers/up-to-inr-500-off-on-bus-bookings"
+},
+{
+"card": "in-axis",
+"merchant": "Get 30% off on orders above ₹249 at Eatsure",
+"category": "Other",
+"discount": 30,
+"text": "Get 30% off on orders above ₹249 at Eatsure",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/eatsure-offers/30-percent-off-on-orders-above-inr-249-at-eatsure"
+},
+{
+"card": "in-axis",
+"merchant": "Exclusive offer on Long Weekend Travel bookings on Goibibo",
+"category": "Travel",
+"discount": 15,
+"text": "Up to 15% instant discount on Flights, Hotels, Holidays, Buses and Cabs",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-18",
+"url": "https://www.axis.bank.in/offers/goibibo-offers/exclusive-offer-on-long-weekend-travel-bookings"
+},
+{
+"card": "in-axis",
+"merchant": "Exclusive offer on Long Weekend Travel bookings on MakeMyTrip",
+"category": "Travel",
+"discount": 25,
+"text": "Up to 25% instant discount on Flights, Hotels, Holidays, Buses and Cabs",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-18",
+"url": "https://www.axis.bank.in/offers/makemytrip-offers/exclusive-offer-on-long-weekend-travel-bookings"
+},
+{
+"card": "in-axis",
+"merchant": "Shopping Offers",
+"category": "Fashion",
+"discount": 25,
+"text": "Additional 25% off on jewellery on Giva",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/shopping-offers"
+},
+{
+"card": "in-axis",
+"merchant": "Instant discount up to ₹15,000 at Apple",
+"category": "Other",
+"discount": 0,
+"text": "Get Instant discount up to INR 15,000",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-14",
+"url": "https://www.axis.bank.in/offers/apple-offers/10-percent-instant-discount-up-to-inr-15000"
+},
+{
+"card": "in-axis",
+"merchant": "Electronics Offers",
+"category": "Other",
+"discount": 15,
+"text": "Get flat 15% off on JBL bestsellers",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/electronics-offers"
+},
+{
+"card": "in-axis",
+"merchant": "Up to ₹150 off on Swiggy",
+"category": "Other",
+"discount": 0,
+"text": "Up to ₹150 OFF on Swiggy",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-31",
+"url": "https://www.axis.bank.in/offers/swiggy-offers/up-to-inr-150-off"
+},
+{
+"card": "in-axis",
+"merchant": "Swiggy Offers",
+"category": "Other",
+"discount": 0,
+"text": "Up to ₹150 off on Swiggy",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-31",
+"url": "https://www.axis.bank.in/offers/swiggy-offers"
+},
+{
+"card": "in-axis",
+"merchant": "Up to 32% off on select DocOnline smart health plans",
+"category": "Health",
+"discount": 32,
+"text": "Up to 32% off on select DocOnline smart health plans",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-31",
+"url": "https://www.axis.bank.in/offers/doconline-offers/up-to-32-percent-off-on-select-doconline-smart-health-plans"
+},
+{
+"card": "in-axis",
+"merchant": "Healthcare Offers",
+"category": "Health",
+"discount": 32,
+"text": "Up to 32% off on select DocOnline smart health plans",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-07-31",
+"url": "https://www.axis.bank.in/offers/healthcare-offers"
+},
+{
+"card": "in-axis",
+"merchant": "Up to 30% off on international travel deals",
+"category": "Travel",
+"discount": 30,
+"text": "Up to 30% off on international travel deals",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-01",
+"url": "https://www.axis.bank.in/offers/international-offers/up-to-30-percent-off-on-international-travel-deals"
+},
+{
+"card": "in-axis",
+"merchant": "International Offers",
+"category": "Travel",
+"discount": 30,
+"text": "Up to 30% off on international travel deals",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-03-01",
+"url": "https://www.axis.bank.in/offers/international-offers"
 },
 {
 "card": "in-indusind",
