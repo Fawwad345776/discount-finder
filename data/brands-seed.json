@@ -12538,5 +12538,1445 @@
   "cities": [
    "ALL"
   ]
+ },
+ {
+  "country": "PK",
+  "name": "Gap Pakistan",
+  "category": "Fashion",
+  "offersUrl": "https://www.gap.com.pk/sale",
+  "instagram": "gappakistan",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Miniso Pakistan",
+  "category": "Other",
+  "offersUrl": "https://miniso.pk/",
+  "instagram": "minisopakistan",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Jahanzeb Khan",
+  "category": "Fashion",
+  "offersUrl": "https://jahanzebkhan.com/collections/sale",
+  "instagram": "jahanzebkhanofficial",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Fabrizio",
+  "category": "Food",
+  "offersUrl": "https://www.fabrizio.pk/",
+  "instagram": "fabriziopk",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Jessica Bakers",
+  "category": "Food",
+  "offersUrl": "https://jessicabakers.pk/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Big Thick Burgers",
+  "category": "Food",
+  "offersUrl": "https://bigthickburgers.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Sehat Kahani",
+  "category": "Health",
+  "offersUrl": "https://sehatkahani.com/",
+  "instagram": "sehatkahani",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Servaid Pharmacy",
+  "category": "Health",
+  "offersUrl": "https://servaid.com.pk/",
+  "instagram": "servaidpharmacy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Fossil India",
+  "category": "Fashion",
+  "offersUrl": "https://www.fossil.com/en-in/sale/",
+  "instagram": "fossil",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Crocs India",
+  "category": "Fashion",
+  "offersUrl": "https://www.crocs.in/sale",
+  "instagram": "crocs_in",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Skechers India",
+  "category": "Fashion",
+  "offersUrl": "https://www.skechers.in/sale",
+  "instagram": "skechersindia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "ASICS India",
+  "category": "Fashion",
+  "offersUrl": "https://www.asics.com/in/en-in/sale/",
+  "instagram": "asicsindia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Netmeds",
+  "category": "Health",
+  "offersUrl": "https://www.netmeds.com/offers",
+  "instagram": "netmeds",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "PharmEasy",
+  "category": "Health",
+  "offersUrl": "https://pharmeasy.in/offers",
+  "instagram": "pharmeasyapp",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Apollo Pharmacy",
+  "category": "Health",
+  "offersUrl": "https://www.apollopharmacy.in/offers",
+  "instagram": "apollopharmacy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Tata 1mg",
+  "category": "Health",
+  "offersUrl": "https://www.1mg.com/offers",
+  "instagram": "tata1mg",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Bikanervala",
+  "category": "Food",
+  "offersUrl": "https://www.bikanervala.com/",
+  "instagram": "bikanervalaofficial",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Krispy Kreme India",
+  "category": "Food",
+  "offersUrl": "https://krispykreme.in/",
+  "instagram": "krispykremeindia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Sangeetha Mobiles",
+  "category": "Electronics",
+  "offersUrl": "https://www.sangeethamobiles.com/offers",
+  "instagram": "sangeethamobiles",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Belk",
+  "category": "Fashion",
+  "offersUrl": "https://www.belk.com/sale/",
+  "instagram": "belk",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Dillard's",
+  "category": "Fashion",
+  "offersUrl": "https://www.dillards.com/c/sale",
+  "instagram": "dillards",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Burlington",
+  "category": "Fashion",
+  "offersUrl": "https://www.burlington.com/",
+  "instagram": "burlington",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Marshalls",
+  "category": "Fashion",
+  "offersUrl": "https://www.marshalls.com/us/store/shop/deals",
+  "instagram": "marshalls",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Dollar General",
+  "category": "Grocery",
+  "offersUrl": "https://www.dollargeneral.com/deals",
+  "instagram": "dollargeneral",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Rite Aid",
+  "category": "Health",
+  "offersUrl": "https://www.riteaid.com/shop/weekly-ad",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Sweetgreen",
+  "category": "Food",
+  "offersUrl": "https://www.sweetgreen.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Krispy Kreme US",
+  "category": "Food",
+  "offersUrl": "https://www.krispykreme.com/promos",
+  "instagram": "krispykreme",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Cheesecake Factory",
+  "category": "Food",
+  "offersUrl": "https://www.thecheesecakefactory.com/",
+  "instagram": "cheesecakefactory",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "REI",
+  "category": "Fashion",
+  "offersUrl": "https://www.rei.com/deals",
+  "instagram": "rei",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Bass Pro Shops",
+  "category": "Other",
+  "offersUrl": "https://www.basspro.com/shop/en/sale",
+  "instagram": "bassproshops",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "John Lewis",
+  "category": "Other",
+  "offersUrl": "https://www.johnlewis.com/browse/special-offers/_/N-1yff",
+  "instagram": "johnlewisandpartners",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Waitrose",
+  "category": "Grocery",
+  "offersUrl": "https://www.waitrose.com/ecom/shop/browse/offers",
+  "instagram": "waitrose",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Selfridges",
+  "category": "Fashion",
+  "offersUrl": "https://www.selfridges.com/GB/en/cat/sale/",
+  "instagram": "selfridges",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Halfords",
+  "category": "Other",
+  "offersUrl": "https://www.halfords.com/offers/",
+  "instagram": "halfords",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Wilko",
+  "category": "Home",
+  "offersUrl": "https://www.wilko.com/en-uk/offers",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "The Range",
+  "category": "Home",
+  "offersUrl": "https://www.therange.co.uk/offers/",
+  "instagram": "therangeuk",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Pets at Home",
+  "category": "Other",
+  "offersUrl": "https://www.petsathome.com/offers",
+  "instagram": "petsathome",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Costa Coffee UK",
+  "category": "Food",
+  "offersUrl": "https://www.costa.co.uk/",
+  "instagram": "costacoffee",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Pret A Manger UK",
+  "category": "Food",
+  "offersUrl": "https://www.pret.co.uk/en-GB",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Wagamama",
+  "category": "Food",
+  "offersUrl": "https://www.wagamama.com/offers",
+  "instagram": "wagamama_uk",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Holland & Barrett",
+  "category": "Health",
+  "offersUrl": "https://www.hollandandbarrett.com/offers/",
+  "instagram": "hollandandbarrett",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Decathlon Turkey",
+  "category": "Fashion",
+  "offersUrl": "https://www.decathlon.com.tr/",
+  "instagram": "decathlonturkiye",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Bauhaus Turkey",
+  "category": "Home",
+  "offersUrl": "https://www.bauhaus.com.tr/kampanyalar",
+  "instagram": "bauhausturkiye",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Mado",
+  "category": "Food",
+  "offersUrl": "https://www.mado.com.tr/",
+  "instagram": "madoofficial",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Big Chefs",
+  "category": "Food",
+  "offersUrl": "https://www.bigchefs.com.tr/",
+  "instagram": "bigchefs",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Burger Lab Turkey",
+  "category": "Food",
+  "offersUrl": "https://www.burgerlab.com.tr/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Emsan",
+  "category": "Home",
+  "offersUrl": "https://www.emsan.com.tr/kampanyalar",
+  "instagram": "emsan",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Schafer",
+  "category": "Home",
+  "offersUrl": "https://www.schafer.com.tr/kampanyalar",
+  "instagram": "schafertr",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Korkmaz",
+  "category": "Home",
+  "offersUrl": "https://www.korkmaz.com.tr/kampanyalar",
+  "instagram": "korkmazofficial",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Inci Deri",
+  "category": "Fashion",
+  "offersUrl": "https://www.inci.com.tr/indirim",
+  "instagram": "incideri",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Ecrou",
+  "category": "Fashion",
+  "offersUrl": "https://www.ecrou.com.tr/indirim",
+  "instagram": "ecrou",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Costa Coffee Kuwait",
+  "category": "Food",
+  "offersUrl": "https://www.costa.com.kw/",
+  "instagram": "costakuwait",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Jollibee Kuwait",
+  "category": "Food",
+  "offersUrl": "https://www.jollibee.com.kw/",
+  "instagram": "jollibeekuwait",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Dip N Dip Kuwait",
+  "category": "Food",
+  "offersUrl": "https://dipndip.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Al Jazeera Perfumes Kuwait",
+  "category": "Beauty",
+  "offersUrl": "https://www.aljazeeraperfumes.com/",
+  "instagram": "aljazeeraperfumes",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Arabian Oud Kuwait",
+  "category": "Beauty",
+  "offersUrl": "https://www.arabianoud.com/kw/en/offers",
+  "instagram": "arabianoud",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Ajmal Perfumes Kuwait",
+  "category": "Beauty",
+  "offersUrl": "https://www.ajmalperfume.com/kw/",
+  "instagram": "ajmalperfumes",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Pharmazone Kuwait",
+  "category": "Health",
+  "offersUrl": "https://www.pharmazone.com.kw/",
+  "instagram": "pharmazonekw",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Yiaco Pharmacy",
+  "category": "Health",
+  "offersUrl": "https://www.yiaco.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Arabian Oud",
+  "category": "Beauty",
+  "offersUrl": "https://www.arabianoud.com/sa/en/offers",
+  "instagram": "arabianoud",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Abdul Samad Al Qurashi",
+  "category": "Beauty",
+  "offersUrl": "https://www.asqgrp.com/",
+  "instagram": "asqgrp",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Whites Pharmacy",
+  "category": "Health",
+  "offersUrl": "https://www.whites.net/",
+  "instagram": "whitespharmacy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Othaim Markets",
+  "category": "Grocery",
+  "offersUrl": "https://www.othaimmarkets.com/offers",
+  "instagram": "othaimmarkets",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Farm Superstores",
+  "category": "Grocery",
+  "offersUrl": "https://www.farm.com.sa/offers",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Bin Dawood",
+  "category": "Grocery",
+  "offersUrl": "https://www.bindawood.com/offers",
+  "instagram": "bindawood",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Maestro Pizza",
+  "category": "Food",
+  "offersUrl": "https://www.maestropizza.com/",
+  "instagram": "maestropizza",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Shawarmer",
+  "category": "Food",
+  "offersUrl": "https://www.shawarmer.com/",
+  "instagram": "shawarmer",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Flynas",
+  "category": "Travel",
+  "offersUrl": "https://www.flynas.com/en/offers",
+  "instagram": "flynas",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Saudia",
+  "category": "Travel",
+  "offersUrl": "https://www.saudia.com/offers",
+  "instagram": "saudiaairlines",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Mall of the Emirates",
+  "category": "Other",
+  "offersUrl": "https://www.malloftheemirates.com/en/offers",
+  "instagram": "malloftheemirates",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Aster Pharmacy",
+  "category": "Health",
+  "offersUrl": "https://www.myaster.com/",
+  "instagram": "asterpharmacy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Spinneys",
+  "category": "Grocery",
+  "offersUrl": "https://www.spinneys.com/en-ae/offers/",
+  "instagram": "spinneysuae",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Geant UAE",
+  "category": "Grocery",
+  "offersUrl": "https://www.geant.ae/offers",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Choithrams",
+  "category": "Grocery",
+  "offersUrl": "https://www.choithrams.com/offers",
+  "instagram": "choithrams",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Jumbo Electronics",
+  "category": "Electronics",
+  "offersUrl": "https://www.jumbo.ae/offers",
+  "instagram": "jumbouae",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Bath & Body Works UAE",
+  "category": "Beauty",
+  "offersUrl": "https://www.bathandbodyworks.ae/en/sale",
+  "instagram": "bathandbodyworksarabia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Sephora UAE",
+  "category": "Beauty",
+  "offersUrl": "https://www.sephora.ae/en/sale",
+  "instagram": "sephoramiddleeast",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Shake Shack UAE",
+  "category": "Food",
+  "offersUrl": "https://shakeshack.ae/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Emirates Airline",
+  "category": "Travel",
+  "offersUrl": "https://www.emirates.com/ae/english/special-offers/",
+  "instagram": "emirates",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Flydubai",
+  "category": "Travel",
+  "offersUrl": "https://www.flydubai.com/en/offers",
+  "instagram": "flydubai",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AE",
+  "name": "Air Arabia",
+  "category": "Travel",
+  "offersUrl": "https://www.airarabia.com/en/offers",
+  "instagram": "airarabiagroup",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Dan Murphy's",
+  "category": "Grocery",
+  "offersUrl": "https://www.danmurphys.com.au/specials",
+  "instagram": "danmurphys",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "IGA Australia",
+  "category": "Grocery",
+  "offersUrl": "https://www.iga.com.au/catalogue/",
+  "instagram": "igaaustralia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Rebel Sport",
+  "category": "Fashion",
+  "offersUrl": "https://www.rebelsport.com.au/sale",
+  "instagram": "rebelsport",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Cotton On",
+  "category": "Fashion",
+  "offersUrl": "https://cottonon.com/AU/sale/",
+  "instagram": "cottonon",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Country Road",
+  "category": "Fashion",
+  "offersUrl": "https://www.countryroad.com.au/sale/",
+  "instagram": "countryroad",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Sportsgirl",
+  "category": "Fashion",
+  "offersUrl": "https://www.sportsgirl.com.au/sale",
+  "instagram": "sportsgirl",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Adore Beauty",
+  "category": "Beauty",
+  "offersUrl": "https://www.adorebeauty.com.au/sale.html",
+  "instagram": "adorebeauty",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Good Guys",
+  "category": "Electronics",
+  "offersUrl": "https://www.thegoodguys.com.au/deals",
+  "instagram": "thegoodguysaus",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Catch.com.au",
+  "category": "Other",
+  "offersUrl": "https://www.catch.com.au/",
+  "instagram": "catchcomau",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Red Rooster",
+  "category": "Food",
+  "offersUrl": "https://www.redrooster.com.au/deals/",
+  "instagram": "redroosterau",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Oporto",
+  "category": "Food",
+  "offersUrl": "https://www.oporto.com.au/deals/",
+  "instagram": "oportoau",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "AU",
+  "name": "Qantas",
+  "category": "Travel",
+  "offersUrl": "https://www.qantas.com/au/en/deals.html",
+  "instagram": "qantas",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Sobeys",
+  "category": "Grocery",
+  "offersUrl": "https://www.sobeys.com/en/flyer/",
+  "instagram": "sobeys",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Metro Canada",
+  "category": "Grocery",
+  "offersUrl": "https://www.metro.ca/en/flyer",
+  "instagram": "metro_quebec",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Dollarama",
+  "category": "Other",
+  "offersUrl": "https://www.dollarama.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Simons",
+  "category": "Fashion",
+  "offersUrl": "https://www.simons.ca/en/sale",
+  "instagram": "simons",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Aritzia",
+  "category": "Fashion",
+  "offersUrl": "https://www.aritzia.com/en/sale",
+  "instagram": "aritzia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Roots",
+  "category": "Fashion",
+  "offersUrl": "https://www.roots.com/ca/en/sale",
+  "instagram": "roots",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "London Drugs",
+  "category": "Health",
+  "offersUrl": "https://www.londondrugs.com/on-sale/",
+  "instagram": "londondrugs",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Staples Canada",
+  "category": "Other",
+  "offersUrl": "https://www.staples.ca/collections/deals",
+  "instagram": "staplescanada",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Leon's",
+  "category": "Home",
+  "offersUrl": "https://www.leons.ca/collections/sale",
+  "instagram": "leonsfurniture",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Swiss Chalet",
+  "category": "Food",
+  "offersUrl": "https://www.swisschalet.com/en/offers",
+  "instagram": "swisschalet",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Harvey's",
+  "category": "Food",
+  "offersUrl": "https://www.harveys.ca/en/offers",
+  "instagram": "harveysburgers",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "CA",
+  "name": "Air Canada",
+  "category": "Travel",
+  "offersUrl": "https://www.aircanada.com/ca/en/aco/home/book/special-offers.html",
+  "instagram": "aircanada",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Giant Malaysia",
+  "category": "Grocery",
+  "offersUrl": "https://www.giant.com.my/promotions",
+  "instagram": "giantmalaysia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Jaya Grocer",
+  "category": "Grocery",
+  "offersUrl": "https://www.jayagrocer.com/",
+  "instagram": "jayagrocer",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Mydin",
+  "category": "Grocery",
+  "offersUrl": "https://www.mydin.my/",
+  "instagram": "mydinmalaysia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Parkson",
+  "category": "Fashion",
+  "offersUrl": "https://www.parkson.com.my/promotions",
+  "instagram": "parksonmalaysia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Uniqlo Malaysia",
+  "category": "Fashion",
+  "offersUrl": "https://www.uniqlo.com/my/en/feature/limited-offers",
+  "instagram": "uniqlomy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Sephora Malaysia",
+  "category": "Beauty",
+  "offersUrl": "https://www.sephora.my/sale",
+  "instagram": "sephoramy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Caring Pharmacy",
+  "category": "Health",
+  "offersUrl": "https://www.caring2u.com/promotions",
+  "instagram": "caringpharmacy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Courts Malaysia",
+  "category": "Electronics",
+  "offersUrl": "https://www.courts.com.my/promotions",
+  "instagram": "courtsmalaysia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Secret Recipe",
+  "category": "Food",
+  "offersUrl": "https://www.secretrecipe.com.my/promotions",
+  "instagram": "secretrecipemy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Marrybrown",
+  "category": "Food",
+  "offersUrl": "https://www.marrybrown.com/promotions",
+  "instagram": "marrybrownmalaysia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "Tealive",
+  "category": "Food",
+  "offersUrl": "https://www.tealive.com.my/",
+  "instagram": "tealivemy",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "MY",
+  "name": "AirAsia",
+  "category": "Travel",
+  "offersUrl": "https://www.airasia.com/deals/en/gb",
+  "instagram": "airasia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Agora",
+  "category": "Grocery",
+  "offersUrl": "https://agorasuperstores.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Meena Bazar",
+  "category": "Grocery",
+  "offersUrl": "https://meenabazaronline.com/",
+  "instagram": "meenabazarbd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Othoba",
+  "category": "Other",
+  "offersUrl": "https://www.othoba.com/",
+  "instagram": "othoba.com",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Ecstasy",
+  "category": "Fashion",
+  "offersUrl": "https://ecstasybd.com/",
+  "instagram": "ecstasybd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Cats Eye",
+  "category": "Fashion",
+  "offersUrl": "https://www.catseye.com.bd/",
+  "instagram": "catseyebd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Richman",
+  "category": "Fashion",
+  "offersUrl": "https://richmanbd.com/",
+  "instagram": "richmanbd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Le Reve",
+  "category": "Fashion",
+  "offersUrl": "https://lerevecraze.com/",
+  "instagram": "lereve.bd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Transcom Digital",
+  "category": "Electronics",
+  "offersUrl": "https://transcomdigital.com/offers",
+  "instagram": "transcomdigital",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Walton",
+  "category": "Electronics",
+  "offersUrl": "https://waltonbd.com/offers",
+  "instagram": "waltonbd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Takeout",
+  "category": "Food",
+  "offersUrl": "https://takeoutbd.com/",
+  "instagram": "takeoutbd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "Chillox",
+  "category": "Food",
+  "offersUrl": "https://www.chillox.com.bd/",
+  "instagram": "chilloxbd",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "BD",
+  "name": "US-Bangla Airlines",
+  "category": "Travel",
+  "offersUrl": "https://usbair.com/offers",
+  "instagram": "usbanglaairlines",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Lawrencepur",
+  "category": "Fashion",
+  "offersUrl": "https://lawrencepur.com/",
+  "instagram": "",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Bin Saeed",
+  "category": "Fashion",
+  "offersUrl": "https://binsaeedfabric.com/",
+  "instagram": "binsaeedfabric",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Kashees",
+  "category": "Fashion",
+  "offersUrl": "https://kashees.com/",
+  "instagram": "kasheesofficial",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "PK",
+  "name": "Cotton & Cotton",
+  "category": "Fashion",
+  "offersUrl": "https://cottonandcotton.com.pk/",
+  "instagram": "cottonandcottonpk",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "IN",
+  "name": "Kushal's Fashion Jewellery",
+  "category": "Fashion",
+  "offersUrl": "https://www.kushals.com/collections/sale",
+  "instagram": "kushalsfashionjewellery",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "US",
+  "name": "Sprouts Farmers Market",
+  "category": "Grocery",
+  "offersUrl": "https://www.sprouts.com/weekly-ad/",
+  "instagram": "sproutsfm",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "GB",
+  "name": "Lush UK",
+  "category": "Beauty",
+  "offersUrl": "https://www.lush.com/uk/en",
+  "instagram": "lushcosmetics",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Tchibo Turkey",
+  "category": "Other",
+  "offersUrl": "https://www.tchibo.com.tr/kampanyalar",
+  "instagram": "tchiboturkiye",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "TR",
+  "name": "Altınbaş",
+  "category": "Fashion",
+  "offersUrl": "https://www.altinbas.com/kampanyalar",
+  "instagram": "altinbas",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "The Avenues Mall",
+  "category": "Other",
+  "offersUrl": "https://www.the-avenues.com/",
+  "instagram": "theavenues",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "360 Mall",
+  "category": "Other",
+  "offersUrl": "https://www.360mall.com/",
+  "instagram": "360mall",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Mais Alghanim",
+  "category": "Food",
+  "offersUrl": "https://maisalghanim.com/",
+  "instagram": "maisalghanim",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "KW",
+  "name": "Cinescape",
+  "category": "Other",
+  "offersUrl": "https://www.cinescape.com.kw/",
+  "instagram": "cinescapekw",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "Bath & Body Works Saudi",
+  "category": "Beauty",
+  "offersUrl": "https://www.bathandbodyworks.com.sa/en/sale",
+  "instagram": "bathandbodyworksarabia",
+  "cities": [
+   "ALL"
+  ]
+ },
+ {
+  "country": "SA",
+  "name": "IKEA Saudi",
+  "category": "Home",
+  "offersUrl": "https://www.ikea.com/sa/en/offers/",
+  "instagram": "ikeasaudi",
+  "cities": [
+   "ALL"
+  ]
  }
 ]
