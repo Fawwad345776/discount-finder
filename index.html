@@ -291,9 +291,12 @@ function renderCards(){
   const card=all?{name:'all '+selBank+' cards',also:[]}:(cardData.cards.find(c=>c.id===id)||{});
   const city=$('city').value.trim().toLowerCase(), q=$('q').value.trim().toLowerCase();
   const ids=all?(cardByBank[selBank]||[]).flatMap(c=>[c.id,...(c.also||[])]):[id,...(card.also||[])];
-  const seen=new Set();
-  const list=cardData.deals.filter(d=>ids.includes(d.card))
-    .filter(d=>{ if(!all) return true; const k=d.merchant+'|'+d.text; if(seen.has(k)) return false; seen.add(k); return true; })
+  let list=cardData.deals.filter(d=>ids.includes(d.card)&&(!city||d.cities.includes('All')||d.cities.some(c=>c.toLowerCase()===city)));
+  if(all){  // one entry per shop: the best discount among this bank's cards
+    const best={}; list.forEach(d=>{const k=d.merchant.toLowerCase().replace(/[^a-z0-9]/g,''); if(!best[k]||d.discount>best[k].discount) best[k]=d;});
+    list=Object.values(best);
+  }
+  list=list
     .filter(d=>!city||d.cities.includes('All')||d.cities.some(c=>c.toLowerCase()===city))
     .filter(d=>cat==='All'||d.category===cat)
     .filter(d=>!q||d.merchant.toLowerCase().includes(q));
