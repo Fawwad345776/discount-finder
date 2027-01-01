@@ -1,5 +1,5 @@
 {
-"updatedAt": "2027-01-01T02:18:24.890171Z",
+"updatedAt": "2027-01-01T07:41:46.654360Z",
 "cards": [
 {
 "id": "tr-bonus",
@@ -1157,45 +1157,87 @@
 },
 {
 "card": "tr-world",
-"merchant": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
+"merchant": "Worldcard",
 "category": "Other",
-"discount": 15,
-"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
+"discount": 0,
+"text": "Taksitlendirme",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-05-28",
-"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniza-ozel-yurt-disi-duty-freelerde-15-indirim-firsati-kasim"
+"validTill": "",
+"url": "https://www.worldcard.com.tr/kampanyalar/uttsli-aracinizla-opet-istasyonlarinda-world-pay-ile-odeme-yapmak-cok-kolay"
 },
 {
 "card": "tr-world",
-"merchant": "Araç Kiralama Sektöründeki 3.000 TL ve üzeri harcamanıza 200 TL Opet Puan!",
+"merchant": "Worldcard",
 "category": "Other",
-"discount": 15,
-"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
+"discount": 0,
+"text": "Taksitlendirme",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-05-28",
-"url": "https://www.worldcard.com.tr/kampanyalar/arac-kiralama-sektorundeki-3000-tl-ve-uzeri-harcamaniza-200-tl-opet-puan-ocak-2027"
+"validTill": "",
+"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniz-ile-yurt-disindaki-otel-harcamalarinizda-10-indirim-ayricaligi"
 },
 {
 "card": "tr-world",
-"merchant": "Shell istasyonlarında 4 adet 1.650 TL ve üzeri akaryakıt alımına Yapı Kredi World ile Anlaşmalı Shell istasyonlarında ge",
+"merchant": "Worldcard",
 "category": "Other",
-"discount": 15,
-"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
+"discount": 0,
+"text": "Taksitlendirme",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "2027-05-28",
-"url": "https://www.worldcard.com.tr/kampanyalar/shell-istasyonlarinda-4-adet-1650-tl-ve-uzeri-akaryakit-alimina-yapi-kredi-world-ile-ocak-2027"
+"validTill": "",
+"url": "https://www.worldcard.com.tr/kampanyalar/world-mobilin-firsatlar-dunyasi-yenilendi"
+},
+{
+"card": "tr-world",
+"merchant": "Worldcard",
+"category": "Other",
+"discount": 0,
+"text": "Taksitlendirme",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.worldcard.com.tr/kampanyalar/mudoda-pesin-fiyatina-8-aya-varan-taksit"
+},
+{
+"card": "tr-world",
+"merchant": "Worldcard",
+"category": "Other",
+"discount": 0,
+"text": "Taksitlendirme",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.worldcard.com.tr/kampanyalar/adidasta-pesin-fiyatina-6-taksit-2026"
+},
+{
+"card": "tr-world",
+"merchant": "Worldcard",
+"category": "Other",
+"discount": 0,
+"text": "Taksitlendirme",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniza-ozel-galataportta-otopark-1-tl"
 }
 ]
 }
