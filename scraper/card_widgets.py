@@ -159,6 +159,18 @@ def parse_branches(text):
     return out[:12]
 
 
+def parse_cap(text):
+    """'Maximum discount cap is of Rs 6,000 per transaction.' -> 'Max discount PKR 6,000 per transaction'"""
+    for l in text.split('\n'):
+        if re.search(r'max(imum)?\.?\s*(discount|cap)|discount\s*capp?ing|capped at|cap of', l, re.I):
+            m = re.search(r'(?:rs\.?|pkr)\s*([\d,]{3,})|([\d,]{3,})\s*(?:/-|rs|pkr)', l, re.I)
+            if m:
+                amt = m.group(1) or m.group(2)
+                per = next((p for p in ('transaction', 'day', 'month', 'card', 'visit', 'bill') if 'per ' + p in l.lower()), '')
+                return f'Max discount PKR {amt.strip(",")}' + (f' per {per}' if per else '')
+    return ''
+
+
 def read_bank(br, sub, bank, max_cards=99, t_end=None):
     from cards import category
     base, ref = HOSTS.get(sub, (f'https://{sub}-web.peekaboo.guru/', None))
@@ -221,7 +233,7 @@ def add_expiry(ctx, sub, cards, deals, hrefs, t_end):
     try: cache = json.loads(EXPIRY_FILE.read_text())
     except Exception: cache = {}
     today = date.today().isoformat(); new = {}
-    old = lambda k: (cache.get(k) or {}).get('t', '') < (date.today() - timedelta(days=7)).isoformat() or 'b' not in (cache.get(k) or {})
+    old = lambda k: (cache.get(k) or {}).get('t', '') < (date.today() - timedelta(days=7)).isoformat() or 'c' not in (cache.get(k) or {})
     todo = [k for k in hrefs if old(f'{sub}:{k}')]
     log(f'   expiry: {len(hrefs) - len(todo)} places known, {len(todo)} to check')
     pg = ctx.new_page()
@@ -231,7 +243,13 @@ def add_expiry(ctx, sub, cards, deals, hrefs, t_end):
             pg.goto(hrefs[k], wait_until='domcontentloaded', timeout=30000)
             pg.get_by_text('Terms Applied').first.wait_for(timeout=12000)
             body = pg.inner_text('body')
-            new[f'{sub}:{k}'] = {'t': today, 'e': parse_expiry(body), 'b': parse_branches(body)}
+            cap = ''
+            try:  # the offer's terms say the most you can save
+                pg.get_by_text('Terms Applied').first.click(timeout=4000); pg.wait_for_timeout(1800)
+                cap = parse_cap(pg.inner_text('body'))
+            except Exception:
+                pass
+            new[f'{sub}:{k}'] = {'t': today, 'e': parse_expiry(body), 'b': parse_branches(body), 'c': cap}
         except Exception:
             new[f'{sub}:{k}'] = {'t': today, 'e': {}}
     pg.close()
@@ -242,6 +260,7 @@ def add_expiry(ctx, sub, cards, deals, hrefs, t_end):
         e = (cache.get(f'{sub}:{key}') or {}).get('e') or {}
         n = names.get(cid, '')
         d['place'] = f'{sub}:{key}'
+        d['cap'] = (cache.get(f'{sub}:{key}') or {}).get('c', '') or d.get('cap', '')
         d['validTill'] = next((v for c, v in e.items() if c != '*' and (c in n or n.endswith(c))), e.get('*', ''))
     return new
 
