@@ -65,6 +65,18 @@ jobs:
     permissions:
       actions: write
     steps:
+      - name: Start the daily card update if it is due (GitHub's own schedule sometimes skips)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          last=$(gh api "repos/$REPO/actions/workflows/card-deals.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at // "2000-01-01T00:00:00Z"')
+          busy=$(gh api "repos/$REPO/actions/workflows/card-deals.yml/runs?per_page=1" --jq '.workflow_runs[0].status // "completed"')
+          age=$(( ($(date +%s) - $(date -d "$last" +%s)) / 3600 ))
+          echo "Last card update started $age hours ago ($busy)"
+          if [ $age -ge 22 ] && [ "$busy" = completed ]; then
+            gh api -X POST repos/$REPO/actions/workflows/card-deals.yml/dispatches -f ref=main && echo "Card update started"
+          fi
       - name: Wait, then start the next run
         env:
           GH_TOKEN: ${{ github.token }}
