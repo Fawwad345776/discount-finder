@@ -1,5 +1,5 @@
 {
-"updatedAt": "2027-01-01T07:41:46.654360Z",
+"updatedAt": "2027-01-01T11:00:42.412035Z",
 "cards": [
 {
 "id": "tr-bonus",
@@ -1157,87 +1157,87 @@
 },
 {
 "card": "tr-world",
-"merchant": "Worldcard",
+"merchant": "IKEA’da peşin fiyatına 6 taksit fırsatı!",
 "category": "Other",
-"discount": 0,
-"text": "Taksitlendirme",
+"discount": 15,
+"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "",
-"url": "https://www.worldcard.com.tr/kampanyalar/uttsli-aracinizla-opet-istasyonlarinda-world-pay-ile-odeme-yapmak-cok-kolay"
+"validTill": "2027-05-28",
+"url": "https://www.worldcard.com.tr/kampanyalar/ikeada-pesin-fiyatina-6-taksit-firsati-2026"
 },
 {
 "card": "tr-world",
-"merchant": "Worldcard",
+"merchant": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "category": "Other",
-"discount": 0,
-"text": "Taksitlendirme",
+"discount": 15,
+"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "",
-"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniz-ile-yurt-disindaki-otel-harcamalarinizda-10-indirim-ayricaligi"
+"validTill": "2027-05-28",
+"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniza-ozel-yurt-disi-duty-freelerde-15-indirim-firsati-kasim"
 },
 {
 "card": "tr-world",
-"merchant": "Worldcard",
+"merchant": "Silver logolu Mastercard’ınıza özel yurt dışı restoran ve kafe ödemelerinde %15 indirim!",
 "category": "Other",
-"discount": 0,
-"text": "Taksitlendirme",
+"discount": 15,
+"text": "Silver logolu Mastercard’ınıza özel yurt dışı restoran ve kafe ödemelerinde %15 indirim!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "",
-"url": "https://www.worldcard.com.tr/kampanyalar/world-mobilin-firsatlar-dunyasi-yenilendi"
+"validTill": "2027-05-28",
+"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniza-ozel-yurt-disi-restoran-ve-kafe-odemelerinde-15-indirim-kasim"
 },
 {
 "card": "tr-world",
-"merchant": "Worldcard",
+"merchant": "Araç Kiralama Sektöründeki 3.000 TL ve üzeri harcamanıza 200 TL Opet Puan!",
 "category": "Other",
-"discount": 0,
-"text": "Taksitlendirme",
+"discount": 15,
+"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "",
-"url": "https://www.worldcard.com.tr/kampanyalar/mudoda-pesin-fiyatina-8-aya-varan-taksit"
+"validTill": "2027-05-28",
+"url": "https://www.worldcard.com.tr/kampanyalar/arac-kiralama-sektorundeki-3000-tl-ve-uzeri-harcamaniza-200-tl-opet-puan-ocak-2027"
 },
 {
 "card": "tr-world",
-"merchant": "Worldcard",
+"merchant": "Opet Worldcard ile 800 TL ve üzeri akaryakıt veya otogaz alımında 40 TL, toplamda 120 TL’ye varan Opet Puan!",
 "category": "Other",
-"discount": 0,
-"text": "Taksitlendirme",
+"discount": 15,
+"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "",
-"url": "https://www.worldcard.com.tr/kampanyalar/adidasta-pesin-fiyatina-6-taksit-2026"
+"validTill": "2027-05-28",
+"url": "https://www.worldcard.com.tr/kampanyalar/opet-worldcard-ile-800-tl-ve-uzeri-akaryakit-veya-otogaz-aliminda-40-tl-ocak-2027"
 },
 {
 "card": "tr-world",
-"merchant": "Worldcard",
+"merchant": "Shell istasyonlarında 4 adet 1.650 TL ve üzeri akaryakıt alımına Yapı Kredi World ile Anlaşmalı Shell istasyonlarında ge",
 "category": "Other",
-"discount": 0,
-"text": "Taksitlendirme",
+"discount": 15,
+"text": "Silver Logolu Mastercard'ınıza özel Yurt Dışı Duty Free’lerde %15 indirim fırsatı!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "",
-"url": "https://www.worldcard.com.tr/kampanyalar/silver-logolu-mastercardiniza-ozel-galataportta-otopark-1-tl"
+"validTill": "2027-05-28",
+"url": "https://www.worldcard.com.tr/kampanyalar/shell-istasyonlarinda-4-adet-1650-tl-ve-uzeri-akaryakit-alimina-yapi-kredi-world-ile-ocak-2027"
 }
 ]
 }

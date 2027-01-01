@@ -1,5 +1,5 @@
 {
-"updatedAt": "2027-01-01T08:06:55.243168Z",
+"updatedAt": "2027-01-01T11:24:09.919741Z",
 "cards": [
 {
 "id": "in-hdfc-credit",
@@ -3880,6 +3880,118 @@
 "days": "",
 "validTill": "2027-06-30",
 "url": "https://www.hdfc.bank.in/ps/offers/hidesign-3x-reward-points-on-e-voucher-purchase-914160"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Hidesign",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/hidesign-15-cashback-on-e-voucher-purchase-915411"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Hidesign",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/hidesign-5-cash-points-on-e-voucher-purchase-915414"
+},
+{
+"card": "in-hdfc-tata-neu-infinity",
+"merchant": "Jack & Jones",
+"category": "Other",
+"discount": 5,
+"text": "1.5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/jack-jones-15-cashback-on-e-voucher-purchase-913024"
+},
+{
+"card": "in-hdfc-regalia",
+"merchant": "Jack & Jones",
+"category": "Other",
+"discount": 0,
+"text": "5X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/jack-jones-4x-reward-points-on-e-voucher-purchase-913022"
+},
+{
+"card": "in-hdfc-diners-black",
+"merchant": "Jack & Jones",
+"category": "Other",
+"discount": 0,
+"text": "3X Reward points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/jack-jones-3x-reward-points-on-e-voucher-purchase-913021"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Jack & Jones",
+"category": "Other",
+"discount": 5,
+"text": "5% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/jack-jones-5-cashback-on-e-voucher-purchase-914172"
+},
+{
+"card": "in-hdfc-credit",
+"merchant": "Jack & Jones",
+"category": "Other",
+"discount": 5,
+"text": "5% Cash points on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/jack-jones-5-cash-points-on-e-voucher-purchase-914174"
+},
+{
+"card": "in-hdfc-tata-neu-plus",
+"merchant": "Jack & Jones",
+"category": "Other",
+"discount": 1,
+"text": "1% Cashback on e-voucher purchase",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-06-30",
+"url": "https://www.hdfc.bank.in/ps/offers/jack-jones-1-cashback-on-e-voucher-purchase-913023"
 },
 {
 "card": "in-hdfc-tata-neu-plus",
@@ -10631,7 +10743,7 @@
 },
 {
 "card": "in-hdfc-credit",
-"merchant": "Levis",
+"merchant": "Levi's",
 "category": "Other",
 "discount": 5,
 "text": "5% Cash points on e-voucher purchase",
@@ -10645,7 +10757,7 @@
 },
 {
 "card": "in-hdfc-regalia",
-"merchant": "Levis",
+"merchant": "Levi's",
 "category": "Other",
 "discount": 0,
 "text": "5X Reward points on e-voucher purchase",
@@ -10659,7 +10771,7 @@
 },
 {
 "card": "in-hdfc-tata-neu-plus",
-"merchant": "Levis",
+"merchant": "Levi's",
 "category": "Other",
 "discount": 1,
 "text": "1% Cashback on e-voucher purchase",
@@ -10673,7 +10785,7 @@
 },
 {
 "card": "in-hdfc-credit",
-"merchant": "Levis",
+"merchant": "Levi's",
 "category": "Other",
 "discount": 5,
 "text": "5% Cashback on e-voucher purchase",
@@ -10840,1252 +10952,6 @@
 "url": "https://www.hdfc.bank.in/ps/offers/nykaa-1-cashback-on-e-voucher-purchase-915838"
 },
 {
-"card": "in-hdfc-diners-black",
-"merchant": "Redbus",
-"category": "Other",
-"discount": 0,
-"text": "5x Reward points on Bus Ticket booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/redbus-5x-reward-points-on-bus-ticket-booking-912664"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Redbus",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on Bus Ticket booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/redbus-5-cashback-on-bus-ticket-booking-912667"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Redbus",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on Bus Ticket booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/redbus-1-cashback-on-bus-ticket-booking-912711"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Redbus",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on Bus Ticket booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/redbus-15-cashback-on-bus-ticket-booking-912727"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Yatra",
-"category": "Travel",
-"discount": 5,
-"text": "5% Cashback on hotel booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-5-cashback-on-hotel-booking-912652"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Yatra",
-"category": "Other",
-"discount": 0,
-"text": "5x Reward points on Flights booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-5x-reward-points-on-flights-booking-912639"
-},
-{
-"card": "in-hdfc-regalia-gold",
-"merchant": "Yatra",
-"category": "Travel",
-"discount": 0,
-"text": "10x Reward points on hotel booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-10x-reward-points-on-hotel-booking-912649"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Yatra",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on Flight booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-15-cashback-on-flight-booking-912722"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Yatra",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on Flight booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-1-cashback-on-flight-booking-912706"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Yatra",
-"category": "Other",
-"discount": 5,
-"text": "Upto 5% Cashback on Flight booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-upto-5-cashback-on-flight-booking-912641"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Yatra",
-"category": "Travel",
-"discount": 6,
-"text": "6% Cashback on hotel booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-6-cashback-on-hotel-booking-912724"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Yatra",
-"category": "Travel",
-"discount": 4,
-"text": "4% Cashback on hotel booking",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/yatra-4-cashback-on-hotel-booking-912708"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Love Beauty & Planet",
-"category": "Beauty",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/love-beauty-planet-5x-reward-points-on-e-voucher-purchase-914833"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Love Beauty & Planet",
-"category": "Beauty",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/love-beauty-planet-5-cash-points-on-e-voucher-purchase-914838"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Love Beauty & Planet",
-"category": "Beauty",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/love-beauty-planet-5-cashback-on-e-voucher-purchase-912363"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Love Beauty & Planet",
-"category": "Beauty",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/love-beauty-planet-3x-reward-points-on-e-voucher-purchase-912358"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Love Beauty & Planet",
-"category": "Beauty",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/love-beauty-planet-15-cashback-on-e-voucher-purchase-914835"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Love Beauty & Planet",
-"category": "Beauty",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/love-beauty-planet-1-cashback-on-e-voucher-purchase-914834"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Clovia",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/clovia-5-cashback-on-e-voucher-purchase-914317"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Clovia",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/clovia-5x-reward-points-on-e-voucher-purchase-912114"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Clovia",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/clovia-3x-reward-points-on-e-voucher-purchase-912113"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Clovia",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/clovia-5-cash-points-on-e-voucher-purchase-914318"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Clovia",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/clovia-15-cashback-on-e-voucher-purchase-914315"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Clovia",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/clovia-1-cashback-on-e-voucher-purchase-912115"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Healthkart",
-"category": "Health",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/healthkart-3x-reward-points-on-e-voucher-purchase-912491"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Healthkart",
-"category": "Health",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/healthkart-5-cashback-on-e-voucher-purchase-912496"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Healthkart",
-"category": "Health",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/healthkart-1-cashback-on-e-voucher-purchase-912493"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Healthkart",
-"category": "Health",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/healthkart-5x-reward-points-on-e-voucher-purchase-912490"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Healthkart",
-"category": "Health",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/healthkart-5-cash-points-on-e-voucher-purchase-915930"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Healthkart",
-"category": "Health",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/healthkart-15-cashback-on-e-voucher-purchase-912494"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Ferns N Petals",
-"category": "Other",
-"discount": 0,
-"text": "10x Reward points on purchsing Gifts on Ferns N Petals",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ferns-n-petals-10x-reward-points-on-purchsing-gifts-on-ferns-n-petals-1005722"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Ferns N Petals",
-"category": "Other",
-"discount": 10,
-"text": "10% Cashback on purchasing Gifts on Ferns N Petals",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ferns-n-petals-10-cashback-on-purchasing-gifts-on-ferns-n-petals-1005721"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Ferns N Petals",
-"category": "Other",
-"discount": 6,
-"text": "6% Cashback on purchasing Gifts on Ferns N Petals",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ferns-n-petals-6-cashback-on-purchasing-gifts-on-ferns-n-petals-1005731"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Ferns N Petals",
-"category": "Other",
-"discount": 4,
-"text": "4% Cashback on purchasing Gifts on Ferns N Petals",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ferns-n-petals-4-cashback-on-purchasing-gifts-on-ferns-n-petals-1005728"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Blaupunkt",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/blaupunkt-5-cash-points-on-e-voucher-purchase-913928"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Blaupunkt",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/blaupunkt-5-cashback-on-e-voucher-purchase-911865"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Blaupunkt",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/blaupunkt-5x-reward-points-on-e-voucher-purchase-913921"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Blaupunkt",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/blaupunkt-1-cashback-on-e-voucher-purchase-911863"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Blaupunkt",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/blaupunkt-15-cashback-on-e-voucher-purchase-911864"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Blaupunkt",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/blaupunkt-3x-reward-points-on-e-voucher-purchase-913922"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Woggles",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/woggles-5-cashback-on-e-voucher-purchase-914372"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Woggles",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/woggles-15-cashback-on-e-voucher-purchase-912151"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Woggles",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/woggles-1-cashback-on-e-voucher-purchase-912150"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Woggles",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/woggles-5x-reward-points-on-e-voucher-purchase-914367"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Woggles",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/woggles-5-cash-points-on-e-voucher-purchase-914374"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Woggles",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/woggles-3x-reward-points-on-e-voucher-purchase-914368"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "OTT play",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ott-play-3x-reward-points-on-e-voucher-purchase-912309"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "OTT play",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ott-play-15-cashback-on-e-voucher-purchase-912312"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "OTT play",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ott-play-1-cashback-on-e-voucher-purchase-912311"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "OTT play",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ott-play-5-cashback-on-e-voucher-purchase-912314"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "OTT play",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/ott-play-5x-reward-points-on-e-voucher-purchase-912308"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Indian Gifts Portal IGP",
-"category": "Other",
-"discount": 10,
-"text": "10% Cashback on purchasing Gifts on IGP",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/indian-gifts-portal-igp-10-cashback-on-purchasing-gifts-on-igp-912671"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Indian Gifts Portal IGP",
-"category": "Other",
-"discount": 6,
-"text": "6% Cashback on purchasing Gifts on IGP",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/indian-gifts-portal-igp-6-cashback-on-purchasing-gifts-on-igp-912728"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Indian Gifts Portal IGP",
-"category": "Other",
-"discount": 0,
-"text": "10x Reward points on purchsing Gifts on IGP",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/indian-gifts-portal-igp-10x-reward-points-on-purchsing-gifts-on-igp-912668"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Indian Gifts Portal IGP",
-"category": "Other",
-"discount": 4,
-"text": "4% Cashback on purchasing Gifts on IGP",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/indian-gifts-portal-igp-4-cashback-on-purchasing-gifts-on-igp-912712"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Quick Heal",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/quick-heal-5-cashback-on-e-voucher-purchase-912278"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Kiehl's",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/kiehls-5x-reward-points-on-e-voucher-purchase-911916"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Kiehl's",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/kiehls-1-cashback-on-e-voucher-purchase-911919"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Kiehl's",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/kiehls-5-cashback-on-e-voucher-purchase-911922"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Kiehl's",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/kiehls-3x-reward-points-on-e-voucher-purchase-911917"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Kiehl's",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/kiehls-5-cash-points-on-e-voucher-purchase-914023"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Kiehl's",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/kiehls-15-cashback-on-e-voucher-purchase-914020"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Home Stop",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/home-stop-3x-reward-points-on-e-voucher-purchase-914064"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Home Stop",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/home-stop-1-cashback-on-e-voucher-purchase-914066"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Home Stop",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/home-stop-5-cashback-on-e-voucher-purchase-911942"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Home Stop",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/home-stop-15-cashback-on-e-voucher-purchase-914067"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Home Stop",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/home-stop-5x-reward-points-on-e-voucher-purchase-911939"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Home Stop",
-"category": "Other",
-"discount": 5,
-"text": "5% Cash points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/home-stop-5-cash-points-on-e-voucher-purchase-914070"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Cult Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/cult-gift-card-5x-reward-points-on-e-voucher-purchase-911981"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Cult Gift Card",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/cult-gift-card-3x-reward-points-on-e-voucher-purchase-911980"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Cult Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/cult-gift-card-5-cashback-on-e-voucher-purchase-911984"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Cult Gift Card",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/cult-gift-card-1-cashback-on-e-voucher-purchase-911982"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Cult Gift Card",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/cult-gift-card-15-cashback-on-e-voucher-purchase-911983"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Future World",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/future-world-5-cashback-on-e-voucher-purchase-912075"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Future World",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/future-world-3x-reward-points-on-e-voucher-purchase-912071"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Future World",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/future-world-1-cashback-on-e-voucher-purchase-912073"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Future World",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/future-world-5x-reward-points-on-e-voucher-purchase-912070"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Wow China",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-china-5-cashback-on-e-voucher-purchase-912090"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Wow China",
-"category": "Other",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-china-15-cashback-on-e-voucher-purchase-914283"
-},
-{
-"card": "in-hdfc-infinia",
-"merchant": "Wow China",
-"category": "Other",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-china-5x-reward-points-on-e-voucher-purchase-914279"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Wow China",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-china-3x-reward-points-on-e-voucher-purchase-914280"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Wow China",
-"category": "Other",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-china-1-cashback-on-e-voucher-purchase-914282"
-},
-{
-"card": "in-hdfc-credit",
-"merchant": "Wow Chicken",
-"category": "Food",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-chicken-5-cashback-on-e-voucher-purchase-914292"
-},
-{
-"card": "in-hdfc-regalia",
-"merchant": "Wow Chicken",
-"category": "Food",
-"discount": 0,
-"text": "5X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-chicken-5x-reward-points-on-e-voucher-purchase-914289"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Wow Chicken",
-"category": "Food",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-chicken-3x-reward-points-on-e-voucher-purchase-912092"
-},
-{
-"card": "in-hdfc-tata-neu-plus",
-"merchant": "Wow Chicken",
-"category": "Food",
-"discount": 1,
-"text": "1% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-chicken-1-cashback-on-e-voucher-purchase-914290"
-},
-{
-"card": "in-hdfc-tata-neu-infinity",
-"merchant": "Wow Chicken",
-"category": "Food",
-"discount": 5,
-"text": "1.5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/wow-chicken-15-cashback-on-e-voucher-purchase-914291"
-},
-{
-"card": "in-hdfc-diners-black",
-"merchant": "Starbucks",
-"category": "Other",
-"discount": 0,
-"text": "3X Reward points on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/starbucks-3x-reward-points-on-e-voucher-purchase-912099"
-},
-{
-"card": "in-hdfc-debit",
-"merchant": "Starbucks",
-"category": "Other",
-"discount": 5,
-"text": "5% Cashback on e-voucher purchase",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-06-30",
-"url": "https://www.hdfc.bank.in/ps/offers/starbucks-5-cashback-on-e-voucher-purchase-912104"
-},
-{
 "card": "in-icici",
 "merchant": "Nearby Offers",
 "category": "Other",
@@ -12154,6 +11020,20 @@
 "days": "",
 "validTill": "2027-03-31",
 "url": "https://www.icici.bank.in/offers/cleartax"
+},
+{
+"card": "in-rbl",
+"merchant": "Attractive Offers With Rbl Bank Credit Cards",
+"category": "Other",
+"discount": 30,
+"text": "Get up to 30% off with RBL Bank Credit Cards.",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-01-31",
+"url": "https://www.rbl.bank.in/offers-and-promotions/attractive-offers-with-rbl-bank-credit-cards"
 },
 {
 "card": "in-rbl",
@@ -12352,20 +11232,6 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/centro/178896"
 },
 {
-"card": "in-visa-infinite",
-"merchant": "Centro",
-"category": "Other",
-"discount": 10,
-"text": "Save 10% upto Rs.500 at Centro with Tap to Pay",
-"cities": [
-"All"
-],
-"cap": "",
-"days": "",
-"validTill": "2027-02-28",
-"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/centro/178896"
-},
-{
 "card": "in-visa-platinum",
 "merchant": "Reliance Trends",
 "category": "Other",
@@ -12408,7 +11274,21 @@
 "url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/intune/178898"
 },
 {
-"card": "in-visa-platinum",
+"card": "in-visa-signature",
+"merchant": "Iocl",
+"category": "Other",
+"discount": 0,
+"text": "Instant discount on fuel",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "2027-02-28",
+"url": "https://www.visa.co.in/en_IN/visa-offers-and-perks/iocl/181718"
+},
+{
+"card": "in-visa-infinite",
 "merchant": "Iocl",
 "category": "Other",
 "discount": 0,
@@ -12425,8 +11305,8 @@
 "card": "in-visa-gold",
 "merchant": "Luxury Escapes",
 "category": "Other",
-"discount": 20,
-"text": "Save 20% on initial consultations with a specialist ophthalmologist, 10% on selected diagnostic services & up to 15% on selected ophthalmic treatments",
+"discount": 10,
+"text": "Get 10% off* with a minimum spend of RM50 when you pay with a valid Visa card.",
 "cities": [
 "All"
 ],
@@ -12439,8 +11319,8 @@
 "card": "in-visa-infinite",
 "merchant": "Luxury Escapes",
 "category": "Other",
-"discount": 20,
-"text": "Save 20% on initial consultations with a specialist ophthalmologist, 10% on selected diagnostic services & up to 15% on selected ophthalmic treatments",
+"discount": 10,
+"text": "Get 10% off* with a minimum spend of RM50 when you pay with a valid Visa card.",
 "cities": [
 "All"
 ],
@@ -12523,8 +11403,8 @@
 "card": "in-visa-infinite",
 "merchant": "Luxury Escapes",
 "category": "Other",
-"discount": 20,
-"text": "Enjoy 20% off on Sony LIV 1-month and 12-month plans (including the 12-month Mobile-only plan)",
+"discount": 7,
+"text": "Offer 1: Additional 7% off on Theme Park Express tickets on a minimum purchase of ₹10,000 Offer 2: Additional 7% off on Water Park Express ticket tickets on a minimum purchase of ₹7,500",
 "cities": [
 "All"
 ],
