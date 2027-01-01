@@ -33,7 +33,7 @@ CITIES = ['Karachi', 'Lahore', 'Islamabad']
 import os
 if os.environ.get('CARD_CITIES'): CITIES = os.environ['CARD_CITIES'].split(',')
 SKIP_LINE = re.compile(r'^(\d+(\.\d+)?|[a-z_]+|open now|closed|up to|card deals|.*\bbranch(es)?\b.*|.*\boffers?$|\d+%|'
-                       r'see more|back|terms applied|new|trending)$', re.I)
+                       r'see more|back|terms applied|new|trending|card deals?|\d+ card deals?|discount|offers? available)$', re.I)
 
 slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
@@ -184,7 +184,22 @@ def read_bank(br, sub, bank, max_cards=99, t_end=None):
         expiry = add_expiry(ctx, sub, cards, deals, hrefs, t_end)
     finally:
         ctx.close()
-    return cards, list(deals.values()), expiry
+    return cards, merge_same(deals.values()), expiry
+
+
+def merge_same(deals):
+    """One shop is often listed more than once; show it once per card, with all its cities."""
+    out = {}
+    for d in deals:
+        k = (d['card'], re.sub(r'[^a-z0-9]', '', d['merchant'].lower()))
+        if k in out:
+            o = out[k]
+            o['cities'] += [c for c in d['cities'] if c not in o['cities']]
+            if d['discount'] > o['discount']: o.update(discount=d['discount'], text=d['text'])
+            o['validTill'] = max(o['validTill'], d['validTill'])
+        else:
+            out[k] = dict(d, cities=list(d['cities']))
+    return list(out.values())
 
 
 def add_expiry(ctx, sub, cards, deals, hrefs, t_end):
