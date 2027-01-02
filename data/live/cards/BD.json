@@ -1,5 +1,5 @@
 {
-"updatedAt": "2027-01-01T10:52:26.675549Z",
+"updatedAt": "2027-01-02T02:14:19.745236Z",
 "cards": [
 {
 "id": "bd-brac",
@@ -9,6 +9,20 @@
 }
 ],
 "deals": [
+{
+"card": "bd-brac",
+"merchant": "Flat Discount Saffron Dine",
+"category": "Other",
+"discount": 0,
+"text": "Flat Discount Saffron Dine",
+"cities": [
+"All"
+],
+"cap": "",
+"days": "",
+"validTill": "",
+"url": "https://www.bracbank.com/offers/flat-discount-saffron-dine"
+},
 {
 "card": "bd-brac",
 "merchant": "Raw Nation",
@@ -25,10 +39,10 @@
 },
 {
 "card": "bd-brac",
-"merchant": "Complete Wellness health checkup Package",
+"merchant": "Ascent Health Offer",
 "category": "Health",
-"discount": 50,
-"text": "Offer: Enjoy Exclusively 50% off on Complete Wellness health checkup Package for BRAC Bank Cards.",
+"discount": 0,
+"text": "Flat Discount Saffron Dine",
 "cities": [
 "All"
 ],
@@ -39,10 +53,10 @@
 },
 {
 "card": "bd-brac",
-"merchant": "Jawed Habib",
+"merchant": "Jawed Habib Offer",
 "category": "Other",
-"discount": 20,
-"text": "Offer: Enjoy 20% off at Jawed Habib with your BRAC Bank Cards.",
+"discount": 0,
+"text": "Flat Discount Saffron Dine",
 "cities": [
 "All"
 ],
@@ -67,10 +81,10 @@
 },
 {
 "card": "bd-brac",
-"merchant": "Regular Menu",
-"category": "Other",
-"discount": 15,
-"text": "Offer : 15% Discount on Regular Menu.",
+"merchant": "Delifrance Offer",
+"category": "Food",
+"discount": 0,
+"text": "Flat Discount Saffron Dine",
 "cities": [
 "All"
 ],
@@ -81,45 +95,45 @@
 },
 {
 "card": "bd-brac",
-"merchant": "Cinnabon",
+"merchant": "Mana Bay",
 "category": "Other",
-"discount": 15,
-"text": "Offer: Enjoy Up to 15% Discount at Cinnabon with your BRAC Bank Cards!",
+"discount": 35,
+"text": "Offer: Enjoy flat 35% Discount on all day access pass at Mana Bay with your BRAC Bank Cards!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "",
-"url": "https://www.bracbank.com/offers/cinnabon-offer"
+"validTill": "2027-03-09",
+"url": "https://www.bracbank.com/offers/mana-bay-offer"
 },
 {
 "card": "bd-brac",
-"merchant": "Saffron Jolshiri",
+"merchant": "Mana Bay",
 "category": "Other",
-"discount": 15,
-"text": "Offer: Enjoy Up to 15% off at Saffron Jolshiri with your BRAC Bank Cards.",
+"discount": 35,
+"text": "Offer: Enjoy flat 35% Discount on all day access pass at Mana Bay with your BRAC Bank Cards!",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "",
-"url": "https://www.bracbank.com/offers/saffron-jolshiri-offer"
+"validTill": "2027-03-09",
+"url": "https://www.bracbank.com/offers/discount-on-all-day-access-pass-at-mana-bay"
 },
 {
 "card": "bd-brac",
-"merchant": "Saffron Dine",
-"category": "Food",
-"discount": 12,
-"text": "Offer: Enjoy Up to 12% discount at Mövenpick Ice Cream Parlor at Saffron Dine outlet with your BRAC Bank Cards.",
+"merchant": "Discount Offer At Multibrand Workshop",
+"category": "Other",
+"discount": 0,
+"text": "Flat Discount Saffron Dine",
 "cities": [
 "All"
 ],
 "cap": "",
 "days": "",
-"validTill": "",
-"url": "https://www.bracbank.com/offers/movenpick-ice-cream-parlor-at-saffron-dine-offer"
+"validTill": "2027-03-31",
+"url": "https://www.bracbank.com/offers/discount-offer-at-multibrand-workshop"
 }
 ]
 }
